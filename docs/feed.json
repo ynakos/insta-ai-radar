@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-06T04:31:05+00:00",
+ "generated_at": "2026-11-16T05:23:48+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -1623,7 +1623,7 @@
    "confidence": "low"
   },
   {
-   "folder": "AI course ",
+   "folder": "AI course",
    "title": "A free three-hour AI course requiring no coding",
    "synopsis": "The creator points to a free AI training aimed at people who cannot code, totalling three hours split into short five-to-ten-minute videos. She flags clearly that the lessons are in English but French subtitles are available. The format is built for progressive viewing rather than a single sitting.",
    "keywords": [
@@ -1763,6 +1763,24 @@
   },
   {
    "folder": "ai. trading",
+   "title": "Claude Code's free Trader skill bundle, tested with $500 of real money",
+   "synopsis": "A creator is staking $500 of real capital on the free Trader skill bundle for Claude Code, which ships as eleven cooperating skills rather than one. The component he highlights is a backtesting skill that replays every possible outcome of a trade and returns the statistics before any money is risked. The post is a teaser for the results, with the full setup promised by DM and a longer walkthrough on YouTube.",
+   "keywords": [
+    "Claude Code",
+    "Trader skill",
+    "backtesting",
+    "algorithmic trading",
+    "AI skills"
+   ],
+   "url": "https://www.instagram.com/p/DfP_D4phFfj/",
+   "author": "ohyesinvest",
+   "author_url": "https://www.instagram.com/ohyesinvest/",
+   "date": "2026-11-04",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "ai. trading",
    "title": "Claude Opus driving an automated prediction-market trading bot",
    "synopsis": "The reel claims someone wired Anthropic's top Opus model into a fully automated trading system that grew $200 into roughly $4,000 in under 48 hours. The setup has Opus continuously screening some 416 markets, scoring each one and placing trades only on the single highest-ranked opportunity, running unattended around the clock. The creator reports replicating it in about 20 minutes with a $50 stake and rates the result positively, though the figures are the creator's own unverified claims rather than audited performance.",
    "keywords": [
@@ -1852,6 +1870,24 @@
   },
   {
    "folder": "AI.Agents",
+   "title": "A Claude Code hook that phones you for approval before risky changes",
+   "synopsis": "The author left Claude Code building an AI employee for a client and wired a hook that places a real phone call whenever the agent is about to make a consequential change. On the call the agent explained that fixing the broken client build meant rewriting how the agent sends email, and waited for a spoken go-ahead before touching it. The voice is Fish Audio's new Drama 3 model, directed like an actor so it sounds nervous on risky work and upbeat on success; the post is a paid partnership with Fish Audio.",
+   "keywords": [
+    "Claude Code",
+    "hooks",
+    "Fish Audio Drama 3",
+    "voice agents",
+    "human-in-the-loop"
+   ],
+   "url": "https://www.instagram.com/p/DfkRRSjTI9v/",
+   "author": "alassafi.ai",
+   "author_url": "https://www.instagram.com/alassafi.ai/",
+   "date": "2026-11-10",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Agents",
    "title": "Agent Reach gives Claude Code web access without any API",
    "synopsis": "Agent Reach is a free tool at around 90,000 GitHub stars — up more than 30,000 in the past month — that lets Claude read the internet without paying for a single API, including gated platforms such as LinkedIn, YouTube, Twitter and Instagram. Installation is one line pasted into Claude Code, after which it installs itself. It pulls YouTube transcripts so Claude can scan a competitor's last ten videos in a single pass, strips the clutter from any web page into clean text, and follows feeds, Discords and open-source projects with no login required.",
    "keywords": [
@@ -1903,6 +1939,25 @@
    "author": "justezaki_",
    "author_url": "https://www.instagram.com/justezaki_/",
    "date": "2026-09-11",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Agents",
+   "title": "Hermes Agent running Qwen3.8 locally through LM Studio",
+   "synopsis": "A demo of Hermes Agent driven by a local Qwen3.8 model, posted as a follow-up to popular demand. The accompanying Q&A argues for LLMster over LM Studio as the serving layer because it runs as a background service like Ollama instead of holding VRAM and RAM, making it more efficient. It also explains GGUF and MLX as quantized formats that let consumer machines run these models, with weights pulled from Hugging Face.",
+   "keywords": [
+    "Hermes Agent",
+    "Qwen3.8",
+    "LM Studio",
+    "LLMster",
+    "GGUF",
+    "MLX"
+   ],
+   "url": "https://www.instagram.com/p/DcwqWSdyoE1/",
+   "author": "codrkai",
+   "author_url": "https://www.instagram.com/codrkai/",
+   "date": "2026-09-01",
    "following": true,
    "confidence": "high"
   },
@@ -2977,24 +3032,6 @@
   },
   {
    "folder": "AI.Agents",
-   "title": "OpenCLI remplace Playwright MCP et divise la consommation de tokens",
-   "synopsis": "Le post identifie un problème précis du pilotage de navigateur par Claude : la plupart des montages passent par Playwright MCP, qui renvoie une capture d'écran à chaque action — clic, formulaire, défilement — et sature le contexte en quelques minutes, pour environ dix fois trop de tokens. OpenCLI prend le contre-pied en transformant le site en outil en ligne de commande, registre que le modèle manipule bien plus efficacement que des images. L'auteur indique qu'il supporte nativement quatre-vingt-dix sites, dont Instagram, LinkedIn et Twitter, et s'installe en deux minutes.",
-   "keywords": [
-    "OpenCLI",
-    "Playwright MCP",
-    "consommation de tokens",
-    "automatisation navigateur",
-    "scraping"
-   ],
-   "url": "https://www.instagram.com/p/DXj53HRDATS/",
-   "author": "dryxio.us",
-   "author_url": "https://www.instagram.com/dryxio.us/",
-   "date": "2026-04-25",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Agents",
    "title": "Des sites à effet parallaxe 3D générés depuis une simple vidéo",
    "synopsis": "Le post décrit une chaîne combinant Emergent et des skills Claude pour convertir des vidéos simples en animations de site à l'apparence tridimensionnelle. Le résultat est un site interactif à effet parallaxe, généré depuis des prompts puis personnalisable et publiable sans écrire de code. Le lien vers la méthode est conditionné à un commentaire.",
    "keywords": [
@@ -3025,25 +3062,6 @@
    "url": "https://www.instagram.com/p/DXSaEhIEteE/",
    "author": "advicewithjean",
    "author_url": "https://www.instagram.com/advicewithjean/",
-   "date": "2026-04-19",
-   "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Agents",
-   "title": "Driving Claude Code with free open-source coding models",
-   "synopsis": "The reel opens on a familiar wall — a Claude Code session that has run out of its usage allowance mid-project — and pitches a single configuration change that swaps the backend for open-weight coding models instead of paying for more. The caption frames it as running Qwen, Kimi or Gemma locally through Ollama and pointing Claude Code at that endpoint, while the Hindi voiceover claims the setup yielded roughly 15 million extra tokens at zero cost and names Kimi, Qwen3.5 and GLM as the models on offer. The actual configuration steps are withheld behind a \"Comment CODE\" DM gate, so the clip establishes the pattern — Claude Code as a client against a swappable model backend — without showing the wiring.",
-   "keywords": [
-    "Claude Code",
-    "Ollama",
-    "Qwen3.5",
-    "Kimi",
-    "GLM",
-    "open-weight coding models"
-   ],
-   "url": "https://www.instagram.com/p/DXUDCbZEzqp/",
-   "author": "wdf_ai",
-   "author_url": "https://www.instagram.com/wdf_ai/",
    "date": "2026-04-19",
    "following": false,
    "confidence": "high"
@@ -3134,6 +3152,24 @@
    "author_url": "https://www.instagram.com/flowkify/",
    "date": "2026-01-08",
    "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Audio",
+   "title": "Earshot gives Claude ears so its video edits sound right",
+   "synopsis": "The premise is that Claude can assemble your video but cannot hear it, so every sound effect it places is a guess that lands late or rings false. Earshot, a free GitHub project with over 3,600 stars, listens to the finished video, finds the moments that need a sound, and picks from a library of 252 effects to place them precisely on the cut. When nothing in the library fits it synthesizes a new sound and re-listens until it sits right; installation is just pasting the repo URL into Claude Code.",
+   "keywords": [
+    "Earshot",
+    "Claude Code",
+    "sound design",
+    "video editing",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DfXJVvlxzLP/",
+   "author": "chrome._.knight",
+   "author_url": "https://www.instagram.com/chrome._.knight/",
+   "date": "2026-11-05",
+   "following": true,
    "confidence": "high"
   },
   {
@@ -3454,7 +3490,7 @@
    "confidence": "high"
   },
   {
-   "folder": "AI.BIOLOGY ",
+   "folder": "AI.BIOLOGY",
    "title": "Evo, an AI that wrote working viral genomes from scratch",
    "synopsis": "Researchers showed the Evo model more than two million bacteriophage genomes — viruses that attack and destroy bacteria — and it learned, recombined, and began inventing entirely new genetic sequences never seen in nature. Many were tested in the laboratory and sixteen of them actually worked, infecting and eliminating E. coli strains, with some more effective than their natural equivalents. The clip frames this as the first time an AI has written living genomes, a historic breakthrough that is also unnerving because an AI able to create life might one day destroy it.",
    "keywords": [
@@ -3897,8 +3933,8 @@
     "AI video editing"
    ],
    "url": "https://www.instagram.com/p/DdXX4Llv8Pn/",
-   "author": "dash.werk",
-   "author_url": "https://www.instagram.com/dash.werk/",
+   "author": "dash.directed",
+   "author_url": "https://www.instagram.com/dash.directed/",
    "date": "2026-09-16",
    "following": false,
    "confidence": "high"
@@ -4046,6 +4082,60 @@
   },
   {
    "folder": "AI.CODE",
+   "title": "Thirty performance rules to hand Claude Code one at a time",
+   "synopsis": "The pitch is that a slow vibe-coded app bleeds users who will not wait, so performance needs to be treated as a checklist rather than an afterthought. The author has compiled thirty concrete rules spanning loading skeletons, WebP images, debouncing, pagination, CDN use, database indexes, lazy loading and streaming AI responses. They are meant to be fed to Claude Code one rule at a time, and the full prompt is offered by DM.",
+   "keywords": [
+    "Claude Code",
+    "web performance",
+    "vibe coding",
+    "optimization",
+    "prompt engineering"
+   ],
+   "url": "https://www.instagram.com/p/DfT4YlOgvGJ/",
+   "author": "melvynxdev",
+   "author_url": "https://www.instagram.com/melvynxdev/",
+   "date": "2026-11-04",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.CODE",
+   "title": "Soup cuts fine-tuning VRAM from 16GB to 3.3GB on low-end hardware",
+   "synopsis": "Soup is a fine-tuning tool by solo Kazakh developer Alpamys Makajan that targets people without expensive GPUs. Its as-layer streaming approach drops the VRAM requirement for customizing a large language model from around 16GB to just 3.3GB, removing the main hardware barrier to private fine-tuning. The project is fully open-source and drew praise on Hacker News as a step toward genuinely democratized model training.",
+   "keywords": [
+    "Soup",
+    "fine-tuning",
+    "VRAM optimization",
+    "open source",
+    "LLM training"
+   ],
+   "url": "https://www.instagram.com/p/DfTZgLgM-ew/",
+   "author": "bobbby.rn",
+   "author_url": "https://www.instagram.com/bobbby.rn/",
+   "date": "2026-11-04",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.CODE",
+   "title": "One security prompt that checks seven ways a vibe-coded app leaks",
+   "synopsis": "A single pre-launch security prompt that audits seven specific failure modes common to quickly built applications. The list covers AI keys exposed in the browser, databases without row-level security, another customer invoice readable by changing an ID, an unprotected /admin route, unlimited signups, and unverified payment webhooks. The author offers the full prompt by DM so the whole set can be checked before going live.",
+   "keywords": [
+    "Claude Code",
+    "application security",
+    "vibe coding",
+    "row-level security",
+    "webhooks"
+   ],
+   "url": "https://www.instagram.com/p/DfVDTvxN5F-/",
+   "author": "edmond.aouad.ia",
+   "author_url": "https://www.instagram.com/edmond.aouad.ia/",
+   "date": "2026-11-04",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.CODE",
    "title": "JCode, a coding-agent harness rebuilt from scratch in Rust",
    "synopsis": "A developer rebuilt the middle layer of a coding agent - the harness - from scratch in Rust and released it as JCode. The post claims 20x more efficiency than Claude Code and 63x faster than Codex, plus auto-memory with no setup and multi-agent work on one codebase, all free and open source. These are the creator's own unverified benchmarks, and the link is gated behind a comment-for-DM.",
    "keywords": [
@@ -4095,25 +4185,6 @@
    "url": "https://www.instagram.com/p/DeRzxZKCElQ/",
    "author": "itstundeanthony",
    "author_url": "https://www.instagram.com/itstundeanthony/",
-   "date": "2026-10-09",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.CODE",
-   "title": "Every major Adobe tool rebuilt as clean-room open source",
-   "synopsis": "Developer Brendan Thomas recreated all seven major Adobe tools as open-source software using a clean-room reimplementation, so none of Adobe's original code is involved and the work is not exposed to suit. The post argues this gives video, photo and motion-graphics work a free entry point without first climbing the After Effects learning curve. It also notes that cloud coding agents are already trained on these tools, so the editing can be automated rather than learned by hand.",
-   "keywords": [
-    "Adobe alternatives",
-    "open source",
-    "clean room",
-    "After Effects",
-    "AI agents",
-    "motion graphics"
-   ],
-   "url": "https://www.instagram.com/p/DeSiW2vgjN5/",
-   "author": "kevbuildsapps",
-   "author_url": "https://www.instagram.com/kevbuildsapps/",
    "date": "2026-10-09",
    "following": true,
    "confidence": "high"
@@ -5198,8 +5269,8 @@
     "Ultralytics"
    ],
    "url": "https://www.instagram.com/p/DTnnjT8iLTK/",
-   "author": "martin.dev.saas",
-   "author_url": "https://www.instagram.com/martin.dev.saas/",
+   "author": "martindevsaas",
+   "author_url": "https://www.instagram.com/martindevsaas/",
    "date": "2026-01-17",
    "following": false,
    "confidence": "high"
@@ -5272,42 +5343,6 @@
    "author_url": "https://www.instagram.com/itsjamesmwild/",
    "date": "2025-12-27",
    "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.CODE",
-   "title": "Trois sites gratuits de prompts : Prompt Hackers, Originality AI et Fido",
-   "synopsis": "Le premier site, Prompt Hackers, propose des centaines de prompts prêts à l'emploi couvrant presque tous les domaines, à copier-coller tels quels. Le deuxième, Originality AI, fonctionne en générateur : on saisit un sujet et il produit des prompts sur mesure. Le troisième, Fido.com, renvoie des prompts détaillés conçus pour pousser ChatGPT plus loin, l'auteur envoyant les liens à qui commente Prompt.",
-   "keywords": [
-    "Prompt Hackers",
-    "Originality AI",
-    "Fido",
-    "prompts gratuits"
-   ],
-   "url": "https://www.instagram.com/p/DSwq7M9lAex/",
-   "author": "sebintel",
-   "author_url": "https://www.instagram.com/sebintel/",
-   "date": "2025-12-27",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.CODE",
-   "title": "Google Code Wiki turns any GitHub repo into self-updating, Gemini-queryable docs",
-   "synopsis": "Google has released Code Wiki, a tool that ingests an entire GitHub repository and generates structured documentation, architecture diagrams and a Gemini-powered chatbot grounded in the actual code. Developers can ask natural-language questions such as where telemetry is emitted for prompts and get an explanation that cites the exact files involved, which targets the weeks new joiners normally lose tracing function calls and recursion. Because the documentation regenerates on every push, it stays in sync with the codebase instead of drifting into the stale docs teams learn to distrust.",
-   "keywords": [
-    "Code Wiki",
-    "Google",
-    "Gemini",
-    "codebase onboarding",
-    "automated documentation",
-    "developer tools"
-   ],
-   "url": "https://www.instagram.com/p/DSrn8Nkiby3/",
-   "author": "100xengineers",
-   "author_url": "https://www.instagram.com/100xengineers/",
-   "date": "2025-12-25",
-   "following": false,
    "confidence": "high"
   },
   {
@@ -7828,6 +7863,24 @@
   },
   {
    "folder": "Ai.LM",
+   "title": "A desktop box running the whole local AI stack with no cloud, no subscription",
+   "synopsis": "Everything in this setup runs on a single machine on the author's desk, with nothing leaving for the cloud and no subscription attached. The surprise is that the smallest model in the stack, a 4B, does the most work: it filters every incoming comment in under a second and intercepts risky commands before an agent can execute them. The hardware is a GMKtec EVO-X2.",
+   "keywords": [
+    "local LLM",
+    "GMKtec EVO-X2",
+    "4B model",
+    "on-device AI",
+    "agent guardrails"
+   ],
+   "url": "https://www.instagram.com/p/Deco7q_O2AQ/",
+   "author": "eriktaveras",
+   "author_url": "https://www.instagram.com/eriktaveras/",
+   "date": "2026-10-13",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Ai.LM",
    "title": "Qwen 2.5 Max positioned above DeepSeek V3",
    "synopsis": "The transcript identifies what the one-line caption pointed at: Alibaba's Qwen 2.5 Max, which the creator reports Alibaba claims is the best model of the moment and better than DeepSeek V3. She names the dimensions where it is said to pull ahead, namely advanced comprehension, coding and general knowledge, and reads the release as a problem for the United States rather than just for DeepSeek. It is available through chat.qwenlm.ai, as the caption indicated.",
    "keywords": [
@@ -7915,6 +7968,44 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "Raea, an open-source creative engine in Rust that passed 700 GitHub stars",
+   "synopsis": "Raea is a free, open-source creative engine built with Rust, Bevy and Dioxus, written by someone with fifteen years in video editing and motion graphics who wanted an actual engine rather than another AI video wrapper or browser-based rendering workaround. It handles video rendering, motion graphics, 3D scenes, shaders and AI-driven workflows without a browser in the loop. Its distinguishing claim is that AI agents can programmatically build, edit, animate and render, rather than merely generating clips from text; it has gone from a previous best of 59 stars to over 700.",
+   "keywords": [
+    "Raea",
+    "Rust",
+    "Bevy",
+    "Dioxus",
+    "open source",
+    "motion graphics"
+   ],
+   "url": "https://www.instagram.com/p/DfgQMGEKGJG/",
+   "author": "shane.shinyobjectz",
+   "author_url": "https://www.instagram.com/shane.shinyobjectz/",
+   "date": "2026-11-09",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Five small language models small enough to run on a phone today",
+   "synopsis": "The framing is that a one-gigabyte language model now fits on a phone, and not as a trimmed-down demo build. The named examples are the Liquid AI LFM3, the IBM Granite Nano, and a Qwen3.5 compressed nine times smaller by a lab called PrismML. The post rounds out a set of five models that can be run on device right now.",
+   "keywords": [
+    "LFM3",
+    "Liquid AI",
+    "IBM Granite Nano",
+    "Qwen3.5",
+    "PrismML",
+    "on-device AI"
+   ],
+   "url": "https://www.instagram.com/p/Dfce9OTI2gP/",
+   "author": "valohai",
+   "author_url": "https://www.instagram.com/valohai/",
+   "date": "2026-11-07",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Five Claude Code power settings, including a 690-hour unattended run",
    "synopsis": "Part one of a series on the five Claude Code commands and settings the author rates highest. Number four is the configuration behind a 690-hour continuous run that stopped only because the machine needed rebooting; the others are a plugin where a second agent checks the first agent's work, an auto-compact setting that keeps long runs coherent, and Ultracode for coordinating dozens to hundreds of agents. The number-one pick is withheld and the full list is gated behind a follow-then-comment DM.",
    "keywords": [
@@ -7929,6 +8020,42 @@
    "author_url": "https://www.instagram.com/j.t.rivard/",
    "date": "2026-11-05",
    "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Soup cuts fine-tuning VRAM from 16GB to 3.3GB on low-end hardware",
+   "synopsis": "Soup is a fine-tuning tool by solo Kazakh developer Alpamys Makajan that targets people without expensive GPUs. Its as-layer streaming approach drops the VRAM requirement for customizing a large language model from around 16GB to just 3.3GB, removing the main hardware barrier to private fine-tuning. The project is fully open-source and drew praise on Hacker News as a step toward genuinely democratized model training.",
+   "keywords": [
+    "Soup",
+    "fine-tuning",
+    "VRAM optimization",
+    "open source",
+    "LLM training"
+   ],
+   "url": "https://www.instagram.com/p/DfTZgLgM-ew/",
+   "author": "bobbby.rn",
+   "author_url": "https://www.instagram.com/bobbby.rn/",
+   "date": "2026-11-04",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "LinuxDroid runs full Linux distributions on Android without root",
+   "synopsis": "LinuxDroid lets an Android phone run several Linux distributions without rooting the device. The supported list includes Ubuntu, Kali Linux, Debian, Arch Linux and Parrot OS, covering both command-line and graphical environments. It is positioned as a low-friction way to explore Linux and learn how it works, distributed through the Termux Tools site.",
+   "keywords": [
+    "LinuxDroid",
+    "Termux",
+    "Android",
+    "Kali Linux",
+    "Linux"
+   ],
+   "url": "https://www.instagram.com/p/DfRcjayMeMv/",
+   "author": "termuxcommands.com_",
+   "author_url": "https://www.instagram.com/termuxcommands.com_/",
+   "date": "2026-11-03",
+   "following": false,
    "confidence": "high"
   },
   {
@@ -8026,6 +8153,24 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "Anthropic 20+ legal tools, and the demo that got a blocked rule wrong",
+   "synopsis": "Anthropic has shipped more than twenty ready-made legal tools inside Claude, able to reduce 29 contracts to one risk table, test every clause against your own house rules, catch fabricated citations, and chart incoming legislation on a single timeline. Each answer links back to the exact source line, and the creator benchmarks the work against top US firms averaging $1,248 an hour. The caveat is pointed: the Anthropic launch demo itself advised a toy company to follow a labelling rule a judge had struck down six weeks earlier, so the tooling is a junior and a lawyer still signs off.",
+   "keywords": [
+    "Claude",
+    "Anthropic",
+    "legal tech",
+    "contract review",
+    "AI hallucination"
+   ],
+   "url": "https://www.instagram.com/p/DfFRfz1E4Zp/",
+   "author": "alassafi.ai",
+   "author_url": "https://www.instagram.com/alassafi.ai/",
+   "date": "2026-10-29",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Teaching Claude to watch YouTube via a Gemini API key",
    "synopsis": "A three-step setup for getting Claude to watch YouTube videos, which it cannot do out of the box. You create a free Gemini API key (Gemini natively ingests YouTube since it is Google's), then paste a skill link into Claude and have it install and configure that skill with the key, which routes video viewing through Gemini's native integration for accurate transcripts. The payoff shown is dropping any video into Claude and asking it to learn what the video teaches and convert it into a reusable skill.",
    "keywords": [
@@ -8040,6 +8185,25 @@
    "author_url": "https://www.instagram.com/bengusberg/",
    "date": "2026-10-29",
    "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Insomnia keeps Claude Code working after you close the MacBook lid",
+   "synopsis": "Insomnia is a free, open-source fix for the familiar sight of engineers carrying half-open laptops: the moment a MacBook lid shuts the machine sleeps and Claude Code stops mid-task. You set a timer in days, hours and minutes, close the lid, and agents keep running until it expires, while the screen and keyboard backlight switch off, Slack, WhatsApp and Discord are paused, sound mutes and Low Power Mode engages. It monitors battery and temperature and ends the session if either goes out of range, and will hop onto an iPhone hotspot if Wi-Fi drops; it needs Apple Silicon and macOS 26 or later.",
+   "keywords": [
+    "Insomnia",
+    "Claude Code",
+    "macOS",
+    "Apple Silicon",
+    "agent uptime",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DfAE1wJTJGF/",
+   "author": "alassafi.ai",
+   "author_url": "https://www.instagram.com/alassafi.ai/",
+   "date": "2026-10-27",
+   "following": true,
    "confidence": "high"
   },
   {
@@ -8317,7 +8481,7 @@
    "author": "valohai",
    "author_url": "https://www.instagram.com/valohai/",
    "date": "2026-10-12",
-   "following": false,
+   "following": true,
    "confidence": "high"
   },
   {
@@ -8408,25 +8572,6 @@
    "url": "https://www.instagram.com/p/DeR8QrHCH6l/",
    "author": "ialan_automatise",
    "author_url": "https://www.instagram.com/ialan_automatise/",
-   "date": "2026-10-09",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "Every major Adobe tool rebuilt as clean-room open source",
-   "synopsis": "Developer Brendan Thomas recreated all seven major Adobe tools as open-source software using a clean-room reimplementation, so none of Adobe's original code is involved and the work is not exposed to suit. The post argues this gives video, photo and motion-graphics work a free entry point without first climbing the After Effects learning curve. It also notes that cloud coding agents are already trained on these tools, so the editing can be automated rather than learned by hand.",
-   "keywords": [
-    "Adobe alternatives",
-    "open source",
-    "clean room",
-    "After Effects",
-    "AI agents",
-    "motion graphics"
-   ],
-   "url": "https://www.instagram.com/p/DeSiW2vgjN5/",
-   "author": "kevbuildsapps",
-   "author_url": "https://www.instagram.com/kevbuildsapps/",
    "date": "2026-10-09",
    "following": true,
    "confidence": "high"
@@ -8659,6 +8804,24 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "Fine-tune your own small LLM for under $2 with QLoRA on free Colab",
+   "synopsis": "The claim is that a custom model needs neither thousands of dollars of compute nor a team of ML engineers: a 1.5B-parameter model fine-tuned on a few hundred clean examples outperforms a general model on your specific workflow. The recipe is concrete, pick a lightweight open-weight base such as Qwen 2.5 1.5B, assemble 200 to 500 reviewed examples, then run a QLoRA training script in Google Colab to train the adapter on a free GPU. The payoff is a model you serve yourself with no monthly API cost, no rate limits, and customer data that never leaves your servers.",
+   "keywords": [
+    "QLoRA",
+    "Qwen 2.5",
+    "fine-tuning",
+    "Google Colab",
+    "small language models"
+   ],
+   "url": "https://www.instagram.com/p/DeFu5m4PCkq/",
+   "author": "raycfu",
+   "author_url": "https://www.instagram.com/raycfu/",
+   "date": "2026-10-04",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Brag turns a Claude Code project into a launch video",
    "synopsis": "Brag is a free Claude Code skill, already past 5,000 GitHub stars, that generates a finished launch video from a project in a single command. Typing /brag makes it read the entire repository, pick its own marketing angle, decide what to show, and output an animated video complete with music, sound effects and text ready to post. The host notes you can impose a tone such as a fundraising announcement, and suggests it for sales pages, LinkedIn feature launches, or AI consultants presenting a delivered solution to a client.",
    "keywords": [
@@ -8877,7 +9040,7 @@
    "author": "valohai",
    "author_url": "https://www.instagram.com/valohai/",
    "date": "2026-09-26",
-   "following": false,
+   "following": true,
    "confidence": "high"
   },
   {
@@ -8936,137 +9099,6 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "Xiaomi releases MiMo 2.6 Pro and Flash under MIT with training code and 7,000 environments (FR)",
-   "synopsis": "Xiaomi, better known for smartphones, has released version 2.6 of its MiMo models in two sizes, Pro and Flash, and the creator presents it as a direct blow to American frontier labs. The opening argument is capability - he claims MiMo 2.6 runs close behind the newest Anthropic and OpenAI flagships and ahead of comparable Gemini models - and the second is price, citing roughly 87 US cents per million output tokens, far under American competitors. What makes it notable beyond benchmarks is the openness of the release: published weights, training code, 7,000 training environments and an MIT licence, though he explicitly says the scores need independent verification.",
-   "keywords": [
-    "MiMo 2.6",
-    "Xiaomi",
-    "open weights",
-    "MIT license",
-    "open-source LLM",
-    "inference pricing"
-   ],
-   "url": "https://www.instagram.com/p/DdtKXftojxc/",
-   "author": "renauddekode",
-   "author_url": "https://www.instagram.com/renauddekode/",
-   "date": "2026-09-25",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "Reverse-engineering a real-time webcam fitting room built on Decart's Lucy 2.5 (PT)",
-   "synopsis": "A creative engineer dissects a viral virtual fitting room that generates, live on the user's webcam, video of them wearing garments selected on the site. He identifies it as a product of Decart AI, a startup specialising in low-latency generative models, running their closed, paid Lucy 2.5 model that businesses license and wire into e-commerce or live video to swap scenery and products in real time without post-production. His point is that the capability is no longer rare: JoyAI-Video-Edit from Chinese retail giant JD is an open-source equivalent, and Krea and Vidu both ship comparable products.",
-   "keywords": [
-    "Decart AI",
-    "Lucy 2.5",
-    "virtual try-on",
-    "real-time video",
-    "JoyAI-Video-Edit",
-    "Krea"
-   ],
-   "url": "https://www.instagram.com/p/DdrNOXCzARa/",
-   "author": "leobeckerdesign",
-   "author_url": "https://www.instagram.com/leobeckerdesign/",
-   "date": "2026-09-24",
-   "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "Voicebox: a free local alternative to ElevenLabs-style voice cloning and dictation (FR)",
-   "synopsis": "Voicebox is a free, open-source GitHub project that covers what ElevenLabs and Whisper-based dictation tools do, but runs entirely on your own machine with no API key and no subscription. It offers voice cloning from a few seconds of audio and speech generation in 23 languages, documented on a full landing page describing the API and the available models. Usage is a single command line: clone a voice, generate the voiceover, and dictate into any text field with a keyboard shortcut.",
-   "keywords": [
-    "Voicebox",
-    "voice cloning",
-    "text-to-speech",
-    "local inference",
-    "open source",
-    "dictation"
-   ],
-   "url": "https://www.instagram.com/p/Ddr1aIexC2x/",
-   "author": "matheoct2",
-   "author_url": "https://www.instagram.com/matheoct2/",
-   "date": "2026-09-24",
-   "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "pi-desktop: a persistent local workspace for AI agents",
-   "synopsis": "A desktop application that gives AI agents their own durable workspace rather than ephemeral sessions. Projects and sessions stay local, and cloud or local models can be swapped freely behind the same interface. A plugin system extends it with additional panels and tools.",
-   "keywords": [
-    "pi-desktop",
-    "AI agent workspace",
-    "local-first",
-    "model switching",
-    "plugins"
-   ],
-   "url": "https://www.instagram.com/p/DdraAm7jbOJ/",
-   "author": "githubprojects",
-   "author_url": "https://www.instagram.com/githubprojects/",
-   "date": "2026-09-24",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "Laya: an Apache-2.0 open-weights answer to Jev's typed-decision API",
-   "synopsis": "Jev replaced generated prose with typed decisions - send a ticket, email or JSON blob and get back a Choice, a Score or a Yes/No with a calibrated probability, no parsing required - but it is closed, with no public weights and no self-hosting, billing every call at $0.042 per million tokens on TypeSafe's servers. The creator's sharper objection is data residency: at thousands of routing decisions a day, every real customer email leaves your infrastructure permanently, decided by weights you cannot inspect or fine-tune. Laya, from Convai Innovations, reproduces the same typed-decision behaviour under Apache 2.0 with open weights, runs entirely on your own hardware at zero marginal cost per decision, and reportedly edges out Jev on a shared benchmark.",
-   "keywords": [
-    "Laya",
-    "Jev AI",
-    "Convai Innovations",
-    "typed decisions",
-    "open weights",
-    "data sovereignty"
-   ],
-   "url": "https://www.instagram.com/p/Ddq1jDeiQva/",
-   "author": "virex.explains",
-   "author_url": "https://www.instagram.com/virex.explains/",
-   "date": "2026-09-24",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "Motion design from a French prompt: Claude writes the animation, Hyperframe renders it (FR)",
-   "synopsis": "The creator produces three motion-design pieces - a thousand drones drawing his logo over Paris, a 3D Earth tracing a Paris-Tokyo flight, and a self-solving Rubik's Cube - without opening After Effects or writing code, describing each one in French and letting the model code the animation frame by frame. The pipeline's missing half is a free tool called Hyperframe, which converts the generated animation into actual video. He notes a paid Claude subscription is required, and credits the results to a Claude Opus 5.5 release - a version claim made in the reel rather than one verified here.",
-   "keywords": [
-    "Claude",
-    "Hyperframe",
-    "motion design",
-    "code-generated animation",
-    "After Effects alternative"
-   ],
-   "url": "https://www.instagram.com/p/DdrTkRBoo2Y/",
-   "author": "lemondedumarketing",
-   "author_url": "https://www.instagram.com/lemondedumarketing/",
-   "date": "2026-09-24",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "needle: a 45M-parameter foundation model in a 14MB binary for phones and robots",
-   "synopsis": "needle, from cactus-compute, packs a 45-million-parameter foundation model into a single 14MB binary that runs entirely offline on phones, wearables and robots. Quantised to 2 bits it needs roughly 28MB of RAM and is 5 to 70 times smaller than comparable models such as FunctionGemma. It takes text in and emits JSON out with tool calling built in, and ships under Apache-2.0.",
-   "keywords": [
-    "needle",
-    "cactus-compute",
-    "TinyML",
-    "on-device AI",
-    "edge inference",
-    "tool calling"
-   ],
-   "url": "https://www.instagram.com/p/DdjJQDFjc9w/",
-   "author": "fullstackparody",
-   "author_url": "https://www.instagram.com/fullstackparody/",
-   "date": "2026-09-21",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
    "title": "From a stranger's camo pants to ordered samples: Aria turns one photo into a tech pack",
    "synopsis": "The creator photographs a passer-by's camo trousers, feeds the image to an app whose assistant is called Aria, and uses the generated template to redesign them as cargo shorts with custom front pockets. Aria then produces the tech pack - the manufacturing spec sheet - capturing nearly every detail needed for production. Asked to find a manufacturer, it returns several viable options, and the creator orders samples and shows the finished shorts, all from a single image.",
    "keywords": [
@@ -9096,8 +9128,8 @@
     "AI video editing"
    ],
    "url": "https://www.instagram.com/p/DdXX4Llv8Pn/",
-   "author": "dash.werk",
-   "author_url": "https://www.instagram.com/dash.werk/",
+   "author": "dash.directed",
+   "author_url": "https://www.instagram.com/dash.directed/",
    "date": "2026-09-16",
    "following": false,
    "confidence": "high"
@@ -9141,24 +9173,6 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "Higgsfield Genjutsu keeps the motion and swaps everyone in the frame (FR)",
-   "synopsis": "Genjutsu, Higgsfield's new model, preserves the movement of a source video while replacing the person, the objects and the entire set around them. The reel opens with staged scam scenarios - a fake distressed relative asking for 800 euros, a bogus anti-fraud agent, an invented doctor pushing a supplement - to show that the lip-sync desynchronisation, blurred contours and vanishing details that used to betray AI video are essentially gone. The creator's position is that the result is stunning for advertising and film but alarming for fraud, and that testing these tools is the only way to understand either side.",
-   "keywords": [
-    "Higgsfield",
-    "Genjutsu",
-    "video-to-video",
-    "deepfake risk",
-    "identity swap"
-   ],
-   "url": "https://www.instagram.com/p/DdHTCk9iOvP/",
-   "author": "ninon.ia_officiel",
-   "author_url": "https://www.instagram.com/ninon.ia_officiel/",
-   "date": "2026-09-10",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
    "title": "Abliterated Qwen 3.8 run locally through the Hermes agent",
    "synopsis": "A walkthrough of an abliterated, uncensored build of the open-source Qwen 3.8 model, downloaded from Hugging Face and driven locally through the Hermes Agent in LM Studio. The author tests the unrestricted variant against prompts a guardrailed model would refuse, positioning it as a fully local alternative with no API dependency. The practical catch is hardware: the post recommends substantial VRAM or a Mac Studio with 96GB and preferably 128GB of memory, noting it will run on a 32GB machine but slowly.",
    "keywords": [
@@ -9178,19 +9192,38 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "Why AI twins look fake: curated selfies vs a live 100-shot capture",
-   "synopsis": "Most AI clone models ask you to upload photos, so people submit their five best shots and the model learns only their five best angles, returning a person who exists solely at those angles. This tool replaces uploads with a live camera capture of roughly 100 frames taken while you turn your head, including the unflattering up, down and side angles nobody would choose. The creator concedes the capture is uncomfortable even for her, and argues that discomfort is precisely the feature that makes the output read as a person rather than a stock photo.",
+   "title": "Hermes Agent running Qwen3.8 locally through LM Studio",
+   "synopsis": "A demo of Hermes Agent driven by a local Qwen3.8 model, posted as a follow-up to popular demand. The accompanying Q&A argues for LLMster over LM Studio as the serving layer because it runs as a background service like Ollama instead of holding VRAM and RAM, making it more efficient. It also explains GGUF and MLX as quantized formats that let consumer machines run these models, with weights pulled from Hugging Face.",
    "keywords": [
-    "AI twin",
-    "likeness capture",
-    "training data curation",
-    "portrait generation",
-    "fine-tuning"
+    "Hermes Agent",
+    "Qwen3.8",
+    "LM Studio",
+    "LLMster",
+    "GGUF",
+    "MLX"
    ],
-   "url": "https://www.instagram.com/p/DcCFSqkJJsd/",
-   "author": "nauraissues",
-   "author_url": "https://www.instagram.com/nauraissues/",
-   "date": "2026-08-14",
+   "url": "https://www.instagram.com/p/DcwqWSdyoE1/",
+   "author": "codrkai",
+   "author_url": "https://www.instagram.com/codrkai/",
+   "date": "2026-09-01",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Floci runs AWS services locally with no account and no auth token",
+   "synopsis": "Floci lets developers run AWS services on their own machine with a single command. It requires no AWS account and no auth token, removing the signup and credential steps that usually precede local cloud emulation. It is surfaced through the gittrend.io open-source roundup, positioned alongside tools like LocalStack.",
+   "keywords": [
+    "Floci",
+    "AWS",
+    "LocalStack",
+    "local development",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DcI8a69AEJq/",
+   "author": "gittrend.io",
+   "author_url": "https://www.instagram.com/gittrend.io/",
+   "date": "2026-08-17",
    "following": true,
    "confidence": "high"
   },
@@ -9245,7 +9278,26 @@
    "author": "poojaduttttt",
    "author_url": "https://www.instagram.com/poojaduttttt/",
    "date": "2026-06-05",
-   "following": false,
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Lyra, the meta-prompt, and where it actually came from",
+   "synopsis": "The transcript names the prompt as Lyra and, more usefully, traces its provenance. The creator credits X user Min Choi for the post that spread it, where searching Lyra turns up a long prompt with some 343,000 views, then points out that Min Choi's own post cites Reddit as the source. The original author is an anonymous Reddit user who, on a 147th attempt to get ChatGPT to write an email that did not sound robotic, spent 72 hours building the meta-prompt and gave it away in full on r/ChatGPT.",
+   "keywords": [
+    "Lyra",
+    "meta-prompt",
+    "Min Choi",
+    "r/ChatGPT",
+    "prompt engineering",
+    "provenance"
+   ],
+   "url": "https://www.instagram.com/p/DMVweC6pIcX/",
+   "author": "paytonbilodeau",
+   "author_url": "https://www.instagram.com/paytonbilodeau/",
+   "date": "2025-07-20",
+   "following": true,
    "confidence": "high"
   },
   {
@@ -10665,6 +10717,43 @@
   },
   {
    "folder": "AI.SKILLS",
+   "title": "Five GitHub projects that drew 41,000 stars in one week",
+   "synopsis": "A roundup of five repositories that collectively gathered 41,000 stars in seven days, with honest caveats on maturity. Game Studios is a free template that turns a single Claude Code session into a studio of 49 agents but is early and token-hungry; Craft Anything studies an existing app or site so your coding agent can rebuild it, and is still alpha; Scrapling is a self-hosted Python scraper that pulled 100 items in 1.1 seconds in testing. Zed is a code editor with Claude Agent and Codex running inside it and the one the author is personally adopting, while agent-desktop lets an agent drive desktop apps through the accessibility tree instead of screenshots.",
+   "keywords": [
+    "Game Studios",
+    "Craft Anything",
+    "Scrapling",
+    "Zed",
+    "agent-desktop",
+    "Claude Code"
+   ],
+   "url": "https://www.instagram.com/p/Dfaxaa8m0nl/",
+   "author": "buildwithneej",
+   "author_url": "https://www.instagram.com/buildwithneej/",
+   "date": "2026-11-06",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.SKILLS",
+   "title": "One security prompt that checks seven ways a vibe-coded app leaks",
+   "synopsis": "A single pre-launch security prompt that audits seven specific failure modes common to quickly built applications. The list covers AI keys exposed in the browser, databases without row-level security, another customer invoice readable by changing an ID, an unprotected /admin route, unlimited signups, and unverified payment webhooks. The author offers the full prompt by DM so the whole set can be checked before going live.",
+   "keywords": [
+    "Claude Code",
+    "application security",
+    "vibe coding",
+    "row-level security",
+    "webhooks"
+   ],
+   "url": "https://www.instagram.com/p/DfVDTvxN5F-/",
+   "author": "edmond.aouad.ia",
+   "author_url": "https://www.instagram.com/edmond.aouad.ia/",
+   "date": "2026-11-04",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.SKILLS",
    "title": "Five free Claude Code plugins, from token pools to a skill malware scanner",
    "synopsis": "A walkthrough of five free Claude Code plugins, each fixing a different problem: FreeLLMAPI pools over 7 billion free tokens across 600+ models and auto-switches when a usage limit runs out, Lemo Opuscar adds 60+ animation styles for explainer videos, and Ponytail cuts output usage by more than half without losing accuracy. The fourth is AgentReach, for scraping gated platforms like LinkedIn, Instagram, X and Reddit; the fifth is NVIDIA's Skill Spectre, an antivirus-style scanner that checks Claude skills for hidden malware before installation. Plugins four and five exist only in the audio - the caption stops at the third.",
    "keywords": [
@@ -11041,6 +11130,42 @@
   },
   {
    "folder": "AI.Video",
+   "title": "Meta Edits lands on desktop and connects to Claude over MCP",
+   "synopsis": "Edits, the Meta mobile video editing and content creation app and a direct competitor to CapCut, is now available as a Mac desktop application. The walkthrough shows how to connect it to an AI agent: open Settings, then Account, General, Automations, enable the automation servers, and under the connect-an-AI-client option copy the provided command into Claude Code or any agent you prefer, which configures the MCP connection itself. The read is that this positions Edits as a serious CapCut rival, since an agent plus Edits now gets close to what CapCut offers.",
+   "keywords": [
+    "Meta Edits",
+    "CapCut",
+    "MCP",
+    "Claude Code",
+    "video editing"
+   ],
+   "url": "https://www.instagram.com/p/DfaKGvrCcko/",
+   "author": "databycata",
+   "author_url": "https://www.instagram.com/databycata/",
+   "date": "2026-11-06",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "Earshot gives Claude ears so its video edits sound right",
+   "synopsis": "The premise is that Claude can assemble your video but cannot hear it, so every sound effect it places is a guess that lands late or rings false. Earshot, a free GitHub project with over 3,600 stars, listens to the finished video, finds the moments that need a sound, and picks from a library of 252 effects to place them precisely on the cut. When nothing in the library fits it synthesizes a new sound and re-listens until it sits right; installation is just pasting the repo URL into Claude Code.",
+   "keywords": [
+    "Earshot",
+    "Claude Code",
+    "sound design",
+    "video editing",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DfXJVvlxzLP/",
+   "author": "chrome._.knight",
+   "author_url": "https://www.instagram.com/chrome._.knight/",
+   "date": "2026-11-05",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
    "title": "A free AI video-editing setup built on Claude Desktop in Code mode",
    "synopsis": "The author publishes the AI editing setup others hide behind a paid course: Claude Desktop in Code mode plus a Video Studio folder split into A-Roll, B-Roll, Reference and Export. A single prompt installs the four required tools, and the edit style is copied from three to five of your own existing videos. You film yourself, drop the take into A-Roll, and Claude cuts the dead air, adds the subtitles and lays in the music.",
    "keywords": [
@@ -11093,6 +11218,24 @@
    "author_url": "https://www.instagram.com/hatsunama/",
    "date": "2026-11-01",
    "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "Upload the finished edit to Genjutsu instead of swapping shot by shot",
+   "synopsis": "A credit-saving workflow for Genjutsu inside Higgsfield that inverts the usual order of operations. Rather than replacing each shot individually and paying the minimum generation charge every time, you finish the entire edit first and upload that single file, because Genjutsu preserves cuts, timing and movement while swapping people, objects or locations across the whole timeline. The arithmetic is stark: ten four-second shots cost 40 seconds of generation credits, while one finished ten-second edit costs ten.",
+   "keywords": [
+    "Genjutsu",
+    "Higgsfield",
+    "AI video",
+    "credit optimization",
+    "video editing"
+   ],
+   "url": "https://www.instagram.com/p/DfKRz-OJkG7/",
+   "author": "nomadatoast",
+   "author_url": "https://www.instagram.com/nomadatoast/",
+   "date": "2026-10-31",
+   "following": true,
    "confidence": "high"
   },
   {
@@ -11226,6 +11369,25 @@
   },
   {
    "folder": "AI.Video",
+   "title": "OpenFilm turns any AI agent into a full video editor, and edited its own demo",
+   "synopsis": "OpenFilm is a free, MIT-licensed general-purpose video agent that turns Codex, Claude Code or any other agent into a video editor, installed by pasting a single line into the agent. Told what you want, it cuts the filler words, picks shots, and adds captions, B-roll, color, motion graphics, voice and music across product videos, ads, explainers, lessons and music videos. Anything it gets wrong stays directly editable, click, move, scale, rotate or recolor any element, or draw a box and describe the fix, and the demo video was itself produced by the tool.",
+   "keywords": [
+    "OpenFilm",
+    "video editing",
+    "Claude Code",
+    "Codex",
+    "MIT license",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/Dep0wuhvizo/",
+   "author": "riverisbuilding",
+   "author_url": "https://www.instagram.com/riverisbuilding/",
+   "date": "2026-10-18",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
    "title": "Six ways to force correct object scale in AI image and video generation",
    "synopsis": "A detailed French-language breakdown of why generative models have no real sense of physical size and how to impose it, reporting that careful prompting with centimetres, a reference object and a photo cuts the error from roughly 50% to 20%. The six methods run from numeric correction instructions and bounding boxes in Black Forest Labs' FLUX 3, through professional compositing in Photoshop or Nuke where the pre-comp fixes scale and the model only relights it, to GenScale's Rescale corrector and finally full 3D for video work. The figures come from Boston University's GenScale benchmark across seven generators, with links to the GitHub code, the Hugging Face model and the arXiv study.",
    "keywords": [
@@ -11353,25 +11515,6 @@
    "author": "seymourofdevin",
    "author_url": "https://www.instagram.com/seymourofdevin/",
    "date": "2026-10-11",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
-   "title": "Every major Adobe tool rebuilt as clean-room open source",
-   "synopsis": "Developer Brendan Thomas recreated all seven major Adobe tools as open-source software using a clean-room reimplementation, so none of Adobe's original code is involved and the work is not exposed to suit. The post argues this gives video, photo and motion-graphics work a free entry point without first climbing the After Effects learning curve. It also notes that cloud coding agents are already trained on these tools, so the editing can be automated rather than learned by hand.",
-   "keywords": [
-    "Adobe alternatives",
-    "open source",
-    "clean room",
-    "After Effects",
-    "AI agents",
-    "motion graphics"
-   ],
-   "url": "https://www.instagram.com/p/DeSiW2vgjN5/",
-   "author": "kevbuildsapps",
-   "author_url": "https://www.instagram.com/kevbuildsapps/",
-   "date": "2026-10-09",
    "following": true,
    "confidence": "high"
   },
@@ -11717,8 +11860,8 @@
     "AI video editing"
    ],
    "url": "https://www.instagram.com/p/DdXX4Llv8Pn/",
-   "author": "dash.werk",
-   "author_url": "https://www.instagram.com/dash.werk/",
+   "author": "dash.directed",
+   "author_url": "https://www.instagram.com/dash.directed/",
    "date": "2026-09-16",
    "following": false,
    "confidence": "high"
@@ -11828,6 +11971,24 @@
    "author": "pauloshimas",
    "author_url": "https://www.instagram.com/pauloshimas/",
    "date": "2026-09-13",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "moviebox-tui streams movies and live TV straight into VLC from the terminal",
+   "synopsis": "A terminal tool that removes the need for any streaming website or app: you search a title in the shell and it opens directly in VLC. Setup is a one-time install, search for moviebox-tui on Google, follow the first GitHub link, and copy the install command, which works on Windows, macOS and Linux. From then on each viewing is just opening a terminal, invoking moviebox-tui, and searching for the movie, series or live TV channel you want.",
+   "keywords": [
+    "moviebox-tui",
+    "VLC",
+    "CLI",
+    "streaming",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DdBnf-bMgPk/",
+   "author": "theaveragebuilder",
+   "author_url": "https://www.instagram.com/theaveragebuilder/",
+   "date": "2026-09-10",
    "following": true,
    "confidence": "high"
   },
@@ -12154,24 +12315,6 @@
   },
   {
    "folder": "AI.Video",
-   "title": "MiniMax H3 run locally against Seedance 2.0",
-   "synopsis": "A head-to-head comparison between a free AI video model and Seedance 2.0. The team runs MiniMax H3 locally on a Dell Precision T2 tower using prompts and reference images supplied by Higgsfield. The point is showing what a local workstation delivers versus a hosted commercial model.",
-   "keywords": [
-    "MiniMax H3",
-    "Seedance 2.0",
-    "Higgsfield",
-    "local inference",
-    "Dell Precision"
-   ],
-   "url": "https://www.instagram.com/p/DcNcLjPOLRs/",
-   "author": "badxstudio",
-   "author_url": "https://www.instagram.com/badxstudio/",
-   "date": "2026-08-19",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
    "title": "Okay, the AI filmmaking suite, renders a Forrest Gump script page straight to screen",
    "synopsis": "The creator dropped a single unedited page of the Forrest Gump screenplay into Okay - the AI filmmaking suite now hosted at okaywannabe.com - selected Seedance 2.5 as the renderer and hit action with no further input. The output reproduced the scene's dialogue, character blocking and the stuck leg-brace beat directly from the script text alone. He notes the suite also exposes control over characters, cast and locations, covering writing, directing, casting, editing and composing in a single AI pipeline.",
    "keywords": [
@@ -12226,42 +12369,6 @@
   },
   {
    "folder": "AI.Video",
-   "title": "Cutting social clips from three-hour podcasts",
-   "synopsis": "Chat Video Pro is a plugin for extracting social clips from very long podcast recordings. It removes the subscription model, with each cut costing pennies. The creator frames it as a way for agencies to deliver more client value faster.",
-   "keywords": [
-    "Chat Video Pro",
-    "podcast clips",
-    "video repurposing",
-    "social media",
-    "editing plugin"
-   ],
-   "url": "https://www.instagram.com/p/DcKavacudkk/",
-   "author": "chatvideopro",
-   "author_url": "https://www.instagram.com/chatvideopro/",
-   "date": "2026-08-18",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
-   "title": "Reviewing Claude Code video edits on a here.now page",
-   "synopsis": "The creator edits entire videos with Claude Code, including motion graphics and captions, but found reviewing the cut miserable inside a chat window. Now Claude spins up a here.now page where the video can be watched and commented on at every timestamp needing a change. Claude then reads the feedback and builds the next version; here.now is made by Vercel and has its own agent integration.",
-   "keywords": [
-    "Claude Code",
-    "here.now",
-    "Vercel",
-    "video editing",
-    "review workflow"
-   ],
-   "url": "https://www.instagram.com/p/DcC9uspG5Io/",
-   "author": "mr.paidsocial",
-   "author_url": "https://www.instagram.com/mr.paidsocial/",
-   "date": "2026-08-15",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
    "title": "Multi-angle edit from a single-camera take, via a Claude skill plus Google Omni",
    "synopsis": "The workflow chains two tools: a Claude skill transcribes the source video with precise timestamps and writes the entire downstream prompt automatically, then that prompt is pasted into Google Omni along with the original single-angle footage. Omni synthesises additional camera angles that were never filmed — the creator notes with some disbelief that it infers what the side of his head looks like. He flags one practical blocker, needing a VPN to Japan for access, and rates the tool a genuine “fact” rather than hype.",
    "keywords": [
@@ -12274,24 +12381,6 @@
    "author": "itstundeanthony",
    "author_url": "https://www.instagram.com/itstundeanthony/",
    "date": "2026-08-06",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
-   "title": "The EU AI Act sanctions that went live on 2 August",
-   "synopsis": "Since Sunday 2 August, part of the EU AI Act carries active sanctions, so an app shipping AI features may already be non-compliant. The creator poses three questions to determine whether you fall in scope. A companion document is offered for bringing an app into compliance if you do.",
-   "keywords": [
-    "EU AI Act",
-    "compliance",
-    "regulation",
-    "sanctions",
-    "legal risk"
-   ],
-   "url": "https://www.instagram.com/p/Dbq3ej9gu8K/",
-   "author": "laforet.dev",
-   "author_url": "https://www.instagram.com/laforet.dev/",
-   "date": "2026-08-05",
    "following": true,
    "confidence": "high"
   },
@@ -12450,6 +12539,25 @@
    "author": "sebintel",
    "author_url": "https://www.instagram.com/sebintel/",
    "date": "2026-03-11",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Athens",
+   "title": "A 15 billion euro Emirati deal, Greek data centres, and who pays for the power",
+   "synopsis": "The argument is that Greece is being sold to Gulf capital, starting from a 15 billion euro UAE investment deal partly earmarked for data centres, one of which would alone draw as much electricity as 170,000 Greek homes. Ireland is held up as the warning: data centres there now consume 23 percent of national electricity, close to every household combined, with ordinary people absorbing the cost through higher power and food bills. The post stacks this onto a broader pattern of foreign ownership, with Abu Dhabi Masdar buying Terna Energy, the largest Greek renewables firm, for 3.2 billion euros in 2025, China holding the port of Piraeus, the Israeli firm Elbit running the air force flight school at Kalamata, and up to a third of home sales going to foreign buyers via the Golden Visa.",
+   "keywords": [
+    "data centres",
+    "Greece",
+    "UAE investment",
+    "Terna Energy",
+    "energy prices",
+    "Golden Visa"
+   ],
+   "url": "https://www.instagram.com/p/DfT99OkxlTz/",
+   "author": "hexsa___",
+   "author_url": "https://www.instagram.com/hexsa___/",
+   "date": "2026-11-04",
    "following": true,
    "confidence": "high"
   },
@@ -16181,6 +16289,24 @@
   },
   {
    "folder": "Business hacks",
+   "title": "The longer Gentle Monster breakdown, with founder Kim Hankook",
+   "synopsis": "A follow-up to an early short video on Gentle Monster and its founder Kim Hankook, expanded because the brand story would not fit in three minutes. It covers the early bets Kim made and how he tactically builds novelty into the organization rather than treating it as a one-off campaign. It also gets into how he thinks about raising the profile of Seoul and Korea as a destination.",
+   "keywords": [
+    "Gentle Monster",
+    "Kim Hankook",
+    "brand strategy",
+    "Korea",
+    "business breakdown"
+   ],
+   "url": "https://www.instagram.com/p/DfZxlXUvWFr/",
+   "author": "davidkylechoe",
+   "author_url": "https://www.instagram.com/davidkylechoe/",
+   "date": "2026-11-06",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "Business hacks",
    "title": "Connecting Vinted to Chinese suppliers with zero stock",
    "synopsis": "A French post teaching step-by-step sourcing direct from China to sell on French marketplaces. The specific hook, gated behind commenting ECOM, is connecting Vinted to Chinese suppliers. The model is pitched as requiring zero stock and zero advertising spend.",
    "keywords": [
@@ -17011,23 +17137,6 @@
   },
   {
    "folder": "Business hacks",
-   "title": "A library of fill-in-the-blank checklist headline templates",
-   "synopsis": "A French content-marketing post handing over a set of reusable headline templates built around checklists. The patterns include Theme: the ultimate checklist for Objective, Ten essential steps for Desired Result in a given industry, and The fifteen indispensable elements for a specific task. Each template is shown with a worked example such as optimising a digital marketing strategy.",
-   "keywords": [
-    "checklist headlines",
-    "content templates",
-    "copywriting",
-    "lead magnets"
-   ],
-   "url": "https://www.instagram.com/p/C-V_ziYsh1N/",
-   "author": "lemouton.noir",
-   "author_url": "https://www.instagram.com/lemouton.noir/",
-   "date": "2024-08-06",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "Business hacks",
    "title": "FlutterFlow named as the app-building tool",
    "synopsis": "The creator names the software directly in the caption: FlutterFlow, the visual builder for Flutter applications. The rest is a subscribe request with business and development hashtags. What he builds with it is shown in the video.",
    "keywords": [
@@ -17111,6 +17220,24 @@
    "author_url": "https://www.instagram.com/portal.holofote/",
    "date": "2026-08-11",
    "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "cybersec",
+   "title": "Why one Google account for everything is a single point of failure",
+   "synopsis": "The scenario is waking up locked out of Gmail, Google Photos, Drive and years of files tied to one account, which Google can suspend when its systems flag a policy violation, security risk or suspicious activity. Users report the process can feel abrupt and that regaining access is hard, which is the case against concentrating everything in one account. The practical checklist is to add recovery email and phone, turn on 2-step verification, download backups of important files and photos, keep critical documents outside Gmail and Drive, review account security regularly, and hold backups in more than one place.",
+   "keywords": [
+    "Google account",
+    "account suspension",
+    "2-step verification",
+    "backups",
+    "data resilience"
+   ],
+   "url": "https://www.instagram.com/p/Dfe-Y3zjXOP/",
+   "author": "get2ai",
+   "author_url": "https://www.instagram.com/get2ai/",
+   "date": "2026-11-08",
+   "following": true,
    "confidence": "high"
   },
   {
@@ -17308,21 +17435,6 @@
    "author_url": "https://www.instagram.com/leparisdalexis/",
    "date": "2026-09-07",
    "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "cybersec",
-   "title": "A path from gaming to cybersecurity",
-   "synopsis": "An image post sketching a personal progression from games to social media to cybersecurity, arguing curiosity is what changes everything. It asks where viewers are on that path and is explicitly labelled for educational purposes. There is no technical content beyond the career framing.",
-   "keywords": [
-    "cybersecurity career",
-    "self-learning"
-   ],
-   "url": "https://www.instagram.com/p/Dc59_kAu8wW/",
-   "author": "alpha__security_",
-   "author_url": "https://www.instagram.com/alpha__security_/",
-   "date": "2026-09-05",
-   "following": false,
    "confidence": "high"
   },
   {
@@ -17928,6 +18040,24 @@
   },
   {
    "folder": "Hacking",
+   "title": "One security prompt that checks seven ways a vibe-coded app leaks",
+   "synopsis": "A single pre-launch security prompt that audits seven specific failure modes common to quickly built applications. The list covers AI keys exposed in the browser, databases without row-level security, another customer invoice readable by changing an ID, an unprotected /admin route, unlimited signups, and unverified payment webhooks. The author offers the full prompt by DM so the whole set can be checked before going live.",
+   "keywords": [
+    "Claude Code",
+    "application security",
+    "vibe coding",
+    "row-level security",
+    "webhooks"
+   ],
+   "url": "https://www.instagram.com/p/DfVDTvxN5F-/",
+   "author": "edmond.aouad.ia",
+   "author_url": "https://www.instagram.com/edmond.aouad.ia/",
+   "date": "2026-11-04",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
    "title": "Mistral Large 4 goes downloadable in a three-week-hardened build",
    "synopsis": "Mistral has made Large 4 downloadable, and not the version originally announced but a build refined for three extra weeks. The post credits it as better at agentic coding, very solid on cyber defence, and 63% cheaper per task. It frames the real test as who will actually self-host it.",
    "keywords": [
@@ -17960,6 +18090,24 @@
    "author": "brushknight",
    "author_url": "https://www.instagram.com/brushknight/",
    "date": "2026-10-25",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "PS5 homebrew store Overdrive vanished from GitHub, then came back bigger",
+   "synopsis": "Overdrive is a PS5 homebrew project that reportedly disappeared from GitHub a day after launching, only to return with more features than before. It lists over 1,600 games behind a full store interface, with download management and automatic updates, aimed specifically at jailbroken consoles. The creator is explicit that this is an unofficial project for jailbroken PS5 consoles and not a PlayStation release, reading the repeated takedowns and returns as a sign of how fast the modding and homebrew scene moves.",
+   "keywords": [
+    "PS5",
+    "Overdrive",
+    "homebrew",
+    "jailbreak",
+    "GitHub takedown"
+   ],
+   "url": "https://www.instagram.com/p/DekgM8QRWNu/",
+   "author": "leonyxai",
+   "author_url": "https://www.instagram.com/leonyxai/",
+   "date": "2026-10-16",
    "following": false,
    "confidence": "high"
   },
@@ -18064,6 +18212,24 @@
    "author": "officialjadenwilliams",
    "author_url": "https://www.instagram.com/officialjadenwilliams/",
    "date": "2026-10-02",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "Dutch police arrest an alleged ShinyHunters leader, FBI explains the model",
+   "synopsis": "The Dutch National Police announced the arrest of one of the alleged leaders of ShinyHunters, a group tied to cyberattacks in the United States, the Netherlands and worldwide, with the Dutch High-Tech Crime Unit making the arrest under Dutch law. The FBI frames this as its new Cyber Strategy working as designed under what it calls the best-athlete model, where whichever partner holds the strongest authority and access takes the lead. The post credits the Dutch police and the industry partners who shared intelligence during the investigation.",
+   "keywords": [
+    "ShinyHunters",
+    "FBI",
+    "Dutch National Police",
+    "cybercrime",
+    "law enforcement"
+   ],
+   "url": "https://www.instagram.com/p/Dd34LfxDf9Y/",
+   "author": "fbi",
+   "author_url": "https://www.instagram.com/fbi/",
+   "date": "2026-09-29",
    "following": false,
    "confidence": "high"
   },
@@ -19104,8 +19270,8 @@
     "Ultralytics"
    ],
    "url": "https://www.instagram.com/p/DTnnjT8iLTK/",
-   "author": "martin.dev.saas",
-   "author_url": "https://www.instagram.com/martin.dev.saas/",
+   "author": "martindevsaas",
+   "author_url": "https://www.instagram.com/martindevsaas/",
    "date": "2026-01-17",
    "following": false,
    "confidence": "high"
@@ -19160,23 +19326,6 @@
    "author": "loic.cnn",
    "author_url": "https://www.instagram.com/loic.cnn/",
    "date": "2025-12-16",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "IA",
-   "title": "Clever AI Humanizer aimed at defeating AI detectors",
-   "synopsis": "The post presents Clever AI Humanizer as a tool that rewrites AI-generated text in seconds, with the explicit purpose of tricking AI detectors. The creator frames it as essential for ChatGPT users. The tool is named directly in the caption, with no usage detail beyond the claim.",
-   "keywords": [
-    "AI humanizer",
-    "AI detection",
-    "ChatGPT",
-    "text rewriting"
-   ],
-   "url": "https://www.instagram.com/p/DRCaQSxErzC/",
-   "author": "codewithharshad",
-   "author_url": "https://www.instagram.com/codewithharshad/",
-   "date": "2025-11-14",
    "following": true,
    "confidence": "high"
   },
@@ -19792,6 +19941,24 @@
    "date": "2025-01-02",
    "following": false,
    "confidence": "low"
+  },
+  {
+   "folder": "IA",
+   "title": "A free website that strips unwanted lighting out of your photos",
+   "synopsis": "A free browser tool that removes unwanted lighting from a photo so you can rebuild correct lighting and shadows, pitched mainly at making custom thumbnails in seconds. The workflow shown is as short as it sounds: upload the image, press run, let it reprocess the photo, then download the result. The creator never names the product in either the caption or the voiceover, gating the link behind a comment.",
+   "keywords": [
+    "AI photo editing",
+    "relighting",
+    "shadow removal",
+    "thumbnails",
+    "web tool"
+   ],
+   "url": "https://www.instagram.com/p/DERwJLytaok/",
+   "author": "rourke",
+   "author_url": "https://www.instagram.com/rourke/",
+   "date": "2025-01-01",
+   "following": true,
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -21038,7 +21205,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Ten Marrakesh recommendations, named",
    "synopsis": "The Spanish-language mini-guide lists what the caption only promised: the Koutoubia Mosque as the city's emblem (noting Seville's Giralda was modelled on it), sunset terraces with Nobu as a favourite that also works all day, an open-air market for traditional clothing and jackets, the chaotic square near the mosque that the creator argues captures Marrakesh's spirit, and a wander through the Medina and souk to watch the artisans work. For museums she points to the Yves Saint Laurent museum and the Majorelle gardens, and for the authentic experience local restaurants, a riad and a hammam. She closes on the climate and the gardens of La Mamounia, and asks for further recommendations in the comments.",
    "keywords": [
@@ -21056,7 +21223,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Ten Casablanca venues, handed over as a tag list",
    "synopsis": "A French post whose entire value is the account list for ten Casablanca venues: Table 3, L'Avenue, Le 7 Ciel, Xing Xing, Danolitaaa, Hotel Le Doge, Darua, Marion, Enso and Annabels. The creator adds that they also tracked down the account for Jean de Jacques. No individual reviews are offered.",
    "keywords": [
@@ -21074,7 +21241,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Square by Onomo Collection, an Art Deco boutique hotel in Gauthier",
    "synopsis": "A French note on the newly opened Square by Onomo Collection, a boutique hotel that pairs contemporary hospitality with respect for the Art Deco architectural heritage of the Gauthier district. The emphasis is on the building as much as the service. It is an accommodation lead rather than a stay review.",
    "keywords": [
@@ -21092,7 +21259,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Lime Tree opens in Rabat",
    "synopsis": "A new-opening note for Lime Tree in Rabat, described as offering fresh vibes, good food and a place to unwind. The hashtags point to a terrace and an evening programme with dancers. It is an opening flag rather than a menu review.",
    "keywords": [
@@ -21109,7 +21276,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Calm Street, a 120-dirham tapas board in central Tangier",
    "synopsis": "The transcript shows Calm Street is the restaurant's name, not a description, and that the creator was surprised by the quality from such a small room. They tested the evening menu's tapas assortment, a gourmet selection of small bites with charcuterie, cheese, house croquettes and seafood, designed to share between two and priced at only 120 dirhams, followed by a well-cooked salmon dish. They rate the value highly and recommend it for dinners, brunches or a quiet coffee, placing it in the city centre near the Roxy, opposite restaurant Eldorado.",
    "keywords": [
@@ -21127,7 +21294,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "The 46th Assilah Art Festival turns the white walls into murals",
    "synopsis": "An artist's post about joining sixteen others for the forty-sixth edition of the Assilah Art Festival, transforming the town's white walls into murals. The creator urges people to visit during that week. It documents a recurring public-art festival in northern Morocco.",
    "keywords": [
@@ -21145,7 +21312,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Domus Bistro, the most aesthetic coffee in Tangier",
    "synopsis": "A short post naming Domus Bistro Specialty Coffee as the most aesthetic coffee venue in Tangier. The claim is about the look of the place as much as the coffee. The venue tag is the actionable detail.",
    "keywords": [
@@ -21162,7 +21329,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "A Ramadan iftar experience at the Kenzi Tower Hotel",
    "synopsis": "A Ramadan-season post documenting an iftar experience hosted at the Kenzi Tower Hotel, tagged under the creator's own iftar series. The caption is hashtags and the venue tag rather than a review. It establishes the venue and the occasion but no menu or pricing.",
    "keywords": [
@@ -21179,7 +21346,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Pancakes & Wafflez in Bourgogne, non-stop brunch until 8pm",
    "synopsis": "A service announcement from Pancakes & Wafflez on Rue Ain Oulmes in the Bourgogne district of Casablanca. Brunch runs non-stop from 10:00 to 20:00. The all-day window is the practical detail that distinguishes it.",
    "keywords": [
@@ -21196,7 +21363,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "A Tangier seafront terrace facing Spain, with the full price list",
    "synopsis": "The transcript reveals the secret spot as a terrace directly facing the Mediterranean and, across it, Spain. The breakfast formula is 100 dirhams or about ten euros, which the creator concedes sounds steep but calls generous enough for two people. Other prices given are orange juice and tea at 40 dirhams each, tagine from 100, pizza at 60 and Friday couscous at 100; they rate the setting exceptional and worth doing at least once in Tangier.",
    "keywords": [
@@ -21214,7 +21381,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Kool Smoothies opens in Marrakesh, with the creator's order",
    "synopsis": "A new-opening post for Kool Smoothies in Marrakesh, where the creator sets out their personal KoolMenu. The picks are a Kool Kid drink, the Kool salad, a chicken and avocado sandwich and a stuffed date they describe as outstanding. It is an order-level recommendation rather than a full review.",
    "keywords": [
@@ -21232,7 +21399,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Restaurant El Amrani, 40-dirham Friday couscous in the Tangier medina",
    "synopsis": "The transcript supplies both the venue and walking directions the caption withheld. In the Tangier medina, from where the bureaux de change are, take the small alley on the left, go down about twenty metres, turn right onto the street the audio renders as rue Fraie Siméhi and follow it to the very end: Restaurant El Amrani. The Friday chicken-and-vegetable couscous arrives in five minutes flat and costs 40 dirhams, roughly four euros, which the creator calls consistently excellent and genuinely cheap.",
    "keywords": [
@@ -21250,7 +21417,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "The five best coffee spots in Casablanca, with ratings",
    "synopsis": "A French ranking of Casablanca coffee venues carrying their review scores. La Terrasse Jasmin at Hôtel Le Casablanca leads at 4.7 stars for the best view and a refined atmosphere, followed by Café Four Seasons at 4.6 for a luxurious setting with high-end service, then West 91 at 4.5 for its view and atmosphere. The star ratings make the list directly comparable.",
    "keywords": [
@@ -21268,7 +21435,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Rabat's African record-holders and its key heritage sites",
    "synopsis": "An Arabic-language post correcting misconceptions about Morocco's capital by listing where Rabat leads Africa: the largest theatre, the largest bus station, the largest swimming pool, the largest railway station, one of the tallest towers and the longest bridge, the last two in Salé. It then recommends the main heritage sites: Chellah, the Hassan Tower, the Mausoleum of Mohammed V, the Oudayas and the old medina. It reads as a civic-pride guide to the city.",
    "keywords": [
@@ -21286,7 +21453,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Kalyptus Luxury Camp at Lalla Takerkoust, with the full price list",
    "synopsis": "A detailed French review of Kalyptus Luxury Camp at Lake Lalla Takerkoust, roughly an hour and sixty kilometres from Marrakech, where the creator found the calm and the landscape perfect. Lunch and day passes are available by reservation, with starters at 80 to 110 dirhams, mains 80 to 190, desserts 50 to 65, fruit juices 50, cocktails 65 and coffee 30. Accommodation starts at 2,200 dirhams and a phone number is given.",
    "keywords": [
@@ -21304,7 +21471,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "La Dune Blanche at Dakhla",
    "synopsis": "A pin post for La Dune Blanche, the white sandbar at Dakhla in southern Morocco, with a videographer credit. The caption is the location and credit only. It is a landmark bookmark with no access or timing detail.",
    "keywords": [
@@ -21321,7 +21488,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Villa Carlton, a family cafe in Tangier",
    "synopsis": "The Arabic voiceover names the venue the caption only hinted at: Villa Carlton in Tangier. The creator describes it as a very good cafe with both indoor and outdoor seating, roomy enough to suit a family or a group of friends, and rates the food well. The closing line asks viewers to comment on how they found it.",
    "keywords": [
@@ -21339,7 +21506,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Moroccan lamb tagine with apricots, prunes and almonds",
    "synopsis": "A recipe reel for a Moroccan lamb tagine built on dried apricots, prunes and almonds. The caption states the dish and its components without listing quantities or method. It is a cooking reference rather than a venue tip.",
    "keywords": [
@@ -21357,7 +21524,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Depression nil, Tangier one",
    "synopsis": "A mood-driven reel whose caption is a scoreline putting Tangier ahead of depression. There is no venue, activity or location detail. It functions as destination sentiment only.",
    "keywords": [
@@ -21373,7 +21540,7 @@
    "confidence": "low"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Fendak Dar Dbagh, a new café in the Tangier medina",
    "synopsis": "An Arabic-captioned post flagging Fendak Dar Dbagh as a new café worth visiting in Tangier. The hashtags locate it in the old medina. The venue name is the actionable element.",
    "keywords": [
@@ -21390,7 +21557,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "One of the beautiful places in Tangier",
    "synopsis": "A scenic reel captioned only as one of the beautiful places in Tangier. No venue, street or viewpoint is named. The location can only be recognised from the visuals.",
    "keywords": [
@@ -21406,7 +21573,7 @@
    "confidence": "low"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Pink Art in Temara rated 10 out of 10",
    "synopsis": "A short endorsement scoring Pink Art a perfect ten, with the address given as Temara, Wifaq, opposite the Carrefour. The hashtags place it as a patisserie doing both sweet and savoury, in the Rabat area. The score and the landmark-based address are the substance.",
    "keywords": [
@@ -21424,7 +21591,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Pierre Hermé's 220-dirham millefeuille at La Mamounia",
    "synopsis": "An Arabic-captioned post on Le Menzeh by Pierre Hermé inside Hôtel La Mamounia on Avenue Bab Jdid in Marrakech. Two prices are given: the 2000 Feuilles millefeuille at 220 dirhams and the Corne de Gazelle Mamounia at 189. The creator's reaction flags the price as steep.",
    "keywords": [
@@ -21442,7 +21609,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Ourika valley near Marrakech",
    "synopsis": "A location-pin reel for Ourika near Marrakech, with a prompt to tag someone you would visit with. The caption gives the place name and nothing further. No route, venue or timing detail is included.",
    "keywords": [
@@ -21459,7 +21626,7 @@
    "confidence": "low"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Essaouira's vibe, just Moroccan",
    "synopsis": "A short French caption asking whether viewers also love the vibe, concluding it is not beautiful so much as simply Moroccan, with Essaouira tagged. No venue or activity is named. The sentiment carries the post rather than any detail.",
    "keywords": [
@@ -21475,7 +21642,7 @@
    "confidence": "low"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "La Vue Tanger in Ghandour, with dish prices",
    "synopsis": "A food review of La Vue Tanger in the Ghandour area of Tangier. The caption lists prices in dirhams: salade pêcheur at 85, spaghetti royal at 125 and chicken cordon bleu at 110. The pricing detail is the substance of the post.",
    "keywords": [
@@ -21493,7 +21660,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "A Tangier night walk, captioned with sparkles",
    "synopsis": "A night-photography reel whose caption is nothing but sparkle emoji followed by hashtags for Tangier, the medina and night walks. No location, venue or subject is stated in the text. The content is only identifiable from the video.",
    "keywords": [
@@ -21509,7 +21676,7 @@
    "confidence": "low"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Archival French protectorate newsreel on Morocco, 1912 to 1914",
    "synopsis": "The audio is not a travel reel but archival colonial newsreel narration about Morocco under the French protectorate. It opens on a register about Moroccan craftsmanship and the love of things well made, then shifts into period propaganda describing Morocco in 1912 as in decline, saved by a resident general who restored order between 1912 and 1914 as dissidence receded. The clip is a historical document rather than contemporary travel content.",
    "keywords": [
@@ -21527,7 +21694,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Six of the best pools in the Moroccan desert",
    "synopsis": "A travel post ranking six desert pools in Morocco and asking viewers which they would choose. It comes from a wider Morocco road trip, with more of the route in the account's story highlights. The format is visual shortlisting for accommodation with a pool.",
    "keywords": [
@@ -21544,7 +21711,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "Dakhla, Morocco",
    "synopsis": "A save-this-post reel on Dakhla in Morocco, with a request to DM for the video credit. The caption is the place name plus a long tail of unrelated Moroccan travel and food hashtags. No activity, venue or practical detail is given.",
    "keywords": [
@@ -21560,7 +21727,7 @@
    "confidence": "low"
   },
   {
-   "folder": "Morocco ",
+   "folder": "Morocco",
    "title": "A full day in Marrakech: Café Bacha, the Sultana and tangia at a petrol station",
    "synopsis": "A French day-plan for Marrakech that starts with a cheap breakfast inside a palace at Café Bacha, hidden behind a riad, which the creator credits with the best coffee selection in Morocco, taken with a brioche au amlou. The day moves through the medina for local shopping, then a secret alleyway to the Sultana, a thousand-and-one-nights palace for afternoon tea or an evening cocktail. Lunch is the best local tangia, served improbably at a petrol station with its own butcher on site, bread straight from the oven and meat cooked for hours; afterwards they recommend Marrakech Insider, a group of biker guides who show the city's secrets.",
    "keywords": [
@@ -21682,7 +21849,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Scrapper ",
+   "folder": "Scrapper",
    "title": "Browser-Use: free open-source rival to AI browser agents",
    "synopsis": "While attention was on ChatGPT Agent and Claude Computer Use, a developer released Browser-Use, a free open-source framework that does almost the same thing. It lives on GitHub and lets an AI drive a web browser to complete tasks autonomously. The video pitches it as a game changer for virtual assistants and automation builders.",
    "keywords": [
@@ -21700,7 +21867,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Scrapper ",
+   "folder": "Scrapper",
    "title": "ScrapeGraph AI does in free what Apify and Bright Data charge for",
    "synopsis": "An Italian developer released ScrapeGraph AI under an MIT licence, free forever, and it has already gathered 23,000 stars. You give it a URL and describe what you want in plain English, and the AI handles the rest — LinkedIn profiles, email addresses, Twitter accounts, Amazon, Zillow, Glassdoor — including multi-page scraping at scale. The creator's economic point is that Apify charges $49 a month and Bright Data $500, while agencies are already billing clients $5,000 per scraping project using this free tool.",
    "keywords": [
@@ -21718,7 +21885,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Scrapper ",
+   "folder": "Scrapper",
    "title": "Scrapling: 800x faster scraper that dodges Cloudflare",
    "synopsis": "A French video promoting Scrapling, a scraper billed as 800 times faster than existing tools, installable in 30 seconds via Claude Code. It reportedly bypasses Cloudflare without detection, enabling claims like 10,000 leads in one night with zero banned IPs. It is presented as compatible with OpenAI Codex and other agent tooling.",
    "keywords": [
@@ -21736,7 +21903,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Scrapper ",
+   "folder": "Scrapper",
    "title": "Install Scrapling in 30 seconds with Claude Code",
    "synopsis": "The pitch: hand Claude Code a GitHub link and 30 seconds later it has installed Scrapling, described as the most powerful scraping tool in the world. The tool claims to be 800 times faster than anything else and to get around Cloudflare protections. A free installation guide is offered to viewers who comment 'Scrap'.",
    "keywords": [
@@ -21753,7 +21920,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Scrapper ",
+   "folder": "Scrapper",
    "title": "ScrapeGraph-AI threatens paid scraping platforms",
    "synopsis": "A developer released ScrapeGraph-AI on GitHub, an open-source LLM-powered scraping tool that has already collected over 23,000 stars. The video claims it is replacing paid scraping platforms costing around 40,000 rupees a month. It frames the project as the moment free open-source AI killed the paid web-scraping market.",
    "keywords": [
@@ -21770,7 +21937,7 @@
    "confidence": "high"
   },
   {
-   "folder": "Scrapper ",
+   "folder": "Scrapper",
    "title": "'Ultimate Web Scraper' Chrome extension demo",
    "synopsis": "A short demo naming the Chrome extension 'Ultimate Web Scraper' as the tool being showcased. The angle is no-code data extraction directly from the browser for automation, e-commerce, and productivity use cases. Details on capabilities are thin in the caption, but the tool itself is explicitly identified.",
    "keywords": [
@@ -21787,7 +21954,7 @@
    "confidence": "high"
   },
   {
-   "folder": "structural society changes ",
+   "folder": "structural society changes",
    "title": "A GitHub repo of design prompts that transform NotebookLM slide decks",
    "synopsis": "The creator argues NotebookLM's default slide output is merely fine, and that getting genuinely striking decks requires strong design prompts. He points to a GitHub repository holding dozens of design prompts that completely change the look of NotebookLM slides. The link is offered to commenters.",
    "keywords": [
@@ -21804,7 +21971,7 @@
    "confidence": "high"
   },
   {
-   "folder": "structural society changes ",
+   "folder": "structural society changes",
    "title": "Bezos reportedly raising $100bn to buy the physical economy, not AI apps",
    "synopsis": "Drawing on his contact with billionaire business angels, the creator reports Jeff Bezos is in talks to raise a fund of over $100 billion — larger than most private-equity houses can raise — to acquire companies in ageing industries and rebuild them with AI. His argument is that while the media debates an AI bubble and funding rounds concentrate on new models and apps, Bezos is looking elsewhere entirely. The targets are factories, logistics, production lines, inventory, bottlenecks, underused machinery and obsolete ERP systems — the real physical economy.",
    "keywords": [
