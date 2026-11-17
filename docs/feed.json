@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-16T05:23:48+00:00",
+ "generated_at": "2026-11-17T09:43:53+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -3509,6 +3509,24 @@
   },
   {
    "folder": "AI.Biz",
+   "title": "A free Claude Code skill for agency-quality websites",
+   "synopsis": "Argues that Claude Code's default output makes every website look the same, and that a free skill fixes it — producing professional, agency-quality interactive sites in under ten minutes. It works from your own brand guidelines plus advanced animations and pre-built designs, then runs an AI feedback loop that opens a browser, screenshots the page and corrects design issues automatically from a single prompt. The creator frames it as billable work at around 5K per site, but gates the link behind a comment, so the skill is never actually named — neither in the caption nor in the audio.",
+   "keywords": [
+    "Claude Code",
+    "AI web design",
+    "brand guidelines",
+    "design feedback loop",
+    "agent automation"
+   ],
+   "url": "https://www.instagram.com/p/DfpdKA7yGl-/",
+   "author": "drcintas",
+   "author_url": "https://www.instagram.com/drcintas/",
+   "date": "2026-11-12",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Biz",
    "title": "Claude Opus driving an automated prediction-market trading bot",
    "synopsis": "The reel claims someone wired Anthropic's top Opus model into a fully automated trading system that grew $200 into roughly $4,000 in under 48 hours. The setup has Opus continuously screening some 416 markets, scoring each one and placing trades only on the single highest-ranked opportunity, running unattended around the clock. The creator reports replicating it in about 20 minutes with a $50 stake and rates the result positively, though the figures are the creator's own unverified claims rather than audited performance.",
    "keywords": [
@@ -4077,6 +4095,25 @@
    "author": "jb.roy_",
    "author_url": "https://www.instagram.com/jb.roy_/",
    "date": "2026-05-17",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.CODE",
+   "title": "Six AI releases in 60 seconds, weighted to local and open source",
+   "synopsis": "A rapid countdown of six AI releases from the week of 15 November 2026, most of them local-first or open source. The productivity tier covers Yogurt, which takes private meeting notes without a bot joining the call and splits next steps by person; Cicada, offering live subtitles, real-time translation and meeting notes on Mac, Windows, Linux and Android; and n8n's Nod, a free open-source personal agent that runs on your own machine with its own browser across Gmail, Calendar and Slack. The model tier tops it: Anthropic's Claude Fable 5.2 (better coding, reasoning and vision, up to 30% faster and 20% cheaper), smolmaxxing running a 16-billion-parameter model on a 1GB TV box and even a 2013 iPad, and Edge0 open-sourcing a 145-billion-parameter model that runs entirely on a laptop at over 80 tokens a second with ~10B active.",
+   "keywords": [
+    "Claude Fable 5.2",
+    "n8n Nod",
+    "Edge0",
+    "Cicada",
+    "local LLM",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DfxHGrJyuQc/",
+   "author": "drcintas",
+   "author_url": "https://www.instagram.com/drcintas/",
+   "date": "2026-11-15",
    "following": true,
    "confidence": "high"
   },
@@ -5289,24 +5326,6 @@
    "author": "laforet.dev",
    "author_url": "https://www.instagram.com/laforet.dev/",
    "date": "2026-01-08",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.CODE",
-   "title": "Une extension Chrome qui réécrit les prompts ChatGPT et Claude en un clic",
-   "synopsis": "L'extension s'installe depuis le Chrome Web Store et n'agit que sur ChatGPT et Claude, où elle ajoute un bouton Optimize Prompt dans l'interface. Un seul clic transforme une saisie brouillonne en prompt structuré, en appliquant des techniques de prompt engineering établies comme l'attribution d'un rôle, l'ajout de contexte et la pose de conditions. Le prompt optimisé reste modifiable avant envoi, et l'auteur réserve le lien de téléchargement à ceux qui commentent extension.",
-   "keywords": [
-    "extension Chrome",
-    "prompt engineering",
-    "ChatGPT",
-    "Claude",
-    "optimisation de prompt"
-   ],
-   "url": "https://www.instagram.com/p/DS-Xh-kgoi8/",
-   "author": "ia.boss.officiel",
-   "author_url": "https://www.instagram.com/ia.boss.officiel/",
-   "date": "2026-01-01",
    "following": true,
    "confidence": "high"
   },
@@ -7968,6 +7987,25 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "Six AI releases in 60 seconds, weighted to local and open source",
+   "synopsis": "A rapid countdown of six AI releases from the week of 15 November 2026, most of them local-first or open source. The productivity tier covers Yogurt, which takes private meeting notes without a bot joining the call and splits next steps by person; Cicada, offering live subtitles, real-time translation and meeting notes on Mac, Windows, Linux and Android; and n8n's Nod, a free open-source personal agent that runs on your own machine with its own browser across Gmail, Calendar and Slack. The model tier tops it: Anthropic's Claude Fable 5.2 (better coding, reasoning and vision, up to 30% faster and 20% cheaper), smolmaxxing running a 16-billion-parameter model on a 1GB TV box and even a 2013 iPad, and Edge0 open-sourcing a 145-billion-parameter model that runs entirely on a laptop at over 80 tokens a second with ~10B active.",
+   "keywords": [
+    "Claude Fable 5.2",
+    "n8n Nod",
+    "Edge0",
+    "Cicada",
+    "local LLM",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DfxHGrJyuQc/",
+   "author": "drcintas",
+   "author_url": "https://www.instagram.com/drcintas/",
+   "date": "2026-11-15",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Raea, an open-source creative engine in Rust that passed 700 GitHub stars",
    "synopsis": "Raea is a free, open-source creative engine built with Rust, Bevy and Dioxus, written by someone with fifteen years in video editing and motion graphics who wanted an actual engine rather than another AI video wrapper or browser-based rendering workaround. It handles video rendering, motion graphics, 3D scenes, shaders and AI-driven workflows without a browser in the loop. Its distinguishing claim is that AI agents can programmatically build, edit, animate and render, rather than merely generating clips from text; it has gone from a previous best of 59 stars to over 700.",
    "keywords": [
@@ -9133,24 +9171,6 @@
    "date": "2026-09-16",
    "following": false,
    "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "Open-source script-to-video pipeline that renders a full production (tool unnamed)",
-   "synopsis": "The reel demonstrates an open-source video tool that takes a written script and returns a finished production, handling characters, episodes, scenes, storyboard, voiceover, editing and final export in one automated chain. Because it is open source it can be run locally, and the creator says short drama ads and product videos are the main uses so far. The tool is never named in either the caption or the audio - the link is released only to commenters - so the specific project cannot be identified from this post.",
-   "keywords": [
-    "script-to-video",
-    "open source",
-    "AI video production",
-    "storyboarding",
-    "comment-gated"
-   ],
-   "url": "https://www.instagram.com/p/DdTYDZQP3K6/",
-   "author": "sebintel",
-   "author_url": "https://www.instagram.com/sebintel/",
-   "date": "2026-09-15",
-   "following": true,
-   "confidence": "low"
   },
   {
    "folder": "AI.Models and apps",
@@ -11130,6 +11150,24 @@
   },
   {
    "folder": "AI.Video",
+   "title": "Eight ways to animate a still so it moves like its own material",
+   "synopsis": "A carousel of eight animation prompts whose point is that each still should move according to the material it depicts, instead of receiving one generic motion pass. The examples run from a tin toy's wind-up waddle and ceramic that bends only at the joints, to flat fabric appliqué layers, 1950s-cartoon dead-still holds broken by sudden snaps, and woodblock prints cut to kabuki beats. All eight are built in Picsart Flow with Seedance 2.5, each resolving on a deliberate final frame with sound design already included.",
+   "keywords": [
+    "Seedance 2.5",
+    "Picsart Flow",
+    "image-to-video",
+    "animation prompts",
+    "stop motion"
+   ],
+   "url": "https://www.instagram.com/p/DfroHrACLMz/",
+   "author": "ai.withphil",
+   "author_url": "https://www.instagram.com/ai.withphil/",
+   "date": "2026-11-13",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
    "title": "Meta Edits lands on desktop and connects to Claude over MCP",
    "synopsis": "Edits, the Meta mobile video editing and content creation app and a direct competitor to CapCut, is now available as a Mac desktop application. The walkthrough shows how to connect it to an AI agent: open Settings, then Account, General, Automations, enable the automation servers, and under the connect-an-AI-client option copy the provided command into Claude Code or any agent you prefer, which configures the MCP connection itself. The read is that this positions Edits as a serious CapCut rival, since an agent plus Edits now gets close to what CapCut offers.",
    "keywords": [
@@ -12345,24 +12383,6 @@
    "url": "https://www.instagram.com/p/DcL8CNmCBKW/",
    "author": "itstundeanthony",
    "author_url": "https://www.instagram.com/itstundeanthony/",
-   "date": "2026-08-18",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
-   "title": "A product ad from one image, storyboarded by AI",
-   "synopsis": "A setup for producing a professional-looking product commercial with no ad budget. One product image is expanded into a nine-panel storyboard, then animated. The output is a finished ad ready to post.",
-   "keywords": [
-    "AI advertising",
-    "storyboard",
-    "product video",
-    "AI video",
-    "marketing automation"
-   ],
-   "url": "https://www.instagram.com/p/DcLB8Ktnfcd/",
-   "author": "sferro.ai",
-   "author_url": "https://www.instagram.com/sferro.ai/",
    "date": "2026-08-18",
    "following": true,
    "confidence": "high"
@@ -17237,6 +17257,25 @@
    "author": "get2ai",
    "author_url": "https://www.instagram.com/get2ai/",
    "date": "2026-11-08",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "cybersec",
+   "title": "A starter toolchain for hands-on penetration testing",
+   "synopsis": "Walks through the standard penetration-testing toolkit, framed as the do-it-yourself route rather than leaning on AI: practise inside a Linux VM against TryHackMe or Hack The Box, using Kali Linux if you want everything pre-installed. Reconnaissance goes to Nmap and SubFinder; web applications to Burp Suite for intercepting requests, FFUF for brute-forcing hidden directories and SQLMap once an injection point turns up, with Metasploit for running exploits, Aircrack for wireless and packet injection, and SET or Evilginx2 for social engineering and man-in-the-middle proxying. Post-exploitation names LinPEAS and WinPEAS for privilege-escalation paths, BloodHound and Impacket for mapping and traversing Windows Active Directory, and John the Ripper or Hashcat for cracking dumped hashes — the caption carrying an explicit educational-purposes-only notice about getting consent before testing property that is not yours.",
+   "keywords": [
+    "penetration testing",
+    "Kali Linux",
+    "Burp Suite",
+    "Metasploit",
+    "BloodHound",
+    "Hashcat"
+   ],
+   "url": "https://www.instagram.com/p/DfXDwQeu8JN/",
+   "author": "remonbiz",
+   "author_url": "https://www.instagram.com/remonbiz/",
+   "date": "2026-11-05",
    "following": true,
    "confidence": "high"
   },
