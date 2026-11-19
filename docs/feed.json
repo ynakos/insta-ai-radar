@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T07:45:07+00:00",
+ "generated_at": "2026-11-19T12:12:22+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -9856,23 +9856,6 @@
   },
   {
    "folder": "AI.pix",
-   "title": "Vintage editorial photography style, prompts by comment",
-   "synopsis": "A Spanish-language carousel showcasing a vintage editorial photography aesthetic applied to AI-generated portraits. The caption offers both the style description and the prompts by DM to anyone commenting PROMPTS. Beyond the style label, nothing about the generator or prompt construction is disclosed.",
-   "keywords": [
-    "vintage editorial",
-    "AI photography",
-    "prompt giveaway",
-    "fashion imagery"
-   ],
-   "url": "https://www.instagram.com/p/DctIRgjkfXu/",
-   "author": "vertix.ia",
-   "author_url": "https://www.instagram.com/vertix.ia/",
-   "date": "2026-08-31",
-   "following": true,
-   "confidence": "low"
-  },
-  {
-   "folder": "AI.pix",
    "title": "One photo into twelve ages: an age-progression sheet from 5 to 80",
    "synopsis": "Phil shares a prompt pair that takes a single uploaded photo and returns one sheet showing the same person at twelve ages, running 5, 8, 12, 16, 20, 25 then 30, 40, 50, 60, 70 and 80. He explains the trick is instructing the model to lock the subject's bone structure and age only skin, fat and hair, which keeps it recognisably one person across the sheet rather than twelve unrelated faces. He provides separate men's and women's variants, the men's version also ageing the stubble, and runs the whole thing in Picsart Flow on GPT Image 2.",
    "keywords": [
@@ -10575,6 +10558,24 @@
    "author": "prompty.ai",
    "author_url": "https://www.instagram.com/prompty.ai/",
    "date": "2026-06-18",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.pix",
+   "title": "A reusable prompt that turns football shots into World Cup splash-art posters",
+   "synopsis": "A bilingual Turkish/English carousel presenting a “WC Sketch Prompt” — a single reusable image-generation prompt that converts ordinary football visuals into collectible, poster-grade splash art built from brush strokes, paint bursts and tournament atmosphere. Its selling point is consistency across a series: the same prompt structure keeps one visual identity while adapting to each national team's colours, demonstrated on Brazil, Portugal, Spain, Morocco, Belgium and Argentina, with dynamic action poses and print-quality output aimed at social posts, portfolios and physical prints. The prompt text itself is withheld behind a comment gate, so the card describes the technique and its range rather than the prompt, and the hashtags point at ChatGPT as the target generator.",
+   "keywords": [
+    "ChatGPT image prompt",
+    "splash art",
+    "World Cup poster",
+    "AI sports design",
+    "prompt reuse"
+   ],
+   "url": "https://www.instagram.com/p/DZaNyw1DJGk/",
+   "author": "mertzabun.ai",
+   "author_url": "https://www.instagram.com/mertzabun.ai/",
+   "date": "2026-06-10",
    "following": true,
    "confidence": "high"
   },
@@ -17028,8 +17029,8 @@
     "objection handling"
    ],
    "url": "https://www.instagram.com/p/DCe0l7YKnrw/",
-   "author": "salesveterans",
-   "author_url": "https://www.instagram.com/salesveterans/",
+   "author": "davideljansales",
+   "author_url": "https://www.instagram.com/davideljansales/",
    "date": "2024-11-17",
    "following": false,
    "confidence": "high"
@@ -17562,24 +17563,6 @@
    "author": "information.ia",
    "author_url": "https://www.instagram.com/information.ia/",
    "date": "2026-08-22",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "cybersec",
-   "title": "Privacy hardware from Faraday sleeves to security keys",
-   "synopsis": "The carousel argues privacy is now about the technology you carry rather than passwords alone, as tracking and surveillance grow more sophisticated. It catalogues the available categories: RFID-blocking wallets, Faraday phone sleeves, camera lens detectors, GPS tracker finders, webcam covers, privacy screen protectors and hardware security keys, each addressing a different part of digital or physical privacy. The post is explicit that no single gadget can guarantee complete privacy.",
-   "keywords": [
-    "Faraday sleeve",
-    "RFID blocking",
-    "hardware security keys",
-    "GPS tracker detection",
-    "privacy gadgets"
-   ],
-   "url": "https://www.instagram.com/p/DcQ5e-Wkq8a/",
-   "author": "deeptech",
-   "author_url": "https://www.instagram.com/deeptech/",
-   "date": "2026-08-20",
    "following": true,
    "confidence": "high"
   },
@@ -18129,24 +18112,6 @@
    "author": "brushknight",
    "author_url": "https://www.instagram.com/brushknight/",
    "date": "2026-10-25",
-   "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "Hacking",
-   "title": "PS5 homebrew store Overdrive vanished from GitHub, then came back bigger",
-   "synopsis": "Overdrive is a PS5 homebrew project that reportedly disappeared from GitHub a day after launching, only to return with more features than before. It lists over 1,600 games behind a full store interface, with download management and automatic updates, aimed specifically at jailbroken consoles. The creator is explicit that this is an unofficial project for jailbroken PS5 consoles and not a PlayStation release, reading the repeated takedowns and returns as a sign of how fast the modding and homebrew scene moves.",
-   "keywords": [
-    "PS5",
-    "Overdrive",
-    "homebrew",
-    "jailbreak",
-    "GitHub takedown"
-   ],
-   "url": "https://www.instagram.com/p/DekgM8QRWNu/",
-   "author": "leonyxai",
-   "author_url": "https://www.instagram.com/leonyxai/",
-   "date": "2026-10-16",
    "following": false,
    "confidence": "high"
   },
@@ -20706,24 +20671,6 @@
    "url": "https://www.instagram.com/p/DdrNOXCzARa/",
    "author": "leobeckerdesign",
    "author_url": "https://www.instagram.com/leobeckerdesign/",
-   "date": "2026-09-24",
-   "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "IA.Avatar",
-   "title": "Hermes adds a Claude plugin that runs on your subscription, no API key",
-   "synopsis": "A Hermes plugin update reconnects Claude to the agent without requiring an API key or a separate usage bill, running instead on an existing Claude subscription. Users can switch between Opus, Sonnet, Haiku and Fable with a single line, and the creator says installation takes about three minutes via one command. Hermes keeps its memory, tools, browsing and approval flow throughout, so the agent can still read files, browse the web and check its own work inside existing workflows.",
-   "keywords": [
-    "Hermes",
-    "Claude",
-    "agent plugin",
-    "model switching",
-    "subscription auth"
-   ],
-   "url": "https://www.instagram.com/p/DdpkTHSlM8U/",
-   "author": "aiprofitlabdaily",
-   "author_url": "https://www.instagram.com/aiprofitlabdaily/",
    "date": "2026-09-24",
    "following": false,
    "confidence": "high"
