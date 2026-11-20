@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-19T12:12:22+00:00",
+ "generated_at": "2026-11-20T06:12:31+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -544,24 +544,6 @@
    "url": "https://www.instagram.com/p/DS-SFMODWe-/",
    "author": "drcintas",
    "author_url": "https://www.instagram.com/drcintas/",
-   "date": "2026-01-01",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI",
-   "title": "Une extension Chrome qui réécrit les prompts ChatGPT et Claude en un clic",
-   "synopsis": "L'extension s'installe depuis le Chrome Web Store et n'agit que sur ChatGPT et Claude, où elle ajoute un bouton Optimize Prompt dans l'interface. Un seul clic transforme une saisie brouillonne en prompt structuré, en appliquant des techniques de prompt engineering établies comme l'attribution d'un rôle, l'ajout de contexte et la pose de conditions. Le prompt optimisé reste modifiable avant envoi, et l'auteur réserve le lien de téléchargement à ceux qui commentent extension.",
-   "keywords": [
-    "extension Chrome",
-    "prompt engineering",
-    "ChatGPT",
-    "Claude",
-    "optimisation de prompt"
-   ],
-   "url": "https://www.instagram.com/p/DS-Xh-kgoi8/",
-   "author": "ia.boss.officiel",
-   "author_url": "https://www.instagram.com/ia.boss.officiel/",
    "date": "2026-01-01",
    "following": true,
    "confidence": "high"
@@ -1126,24 +1108,6 @@
   },
   {
    "folder": "AI",
-   "title": "Mixport, a free Google design tool aimed at graphic work",
-   "synopsis": "The post presents Mixport as a newly launched, completely free Google AI tool that could displace graphic designers. From a text description it generates posters, product banners, brand visuals, ads and full website layouts in seconds, across different styles, colours and layouts. Everything is one-click editable including backgrounds, fonts, colour palettes and spacing, with the link released by DM to anyone commenting AI.",
-   "keywords": [
-    "Mixport",
-    "Google AI",
-    "graphic design",
-    "banners",
-    "layout generation"
-   ],
-   "url": "https://www.instagram.com/p/DSD0irGj04b/",
-   "author": "assmooorre.ai",
-   "author_url": "https://www.instagram.com/assmooorre.ai/",
-   "date": "2025-12-09",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI",
    "title": "Turning a YouTube tutorial into a working n8n agent",
    "synopsis": "The creator describes building an n8n agent without following the tutorial manually: drop the YouTube link into Google AI Studio, have it produce a workflow description, convert that to JSON and paste it into n8n. The result is a functional agent assembled from someone else video walkthrough. The full guide is gated behind commenting the word Agent.",
    "keywords": [
@@ -1286,22 +1250,6 @@
   },
   {
    "folder": "AI",
-   "title": "A top-ranked site generator promoted without naming it",
-   "synopsis": "The caption claims the currently best-rated AI for website creation produces premium animated sites from a single prompt, with no code or configuration before deployment. The product itself is never named, so the ranking claim cannot be checked or reproduced. Identification depends on the video.",
-   "keywords": [
-    "AI web design",
-    "no-code",
-    "site generator"
-   ],
-   "url": "https://www.instagram.com/p/DRhtsDiAvPD/",
-   "author": "ia.boss.officiel",
-   "author_url": "https://www.instagram.com/ia.boss.officiel/",
-   "date": "2025-11-26",
-   "following": true,
-   "confidence": "low"
-  },
-  {
-   "folder": "AI",
    "title": "Silicon Valley interest in selecting smarter babies",
    "synopsis": "A French reflection on embryo selection for intelligence being seriously considered in Silicon Valley, set against the arrival of superintelligence. The creator poses it as a question of what counts as an unworthy parent in 2025 if such choices become available. It is an ethics provocation rather than reporting on a specific company.",
    "keywords": [
@@ -1402,6 +1350,24 @@
    "author": "hackonomics.ai",
    "author_url": "https://www.instagram.com/hackonomics.ai/",
    "date": "2025-10-22",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI",
+   "title": "Claude Desktop wired to the n8n API builds whole workflows from one prompt",
+   "synopsis": "The transcript lays out the full setup the caption only gestured at: install Claude Desktop and Node.js, paste the supplied command into a terminal, then in Claude's Settings → Developer → Edit Config add the MCP server block and substitute your own n8n instance URL and a freshly created n8n API key. A project called \"n8n Builder\" is then given a long system prompt as its instructions. After restarting Claude, plain-text requests produce complete, ready-to-import n8n agents — the prompt itself stays behind a comment gate.",
+   "keywords": [
+    "n8n",
+    "Claude Desktop",
+    "MCP",
+    "Node.js",
+    "workflow automation"
+   ],
+   "url": "https://www.instagram.com/p/DP6fWHnjHqV/",
+   "author": "greymatter_ai",
+   "author_url": "https://www.instagram.com/greymatter_ai/",
+   "date": "2025-10-17",
    "following": true,
    "confidence": "high"
   },
@@ -1513,6 +1479,23 @@
   },
   {
    "folder": "AI",
+   "title": "A copyable prompt for advanced JSON image profiles",
+   "synopsis": "The creator publishes the full prompt in the caption rather than gating it, instructing the model to decode an image into code with savage precision. It demands maximum detail, defining everything possible including the vibe, mood and style, and asks the model to think like a professional photographer and colour-grading expert. The closing instruction is to take its time because the task is about detail, not speed.",
+   "keywords": [
+    "JSON prompt",
+    "image profiling",
+    "colour grading",
+    "prompt engineering"
+   ],
+   "url": "https://www.instagram.com/p/DMpvCz2ycOR/",
+   "author": "growhouse.co",
+   "author_url": "https://www.instagram.com/growhouse.co/",
+   "date": "2025-08-28",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI",
    "title": "Seven paid AI tools paired with a free substitute each",
    "synopsis": "The transcript reads out the whole comparison the caption kept behind a DM gate, as monthly price pairs. ChatGPT at 20 dollars is set against Storm at zero, ElevenLabs at 22 against Chatterbox, Canva at 13 against Microsoft Designer, and Lovable at 20 against Trae AI. For video he pits Veo 3 at 75 dollars against Seedance at zero and Gemini's Veo 3 tier at 20 against Wan, and for agents Manus at 16 against a free alternative he pronounces as Zona.ai. Several names are audibly mangled and the spellings here are the closest plausible readings.",
    "keywords": [
@@ -1603,6 +1586,24 @@
    "date": "2025-07-02",
    "following": true,
    "confidence": "high"
+  },
+  {
+   "folder": "AI",
+   "title": "Copyright stripping, product VFX and an editing suite, none named",
+   "synopsis": "The transcript describes three tools without naming any, so the Change gate holds. The first takes an uploaded copyrighted image and an aspect ratio and returns a non-copyrighted version the creator says is sometimes better than the original, a legal framing worth treating sceptically. The second turns a product image, demonstrated on a Pepsi can, into a VFX marketing video with no skill required. The third bundles editing tools in one place: object removal, background clearing, recolouring and sky replacement.",
+   "keywords": [
+    "copyright stripping",
+    "product VFX",
+    "image editing suite",
+    "sky replacement",
+    "unnamed tools"
+   ],
+   "url": "https://www.instagram.com/p/DLJepwNT_gl/",
+   "author": "harshhhgautam",
+   "author_url": "https://www.instagram.com/harshhhgautam/",
+   "date": "2025-06-21",
+   "following": true,
+   "confidence": "low"
   },
   {
    "folder": "AI",
@@ -1865,6 +1866,25 @@
    "author": "co_ben_",
    "author_url": "https://www.instagram.com/co_ben_/",
    "date": "2026-04-29",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Agents",
+   "title": "SignuDoc: a self-hosted open-source e-signature stack pitched against DocuSign",
+   "synopsis": "A reel presenting SignuDoc, a free open-source document-signing app offered as a replacement for DocuSign, with the pitch built on seat cost: a 15-person team on DocuSign Business Pro is quoted at $8,100 a year against $0 per seat on SignuDoc (the comparison is the project's own). The described workflow is the familiar one end to end — upload a PDF, place signature boxes, send a link, signers complete it from a phone with no account, automatic reminders chase the stragglers, and everyone receives a sealed PDF plus an audit certificate. The differentiator claimed is ownership rather than features: it deploys to your own Vercel account under your own branding, and the author says a prompt will get Claude Code to deploy it for you — though both that prompt and the full setup guide are gated behind a comment, so the post shows the result and withholds the recipe.",
+   "keywords": [
+    "SignuDoc",
+    "DocuSign alternative",
+    "open-source e-signature",
+    "self-hosting",
+    "Vercel",
+    "Claude Code"
+   ],
+   "url": "https://www.instagram.com/p/Df7ViY6hNsV/",
+   "author": "alassafi.ai",
+   "author_url": "https://www.instagram.com/alassafi.ai/",
+   "date": "2026-11-19",
    "following": true,
    "confidence": "high"
   },
@@ -2837,24 +2857,6 @@
   },
   {
    "folder": "AI.Agents",
-   "title": "Hermes Agent branché gratuitement sur Qwen 3.6 Plus et Owl Alpha",
-   "synopsis": "Le post annonce une mise à jour gratuite d'Hermes Agent qui permet d'y connecter deux grands modèles sans frais, Qwen 3.6 Plus et Owl Alpha, crédités de mémoires plus larges que les modèles payants. Les usages promis sont la recherche de prospects, la rédaction d'e-mails et la recherche approfondie, en continu. La promesse de remplacer une équipe de recherche entière reste une affirmation commerciale non étayée.",
-   "keywords": [
-    "Hermes Agent",
-    "Qwen 3.6 Plus",
-    "Owl Alpha",
-    "prospection",
-    "deep research"
-   ],
-   "url": "https://www.instagram.com/p/DYQSkyxiaXo/",
-   "author": "aiexplained412",
-   "author_url": "https://www.instagram.com/aiexplained412/",
-   "date": "2026-05-12",
-   "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Agents",
    "title": "Le skill signé Boris Cherney qui couvre toutes les bonnes pratiques Claude Code",
    "synopsis": "Le post attribue au créateur de Claude Code, Boris Cherney, un skill présenté comme suffisant à lui seul. Il rassemblerait toutes les bonnes pratiques au même endroit : création d'agents, de commandes, de skills, de connexions, gestion de la mémoire, des paramètres, des workflows et de l'automatisation. L'auteur souligne qu'il procède de façon automatique en commençant par poser des questions sur le besoin, le lien étant envoyé par DM.",
    "keywords": [
@@ -3262,25 +3264,6 @@
    "author": "dupflodev",
    "author_url": "https://www.instagram.com/dupflodev/",
    "date": "2026-07-28",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Audio",
-   "title": "Voicebox 0.50: a local-first voice studio with full MCP integration",
-   "synopsis": "Closing a weekly GitHub roundup, the creator covers Voicebox at 34,000 stars — up 3,700 that week — released by Jamie Pine, the developer behind Spacedrive, as a complete local-first AI voice studio. It clones any voice from only three seconds of audio, generates speech in 23 languages across seven TTS engines including Alibaba's Qwen3 TTS, and offers a global keyboard shortcut for dictation in any application. The part he flags as genuinely interesting for developers is full MCP integration, meaning a Claude Code or Cursor agent can speak with your cloned voice via Model Context Protocol, all running locally so no audio data leaves the machine — an MIT open-source alternative to ElevenLabs and Wispr Flow.",
-   "keywords": [
-    "Voicebox",
-    "MCP",
-    "Qwen3 TTS",
-    "ElevenLabs",
-    "local-first",
-    "voice cloning"
-   ],
-   "url": "https://www.instagram.com/p/DaXtSTUu6nB/",
-   "author": "sebastien_heilig",
-   "author_url": "https://www.instagram.com/sebastien_heilig/",
-   "date": "2026-07-04",
    "following": true,
    "confidence": "high"
   },
@@ -6409,24 +6392,6 @@
   },
   {
    "folder": "AI.ETHICS",
-   "title": "MacroHard : l'entreprise logicielle sans employés comme test grandeur nature",
-   "synopsis": "Le post commente le projet MacroHard attribué à Elon Musk, une société logicielle revendiquée sans employés. L'auteur déplace l'intérêt du clin d'oeil à Microsoft vers la vraie question : savoir si une chaîne où l'IA conçoit, teste et livre peut remplacer un organigramme entier. Il souligne que le point sensible est la captation de la valeur par la propriété du capital plutôt que la prouesse technique.",
-   "keywords": [
-    "MacroHard",
-    "xAI",
-    "agents IA",
-    "futur du travail",
-    "automatisation"
-   ],
-   "url": "https://www.instagram.com/p/DSQq375jBkg/",
-   "author": "assmooorre.ai",
-   "author_url": "https://www.instagram.com/assmooorre.ai/",
-   "date": "2025-12-14",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.ETHICS",
    "title": "EU Parliament backs minimum age of 16 for social media",
    "synopsis": "7News Australia reports that the European Parliament voted in favour of imposing a minimum age of 16 on social media sites. The vote signals growing EU-level momentum for restricting minors' access to social platforms. It follows Australia's own pioneering under-16 social media ban and feeds the global child-online-safety debate.",
    "keywords": [
@@ -7067,24 +7032,6 @@
    "author_url": "https://www.instagram.com/adam.godigital/",
    "date": "2025-12-10",
    "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Grfx",
-   "title": "Mixport, a free Google design tool aimed at graphic work",
-   "synopsis": "The post presents Mixport as a newly launched, completely free Google AI tool that could displace graphic designers. From a text description it generates posters, product banners, brand visuals, ads and full website layouts in seconds, across different styles, colours and layouts. Everything is one-click editable including backgrounds, fonts, colour palettes and spacing, with the link released by DM to anyone commenting AI.",
-   "keywords": [
-    "Mixport",
-    "Google AI",
-    "graphic design",
-    "banners",
-    "layout generation"
-   ],
-   "url": "https://www.instagram.com/p/DSD0irGj04b/",
-   "author": "assmooorre.ai",
-   "author_url": "https://www.instagram.com/assmooorre.ai/",
-   "date": "2025-12-09",
-   "following": true,
    "confidence": "high"
   },
   {
@@ -9856,6 +9803,23 @@
   },
   {
    "folder": "AI.pix",
+   "title": "Vintage editorial photography style, prompts by comment",
+   "synopsis": "A Spanish-language carousel showcasing a vintage editorial photography aesthetic applied to AI-generated portraits. The caption offers both the style description and the prompts by DM to anyone commenting PROMPTS. Beyond the style label, nothing about the generator or prompt construction is disclosed.",
+   "keywords": [
+    "vintage editorial",
+    "AI photography",
+    "prompt giveaway",
+    "fashion imagery"
+   ],
+   "url": "https://www.instagram.com/p/DctIRgjkfXu/",
+   "author": "vertix.ia",
+   "author_url": "https://www.instagram.com/vertix.ia/",
+   "date": "2026-08-31",
+   "following": true,
+   "confidence": "low"
+  },
+  {
+   "folder": "AI.pix",
    "title": "One photo into twelve ages: an age-progression sheet from 5 to 80",
    "synopsis": "Phil shares a prompt pair that takes a single uploaded photo and returns one sheet showing the same person at twelve ages, running 5, 8, 12, 16, 20, 25 then 30, 40, 50, 60, 70 and 80. He explains the trick is instructing the model to lock the subject's bone structure and age only skin, fat and hair, which keeps it recognisably one person across the sheet rather than twelve unrelated faces. He provides separate men's and women's variants, the men's version also ageing the stubble, and runs the whole thing in Picsart Flow on GPT Image 2.",
    "keywords": [
@@ -10563,24 +10527,6 @@
   },
   {
    "folder": "AI.pix",
-   "title": "A reusable prompt that turns football shots into World Cup splash-art posters",
-   "synopsis": "A bilingual Turkish/English carousel presenting a “WC Sketch Prompt” — a single reusable image-generation prompt that converts ordinary football visuals into collectible, poster-grade splash art built from brush strokes, paint bursts and tournament atmosphere. Its selling point is consistency across a series: the same prompt structure keeps one visual identity while adapting to each national team's colours, demonstrated on Brazil, Portugal, Spain, Morocco, Belgium and Argentina, with dynamic action poses and print-quality output aimed at social posts, portfolios and physical prints. The prompt text itself is withheld behind a comment gate, so the card describes the technique and its range rather than the prompt, and the hashtags point at ChatGPT as the target generator.",
-   "keywords": [
-    "ChatGPT image prompt",
-    "splash art",
-    "World Cup poster",
-    "AI sports design",
-    "prompt reuse"
-   ],
-   "url": "https://www.instagram.com/p/DZaNyw1DJGk/",
-   "author": "mertzabun.ai",
-   "author_url": "https://www.instagram.com/mertzabun.ai/",
-   "date": "2026-06-10",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.pix",
    "title": "An AI celebrity portrait edit tagging Gal Gadot",
    "synopsis": "This is a silent visual post presenting an AI-generated or AI-edited celebrity portrait, tagged to Gal Gadot with a one-word caption. Transcription returned no speech at all, so no tool, model or prompt is disclosed anywhere in the post. It is saved as a visual reference rather than a technique.",
    "keywords": [
@@ -10662,24 +10608,6 @@
    "author": "dailyweb23",
    "author_url": "https://www.instagram.com/dailyweb23/",
    "date": "2026-01-29",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Robotics 🤖",
-   "title": "Figure 3 and the Helix fleet-learning system",
-   "synopsis": "The post describes Figure 3 as a five-foot-eight, 134-pound humanoid intended to live in homes doing laundry, dishes, drinks and package delivery, charging wirelessly through its feet while idle, with a stated roadmap of 12,000 homes within twelve months and 100,000 within four years. The creator argues the real story is not the hardware but Helix, the Figure AI training system, into which every robot streams its camera and sensor experience. A breakdown of both is gated behind commenting ROBOT.",
-   "keywords": [
-    "Figure 3",
-    "Helix",
-    "humanoid robots",
-    "fleet learning",
-    "home robotics"
-   ],
-   "url": "https://www.instagram.com/p/DTd0mGKDIjr/",
-   "author": "assmooorre.ai",
-   "author_url": "https://www.instagram.com/assmooorre.ai/",
-   "date": "2026-01-13",
    "following": true,
    "confidence": "high"
   },
@@ -18117,6 +18045,24 @@
   },
   {
    "folder": "Hacking",
+   "title": "PS5 homebrew store Overdrive vanished from GitHub, then came back bigger",
+   "synopsis": "Overdrive is a PS5 homebrew project that reportedly disappeared from GitHub a day after launching, only to return with more features than before. It lists over 1,600 games behind a full store interface, with download management and automatic updates, aimed specifically at jailbroken consoles. The creator is explicit that this is an unofficial project for jailbroken PS5 consoles and not a PlayStation release, reading the repeated takedowns and returns as a sign of how fast the modding and homebrew scene moves.",
+   "keywords": [
+    "PS5",
+    "Overdrive",
+    "homebrew",
+    "jailbreak",
+    "GitHub takedown"
+   ],
+   "url": "https://www.instagram.com/p/DekgM8QRWNu/",
+   "author": "leonyxai",
+   "author_url": "https://www.instagram.com/leonyxai/",
+   "date": "2026-10-16",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
    "title": "A 3D-printed 1980s brick phone that pairs with an iPhone",
    "synopsis": "The creator 3D printed a working 1980s brick phone so he can leave his iPhone and smartwatch in a drawer, stay focused and still take calls, joking that it is Focus Mode reinvented in hardware. The current version connects to the iPhone over Bluetooth, and he is building a standalone 4G version that will not need a phone at all. The build files are published on his site and the full build is on YouTube, with PCBWay credited as sponsor.",
    "keywords": [
@@ -20821,24 +20767,6 @@
   },
   {
    "folder": "IA.Avatar",
-   "title": "Free open-source alternative to HeyGen avatars",
-   "synopsis": "An open-source tool generates highly realistic AI avatars from a single photo plus an audio file. The creator positions it directly against HeyGen, with the difference being that it costs nothing. The video walks through what the tool produces before offering the links.",
-   "keywords": [
-    "AI avatar",
-    "HeyGen alternative",
-    "open source",
-    "photo to avatar",
-    "lip sync"
-   ],
-   "url": "https://www.instagram.com/p/Db0fe4Sk_LX/",
-   "author": "ia.boss.officiel",
-   "author_url": "https://www.instagram.com/ia.boss.officiel/",
-   "date": "2026-08-09",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "IA.Avatar",
    "title": "Character sheet prompts for consistent AI figures",
    "synopsis": "The account shares a set of character-sheet prompts for generating consistent figures across poses and views. The prompts are distributed to commenters. The account publishes regular AI prompt tips.",
    "keywords": [
@@ -21989,24 +21917,6 @@
    "author_url": "https://www.instagram.com/ai5050conference/",
    "date": "2026-01-21",
    "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "TECH NEWS",
-   "title": "MacroHard : l'entreprise logicielle sans employés comme test grandeur nature",
-   "synopsis": "Le post commente le projet MacroHard attribué à Elon Musk, une société logicielle revendiquée sans employés. L'auteur déplace l'intérêt du clin d'oeil à Microsoft vers la vraie question : savoir si une chaîne où l'IA conçoit, teste et livre peut remplacer un organigramme entier. Il souligne que le point sensible est la captation de la valeur par la propriété du capital plutôt que la prouesse technique.",
-   "keywords": [
-    "MacroHard",
-    "xAI",
-    "agents IA",
-    "futur du travail",
-    "automatisation"
-   ],
-   "url": "https://www.instagram.com/p/DSQq375jBkg/",
-   "author": "assmooorre.ai",
-   "author_url": "https://www.instagram.com/assmooorre.ai/",
-   "date": "2025-12-14",
-   "following": true,
    "confidence": "high"
   },
   {
