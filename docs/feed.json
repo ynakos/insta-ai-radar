@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:37:46+00:00",
+ "generated_at": "2026-12-03T04:26:51+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -1889,6 +1889,25 @@
   },
   {
    "folder": "AI.Agents",
+   "title": "Cicada, an open-source live interpreter that runs on your own laptop",
+   "synopsis": "alex_prompter presents Cicada, an open-source live interpreter that sits outside the meeting rather than joining it as a bot, so a Zoom client in Tokyo simply hears your English answers in Japanese while their Japanese arrives as English subtitles at the bottom of your screen. You hold one key to speak, and the first time interpreting is switched on it installs a virtual microphone in one click; it is free and fully local on Apple-silicon Macs, while Windows, Linux and Intel Macs need an AI service key. After the call the notes are already written - a summary, the counterpart's name and your to-dos, each to-do jumping back to the exact second it came up - though machine interpretation can miss nuance, so contracts and figures still want written confirmation.",
+   "keywords": [
+    "Cicada",
+    "live interpretation",
+    "Apple silicon",
+    "virtual microphone",
+    "meeting notes",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DgFw8w-xrJD/",
+   "author": "alex_prompter",
+   "author_url": "https://www.instagram.com/alex_prompter/",
+   "date": "2026-11-24",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Agents",
    "title": "SignuDoc: a self-hosted open-source e-signature stack pitched against DocuSign",
    "synopsis": "A reel presenting SignuDoc, a free open-source document-signing app offered as a replacement for DocuSign, with the pitch built on seat cost: a 15-person team on DocuSign Business Pro is quoted at $8,100 a year against $0 per seat on SignuDoc (the comparison is the project's own). The described workflow is the familiar one end to end — upload a PDF, place signature boxes, send a link, signers complete it from a phone with no account, automatic reminders chase the stragglers, and everyone receives a sealed PDF plus an audit certificate. The differentiator claimed is ownership rather than features: it deploys to your own Vercel account under your own branding, and the author says a prompt will get Claude Code to deploy it for you — though both that prompt and the full setup guide are gated behind a comment, so the post shows the result and withholds the recipe.",
    "keywords": [
@@ -3191,6 +3210,25 @@
    "author_url": "https://www.instagram.com/flowkify/",
    "date": "2026-01-08",
    "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Audio",
+   "title": "Cicada, an open-source live interpreter that runs on your own laptop",
+   "synopsis": "alex_prompter presents Cicada, an open-source live interpreter that sits outside the meeting rather than joining it as a bot, so a Zoom client in Tokyo simply hears your English answers in Japanese while their Japanese arrives as English subtitles at the bottom of your screen. You hold one key to speak, and the first time interpreting is switched on it installs a virtual microphone in one click; it is free and fully local on Apple-silicon Macs, while Windows, Linux and Intel Macs need an AI service key. After the call the notes are already written - a summary, the counterpart's name and your to-dos, each to-do jumping back to the exact second it came up - though machine interpretation can miss nuance, so contracts and figures still want written confirmation.",
+   "keywords": [
+    "Cicada",
+    "live interpretation",
+    "Apple silicon",
+    "virtual microphone",
+    "meeting notes",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DgFw8w-xrJD/",
+   "author": "alex_prompter",
+   "author_url": "https://www.instagram.com/alex_prompter/",
+   "date": "2026-11-24",
+   "following": true,
    "confidence": "high"
   },
   {
@@ -6756,6 +6794,25 @@
   },
   {
    "folder": "AI.Grfx",
+   "title": "Fifteen free GitHub repos for AI-driven motion graphics",
+   "synopsis": "quantacortex showcases fifteen free GitHub repositories for generative animation, demonstrated with a butterfly lifting off a blueprint, a paper village unfolding and a marble finding its way down a three-ramp machine, each clip starting from a different kind of instruction. The picks cover drawn loops with anidoodle, pop-up paper scenes with papercraft and look exploration with mg-styles-15, plus Blender MCP to drive Blender from Claude and HyperFrames to turn a video idea into a composition. Cleanup is left to rembg for background removal and Real-ESRGAN for sharpening soft footage, with the links to all fifteen repos parked in the post's first comment.",
+   "keywords": [
+    "HyperFrames",
+    "Blender MCP",
+    "anidoodle",
+    "rembg",
+    "Real-ESRGAN",
+    "motion graphics"
+   ],
+   "url": "https://www.instagram.com/p/DgaZQZdqdvj/",
+   "author": "quantacortex",
+   "author_url": "https://www.instagram.com/quantacortex/",
+   "date": "2026-12-01",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Grfx",
    "title": "Recreating any film's look from one phone take, via a Claude skill and Seedance 2.5",
    "synopsis": "The claim is that a single phone take can be restyled into the look of any named film, series or director — not as a colour filter, but by rebuilding the lighting, camera work and scene. The workflow runs a Claude skill over the footage, which transcribes the take with precise timestamps and writes the full prompt automatically, encoding the film's lighting and the director's camera moves with cuts landing word by word against the speech. That prompt and the original video then go into Seedance 2.5, replacing what the creator says previously required a colourist, a DP and a set.",
    "keywords": [
@@ -8026,6 +8083,44 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "Nine underrated Claude Code commands, all built in",
+   "synopsis": "kaizn_soze walks through nine Claude Code slash commands that ship by default with nothing to install, opening with /skill-doctor, which shows what each skill costs you in context against how often you actually used it, and /doctor prompt-audit, which puts CLAUDE.md and the instruction files under scrutiny on the premise that an overweight file is counterproductive. The workflow picks follow: /btw asks a side question without cutting the job in progress and can be forked, tested and merged; /rewind rolls Claude back on both the code and the conversation; /fewer-permission-prompts reads past sessions and pre-approves the read-only commands you keep approving by hand. He closes with /team-onboarding, which turns the last 30 days into a project primer, /advisor, where Claude consults a stronger model, /goal, which refuses to stop before your conditions are met, and his favourite /insights, which analyses the last 30 days and tells you what to optimise.",
+   "keywords": [
+    "Claude Code",
+    "slash commands",
+    "skill-doctor",
+    "prompt-audit",
+    "rewind",
+    "insights"
+   ],
+   "url": "https://www.instagram.com/p/DgX-zHpIf9D/",
+   "author": "kaizn_soze",
+   "author_url": "https://www.instagram.com/kaizn_soze/",
+   "date": "2026-12-01",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Cicada, an open-source live interpreter that runs on your own laptop",
+   "synopsis": "alex_prompter presents Cicada, an open-source live interpreter that sits outside the meeting rather than joining it as a bot, so a Zoom client in Tokyo simply hears your English answers in Japanese while their Japanese arrives as English subtitles at the bottom of your screen. You hold one key to speak, and the first time interpreting is switched on it installs a virtual microphone in one click; it is free and fully local on Apple-silicon Macs, while Windows, Linux and Intel Macs need an AI service key. After the call the notes are already written - a summary, the counterpart's name and your to-dos, each to-do jumping back to the exact second it came up - though machine interpretation can miss nuance, so contracts and figures still want written confirmation.",
+   "keywords": [
+    "Cicada",
+    "live interpretation",
+    "Apple silicon",
+    "virtual microphone",
+    "meeting notes",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DgFw8w-xrJD/",
+   "author": "alex_prompter",
+   "author_url": "https://www.instagram.com/alex_prompter/",
+   "date": "2026-11-24",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Six AI releases in 60 seconds, weighted to local and open source",
    "synopsis": "A rapid countdown of six AI releases from the week of 15 November 2026, most of them local-first or open source. The productivity tier covers Yogurt, which takes private meeting notes without a bot joining the call and splits next steps by person; Cicada, offering live subtitles, real-time translation and meeting notes on Mac, Windows, Linux and Android; and n8n's Nod, a free open-source personal agent that runs on your own machine with its own browser across Gmail, Calendar and Slack. The model tier tops it: Anthropic's Claude Fable 5.2 (better coding, reasoning and vision, up to 30% faster and 20% cheaper), smolmaxxing running a 16-billion-parameter model on a 1GB TV box and even a 2013 iPad, and Edge0 open-sourcing a 145-billion-parameter model that runs entirely on a laptop at over 80 tokens a second with ~10B active.",
    "keywords": [
@@ -9210,24 +9305,6 @@
    "date": "2026-09-16",
    "following": false,
    "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
-   "title": "Open-source script-to-video pipeline that renders a full production (tool unnamed)",
-   "synopsis": "The reel demonstrates an open-source video tool that takes a written script and returns a finished production, handling characters, episodes, scenes, storyboard, voiceover, editing and final export in one automated chain. Because it is open source it can be run locally, and the creator says short drama ads and product videos are the main uses so far. The tool is never named in either the caption or the audio - the link is released only to commenters - so the specific project cannot be identified from this post.",
-   "keywords": [
-    "script-to-video",
-    "open source",
-    "AI video production",
-    "storyboarding",
-    "comment-gated"
-   ],
-   "url": "https://www.instagram.com/p/DdTYDZQP3K6/",
-   "author": "sebintel",
-   "author_url": "https://www.instagram.com/sebintel/",
-   "date": "2026-09-15",
-   "following": true,
-   "confidence": "low"
   },
   {
    "folder": "AI.Models and apps",
@@ -17315,6 +17392,25 @@
    "author_url": "https://www.instagram.com/get2ai/",
    "date": "2026-11-08",
    "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "cybersec",
+   "title": "A $5 ESP32 board becomes a real AirTag on Apple's Find My network",
+   "synopsis": "709lab flashes the open-source OpenHaystack firmware onto a $5 ESP32 board and has it tracked by Apple's genuine Find My network, which works because an AirTag carries neither GPS nor SIM and merely shouts a public key over Bluetooth every few seconds. Every iPhone that walks past hears that key, attaches its own location, encrypts the report with the key and ships it to Apple, which cannot read it - only the private key, kept on the researcher's laptop, can. The uncomfortable part is the follow-up: researchers loaded a single board with thousands of rotating keys so a victim's phone never sees the same tracker twice and never fires an unwanted-tracking alert.",
+   "keywords": [
+    "OpenHaystack",
+    "ESP32",
+    "Apple Find My",
+    "AirTag",
+    "Bluetooth tracking",
+    "unwanted tracking alerts"
+   ],
+   "url": "https://www.instagram.com/p/DfZ3PWrlW8i/",
+   "author": "709lab",
+   "author_url": "https://www.instagram.com/709lab/",
+   "date": "2026-11-07",
+   "following": false,
    "confidence": "high"
   },
   {
