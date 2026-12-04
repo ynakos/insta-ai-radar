@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T04:26:51+00:00",
+ "generated_at": "2026-12-04T04:28:38+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -3834,6 +3834,24 @@
   },
   {
    "folder": "AI.Camera",
+   "title": "Thirty cinematic lighting styles as a ChatGPT image-prompt library",
+   "synopsis": "A reel that runs through roughly thirty named cinematic lighting setups to paste as ChatGPT image prompts: High Key, Low Key, Clamshell, Dappled Light, Firelight, Golden Hour, Rembrandt, Sodium Vapor, Stage Spotlight, Moonlight, TV Glow, Underlighting, Venetian Blinds, Blue Hour, Coloured Gels, Direct Flash, Backlit Silhouette, Rim Light, Split Light, Butterfly and Neon Sign among them. The workflow is deliberately minimal: open ChatGPT, upload your image, then write the lighting prompt to relight the shot. The caption itself is a comment-for-the-prompt call to action, so the usable content is the spoken list of lighting names.",
+   "keywords": [
+    "ChatGPT image generation",
+    "cinematic lighting",
+    "prompt library",
+    "AI relighting",
+    "portrait photography"
+   ],
+   "url": "https://www.instagram.com/p/DgSMLBfBqcc/",
+   "author": "designpeedia",
+   "author_url": "https://www.instagram.com/designpeedia/",
+   "date": "2026-11-29",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Camera",
    "title": "Twenty cinematic lighting prompts for AI portraits",
    "synopsis": "A prompt pack that re-lights ordinary portrait photos in twenty named cinematic styles. The audio enumerates the full list: dappled light, high-key and low-key, red emergency lighting, golden hour, moonlight, direct flash, venetian blinds, fluorescent, candlelight, coloured gels, flashlight, clamshell, sodium vapour, underlighting, practical lights, rim lighting, firelight, backlit silhouettes and lightning flashes. Neither the caption nor the audio names the tool or model behind it, and the guide itself sits behind a comment-for-DM gate.",
    "keywords": [
@@ -6794,6 +6812,25 @@
   },
   {
    "folder": "AI.Grfx",
+   "title": "Baidu open-sources Unlimited SVG, an image-to-editable-vector model",
+   "synopsis": "Baidu has released Unlimited SVG, a model that converts any raster image into an editable SVG by first reading its objects, text, lines, colours and shapes, then rebuilding the picture as vector code background and large shapes first, small details last. The output is a clean layered file you can edit, and it can be compared pixel by pixel against the original; it works on illustrations, floor plans and CAD drawings. It is small, roughly 0.5B activated parameters per token, with code and weights free under the MIT licence on GitHub and Hugging Face, and Baidu's own run guide assumes an NVIDIA GPU.",
+   "keywords": [
+    "Unlimited SVG",
+    "Baidu",
+    "image-to-SVG vectorization",
+    "MIT licence",
+    "Hugging Face",
+    "CAD and floor plans"
+   ],
+   "url": "https://www.instagram.com/p/Dgfdtkoq5SW/",
+   "author": "nicksaraev.extra",
+   "author_url": "https://www.instagram.com/nicksaraev.extra/",
+   "date": "2026-12-03",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Grfx",
    "title": "Fifteen free GitHub repos for AI-driven motion graphics",
    "synopsis": "quantacortex showcases fifteen free GitHub repositories for generative animation, demonstrated with a butterfly lifting off a blueprint, a paper village unfolding and a marble finding its way down a three-ramp machine, each clip starting from a different kind of instruction. The picks cover drawn loops with anidoodle, pop-up paper scenes with papercraft and look exploration with mg-styles-15, plus Blender MCP to drive Blender from Claude and HyperFrames to turn a video idea into a composition. Cleanup is left to rembg for background removal and Real-ESRGAN for sharpening soft footage, with the links to all fifteen repos parked in the post's first comment.",
    "keywords": [
@@ -8140,6 +8177,25 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "agent-desktop: Vercel's open-source bridge letting an AI agent drive any desktop app",
+   "synopsis": "Melvyn presents agent-desktop, Vercel's free and open-source tool that lets an AI agent click, type and scroll inside any application on your computer. Instead of taking screenshots, it reads the hidden accessibility map your OS already builds for each button, which makes it cheaper and more reliable than vision-based control. It runs in the background without hijacking your mouse, works on macOS, Windows and Linux, and reaches API-less software such as accounting tools, a CRM or Excel; the post gates the tutorial behind a comment-and-follow DM.",
+   "keywords": [
+    "agent-desktop",
+    "Vercel",
+    "accessibility tree automation",
+    "computer-use agent",
+    "open source",
+    "Claude Code"
+   ],
+   "url": "https://www.instagram.com/p/DfkgydBAg47/",
+   "author": "melvynxdev",
+   "author_url": "https://www.instagram.com/melvynxdev/",
+   "date": "2026-11-10",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Raea, an open-source creative engine in Rust that passed 700 GitHub stars",
    "synopsis": "Raea is a free, open-source creative engine built with Rust, Bevy and Dioxus, written by someone with fifteen years in video editing and motion graphics who wanted an actual engine rather than another AI video wrapper or browser-based rendering workaround. It handles video rendering, motion graphics, 3D scenes, shaders and AI-driven workflows without a browser in the loop. Its distinguishing claim is that AI agents can programmatically build, edit, animate and render, rather than merely generating clips from text; it has gone from a previous best of 59 stars to over 700.",
    "keywords": [
@@ -8356,6 +8412,24 @@
    "author": "alassafi.ai",
    "author_url": "https://www.instagram.com/alassafi.ai/",
    "date": "2026-10-29",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Heretic, the GitHub tool that strips refusals out of AI models, shown as “fiction”",
+   "synopsis": "Framed throughout as a purely fictional work, with the creator appearing as a Higgsfield-generated animated avatar as camouflage, the reel presents Heretic, a GitHub project that removes an AI model's ability to refuse a request. The staged demonstrations have the uncensored model answer prompts a hosted assistant would decline, such as listing free streaming sites or ways to get audiobooks without paying. Access to the tool and its tutorial is gated behind a comment-for-DM call to action, and the post carries no technical detail beyond the tool's name.",
+   "keywords": [
+    "Heretic",
+    "refusal removal / abliteration",
+    "Higgsfield",
+    "LLM guardrails",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DfAXZ48NXCt/",
+   "author": "madameb0nplan",
+   "author_url": "https://www.instagram.com/madameb0nplan/",
+   "date": "2026-10-27",
    "following": true,
    "confidence": "high"
   },
@@ -9235,24 +9309,6 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "Harness engineering: why a benchmark score belongs partly to the scaffolding (FR)",
-   "synopsis": "In a 60-second concept explainer, the creator argues that when a lab announces something like 86% on a benchmark, the number is ambiguous because the result can come from the model or from the harness around it. The harness is the layer that acts on the model's decisions - calling tools, fetching data and context, executing the resulting actions - and without it the model never escapes being a plain chatbot. He walks the canonical loop: the model decides it needs a tool, the harness calls it, the result returns to the model, and the model decides again with the new information.",
-   "keywords": [
-    "harness engineering",
-    "agent architecture",
-    "benchmarks",
-    "tool calling",
-    "AI evaluation"
-   ],
-   "url": "https://www.instagram.com/p/DduC9CLsz4l/",
-   "author": "consti.in.tech",
-   "author_url": "https://www.instagram.com/consti.in.tech/",
-   "date": "2026-09-25",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
    "title": "A public GitHub repo of 4,000+ ready-to-import n8n workflows",
    "synopsis": "A GitHub repository has collected over 4,000 n8n automation workflows that the creator claims would ordinarily be sold commercially, now freely available. Each workflow is importable by copying its JSON straight into an n8n dashboard, with examples including a YouTube video analyser and a YouTube-to-Shorts converter. Every entry carries notes on the tools, API keys and integrations it needs, and the collection is organised by category - lead generation, email outreach, AI agents - so specific use cases can be found without searching thousands of files.",
    "keywords": [
@@ -9265,6 +9321,24 @@
    "url": "https://www.instagram.com/p/DdsLoOJoNCj/",
    "author": "ai_vanta_ai",
    "author_url": "https://www.instagram.com/ai_vanta_ai/",
+   "date": "2026-09-25",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Harness engineering: why a benchmark score belongs partly to the scaffolding (FR)",
+   "synopsis": "In a 60-second concept explainer, the creator argues that when a lab announces something like 86% on a benchmark, the number is ambiguous because the result can come from the model or from the harness around it. The harness is the layer that acts on the model's decisions - calling tools, fetching data and context, executing the resulting actions - and without it the model never escapes being a plain chatbot. He walks the canonical loop: the model decides it needs a tool, the harness calls it, the result returns to the model, and the model decides again with the new information.",
+   "keywords": [
+    "harness engineering",
+    "agent architecture",
+    "benchmarks",
+    "tool calling",
+    "AI evaluation"
+   ],
+   "url": "https://www.instagram.com/p/DduC9CLsz4l/",
+   "author": "consti.in.tech",
+   "author_url": "https://www.instagram.com/consti.in.tech/",
    "date": "2026-09-25",
    "following": true,
    "confidence": "high"
