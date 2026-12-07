@@ -1,8 +1,27 @@
 {
- "generated_at": "2026-12-04T04:28:38+00:00",
+ "generated_at": "2026-12-07T10:31:26+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
+  {
+   "folder": "3D PRINTING",
+   "title": "Sawhorse: a 3D modeler for woodworkers with the cut list built in",
+   "synopsis": "opensource_plays presents Sawhorse, an open-source 3D modeling tool aimed at woodworkers rather than general CAD users. Its distinguishing feature is that it generates the cut list alongside the model, so a design translates directly into the boards and dimensions needed to build it. The project sits at roughly 220 GitHub stars under sawhorse3d/sawhorse, with the direct link gated behind a \"SAW\" comment.",
+   "keywords": [
+    "Sawhorse",
+    "open source",
+    "woodworking",
+    "3D modeling",
+    "cut list",
+    "CAD"
+   ],
+   "url": "https://www.instagram.com/p/DgJFc18khB4/",
+   "author": "opensource_plays",
+   "author_url": "https://www.instagram.com/opensource_plays/",
+   "date": "2026-11-24",
+   "following": true,
+   "confidence": "high"
+  },
   {
    "folder": "3D PRINTING",
    "title": "Making a Minion silicone mould with Moldboxer",
@@ -1763,6 +1782,25 @@
   },
   {
    "folder": "ai. trading",
+   "title": "Trader Skill: 11 free Claude skills that place trades, with a backtest replay",
+   "synopsis": "laeshaai tests a free bundle called the Trader Skill — actually eleven separate skills — that lets Claude place trades automatically once installed from a pasted repo link. One of the eleven acts as a time machine: before any real money moves it replays every possible outcome of the trade, a backtesting step treated as the safety net. He budgets $500 but starts at $50, reports \"not bad\" results after three days, and promises a full-week follow-up.",
+   "keywords": [
+    "Trader Skill",
+    "Claude Code",
+    "algorithmic trading",
+    "backtesting",
+    "Claude skills",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DgoMxTah2Wu/",
+   "author": "laeshaai",
+   "author_url": "https://www.instagram.com/laeshaai/",
+   "date": "2026-12-07",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "ai. trading",
    "title": "Claude Code's free Trader skill bundle, tested with $500 of real money",
    "synopsis": "A creator is staking $500 of real capital on the free Trader skill bundle for Claude Code, which ships as eleven cooperating skills rather than one. The component he highlights is a backtesting skill that replays every possible outcome of a trade and returns the statistics before any money is risked. The post is a teaser for the results, with the full setup promised by DM and a longer walkthrough on YouTube.",
    "keywords": [
@@ -1832,6 +1870,82 @@
    "author_url": "https://www.instagram.com/cryptoedgeofficiel/",
    "date": "2026-05-19",
    "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.3D",
+   "title": "Forma: text-to-CAD running offline in 53 ms with no GPU",
+   "synopsis": "bitupgrades runs Forma fully offline and turns five lines of text into a 3D bracket in 53 milliseconds on CPU alone. The point is that an AI agent can now model real mechanical parts locally without GPU hardware, exposed over MCP so an agent can call it as a tool. The claimed speed advantage over Blender is flagged in the caption as the authors' own benchmark rather than an independent measurement.",
+   "keywords": [
+    "Forma",
+    "text-to-CAD",
+    "MCP",
+    "AI agents",
+    "3D modeling",
+    "offline inference"
+   ],
+   "url": "https://www.instagram.com/p/DgjHFAbRuyd/",
+   "author": "bitupgrades",
+   "author_url": "https://www.instagram.com/bitupgrades/",
+   "date": "2026-12-05",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.3D",
+   "title": "Concept Studio OSM imports real Osaka into Blender from a map selection",
+   "synopsis": "conceptstudio3d shows a plugin that builds real-world city geometry from OpenStreetMap by selecting an area directly on a map — a rectangle, a path, or a radius around a landmark such as Osaka Station. The demo imports 166 tiles spanning 1.2 km, including the Umeda towers and the station rail yard, with the on-screen clock showing genuine import time. No API key is needed and the same plugin runs across nine host applications.",
+   "keywords": [
+    "Concept Studio OSM",
+    "Blender",
+    "OpenStreetMap",
+    "digital twin",
+    "urban design",
+    "site context"
+   ],
+   "url": "https://www.instagram.com/p/Dgkh4lGsuYE/",
+   "author": "conceptstudio3d",
+   "author_url": "https://www.instagram.com/conceptstudio3d/",
+   "date": "2026-12-05",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.3D",
+   "title": "A Blender pack that lets Claude Code drive Blender through Python, not MCP",
+   "synopsis": "elasthic.motion presents a downloadable Blender pack that an AI agent operates end to end — the reel is itself rendered by Claude driving Blender with nobody clicking a button. The audio corrects a likely assumption: the bridge is plain Python scripts inside Blender, explicitly not an MCP connector. Setup is four steps — get the folder, open it in Claude Code or Codex, say \"read start here, set up the pack\", then describe what you want and approve or reject what the agent proposes.",
+   "keywords": [
+    "Blender",
+    "Claude Code",
+    "Codex",
+    "3D animation",
+    "Python scripting",
+    "AI agents"
+   ],
+   "url": "https://www.instagram.com/p/DgCJe4zhVWW/",
+   "author": "elasthic.motion",
+   "author_url": "https://www.instagram.com/elasthic.motion/",
+   "date": "2026-11-22",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.3D",
+   "title": "Brickalike turns a LEGO set number into print files for all 608 part types",
+   "synopsis": "brickalike3dprinting demos Brickalike, where typing a LEGO set number returns a 3D print file for every one of the set's 608 distinct part kinds, plus a build guide. The pitch is reproducing a complete set on a home printer instead of sourcing bricks, shown here with a Star Wars build. Parts are browsable free at brickalike.com, with print files sold from €6.95 per set.",
+   "keywords": [
+    "Brickalike",
+    "3D printing",
+    "LEGO",
+    "Bambu Lab",
+    "print files",
+    "STL"
+   ],
+   "url": "https://www.instagram.com/p/DfvtnfxoaGv/",
+   "author": "brickalike3dprinting",
+   "author_url": "https://www.instagram.com/brickalike3dprinting/",
+   "date": "2026-11-15",
+   "following": false,
    "confidence": "high"
   },
   {
@@ -3214,6 +3328,44 @@
   },
   {
    "folder": "AI.Audio",
+   "title": "ZONOS3-Mini clones a voice on-device in 43 languages, free commercially",
+   "synopsis": "simonhoiberg covers ZONOS3-Mini from Zyphra, a voice-cloning model that copies a voice from a short recording and speaks 43 languages. It runs in real time locally — laptop, phone, even a browser tab — so no audio leaves the device, and it is free for commercial use. The framing is a direct attack on ElevenLabs' per-character pricing, with Zyphra placing its samples beside ElevenLabs' own on the launch page.",
+   "keywords": [
+    "ZONOS3-Mini",
+    "Zyphra",
+    "voice cloning",
+    "text-to-speech",
+    "ElevenLabs",
+    "on-device AI"
+   ],
+   "url": "https://www.instagram.com/p/DgSjZxlydla/",
+   "author": "simonhoiberg",
+   "author_url": "https://www.instagram.com/simonhoiberg/",
+   "date": "2026-11-28",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Audio",
+   "title": "StemDeck splits any song into per-instrument stems",
+   "synopsis": "opensource_plays shows StemDeck, an open-source tool that takes a mixed song and returns each instrument on its own track. The use cases are remixing, karaoke beds and sampling without access to the original multitracks. The project carries roughly 4,600 GitHub stars at stemdeckapp/stemdeck, with the repo link gated behind a \"STEMS\" comment.",
+   "keywords": [
+    "StemDeck",
+    "stem separation",
+    "open source",
+    "audio production",
+    "remixing",
+    "music AI"
+   ],
+   "url": "https://www.instagram.com/p/DgLqPvFtzbg/",
+   "author": "opensource_plays",
+   "author_url": "https://www.instagram.com/opensource_plays/",
+   "date": "2026-11-25",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Audio",
    "title": "Cicada, an open-source live interpreter that runs on your own laptop",
    "synopsis": "alex_prompter presents Cicada, an open-source live interpreter that sits outside the meeting rather than joining it as a bot, so a Zoom client in Tokyo simply hears your English answers in Japanese while their Japanese arrives as English subtitles at the bottom of your screen. You hold one key to speak, and the first time interpreting is switched on it installs a virtual microphone in one click; it is free and fully local on Apple-silicon Macs, while Windows, Linux and Intel Macs need an AI service key. After the call the notes are already written - a summary, the counterpart's name and your to-dos, each to-do jumping back to the exact second it came up - though machine interpretation can miss nuance, so contracts and figures still want written confirmation.",
    "keywords": [
@@ -4279,8 +4431,8 @@
     "Codex"
    ],
    "url": "https://www.instagram.com/p/DfHKGq9JYkX/",
-   "author": "me.alex.verse",
-   "author_url": "https://www.instagram.com/me.alex.verse/",
+   "author": "mealexverse",
+   "author_url": "https://www.instagram.com/mealexverse/",
    "date": "2026-10-30",
    "following": false,
    "confidence": "high"
@@ -8120,6 +8272,81 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "A free self-hosted WhatsApp CRM you can brand as your own",
+   "synopsis": "kevinmarshall.ai shares an open-source WhatsApp CRM that you host yourself and white-label, replacing paid SaaS inboxes for businesses that sell over WhatsApp. Self-hosting is the selling point: customer conversation data stays on infrastructure you control. The GitHub repository and setup notes are gated behind a follow plus a \"CRM\" comment.",
+   "keywords": [
+    "WhatsApp CRM",
+    "open source",
+    "self-hosted",
+    "white-label",
+    "customer messaging"
+   ],
+   "url": "https://www.instagram.com/p/Dgn4Hv_Ir-q/",
+   "author": "kevinmarshall.ai",
+   "author_url": "https://www.instagram.com/kevinmarshall.ai/",
+   "date": "2026-12-06",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Anthropic engineers say use folder structure, not agents — a vindication lap",
+   "synopsis": "lostandlucky points at a viral Anthropic video, past a million views, in which two of its AI engineers advise against building agents and recommend organising work through folder structure instead. He frames it as vindication: a video of his from a year earlier making the same claim drew roughly 2.5 million views and some 2,000 comments calling him an idiot. His broader argument is that the next decade of engineering will reward these fundamentals, and he points to his own public repo rather than gating it behind a comment.",
+   "keywords": [
+    "Anthropic",
+    "AI agents",
+    "folder structure",
+    "context engineering",
+    "Claude",
+    "engineering practices"
+   ],
+   "url": "https://www.instagram.com/p/DgjOSQ3oj-4/",
+   "author": "lostandlucky",
+   "author_url": "https://www.instagram.com/lostandlucky/",
+   "date": "2026-12-05",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "OmniEva4B: plain-language search across documents, images and video",
+   "synopsis": "thecheatcodetech demos OmniEva4B, a multimodal embedding model that searches documents, images and videos from a natural-language query. Rather than returning whole files it jumps to the precise location — a section, a specific table cell, or a video timestamp. The claim is a million records searched in a fraction of a second.",
+   "keywords": [
+    "OmniEva4B",
+    "multimodal AI",
+    "semantic search",
+    "embeddings",
+    "vector search",
+    "RAG"
+   ],
+   "url": "https://www.instagram.com/p/DglAV3eM-x8/",
+   "author": "thecheatcodetech",
+   "author_url": "https://www.instagram.com/thecheatcodetech/",
+   "date": "2026-12-05",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Kapso gives Claude a real WhatsApp number through Meta's official API",
+   "synopsis": "jordan.djebali (in French) shows Kapso, which assigns an AI a genuine phone number so you converse with it directly in WhatsApp. Kapso ships free Claude skills and is an official Meta partner, so this is the real WhatsApp Business API rather than an unofficial bot that risks getting an account banned. Setup is one command — type \"ship WhatsApp\" in Claude Code — and the number even receives its own verification code.",
+   "keywords": [
+    "Kapso",
+    "WhatsApp API",
+    "Claude Code",
+    "Claude skills",
+    "Meta partner",
+    "AI agents"
+   ],
+   "url": "https://www.instagram.com/p/DgfuuomSnf_/",
+   "author": "jordan.djebali",
+   "author_url": "https://www.instagram.com/jordan.djebali/",
+   "date": "2026-12-03",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Nine underrated Claude Code commands, all built in",
    "synopsis": "kaizn_soze walks through nine Claude Code slash commands that ship by default with nothing to install, opening with /skill-doctor, which shows what each skill costs you in context against how often you actually used it, and /doctor prompt-audit, which puts CLAUDE.md and the instruction files under scrutiny on the premise that an overweight file is counterproductive. The workflow picks follow: /btw asks a side question without cutting the job in progress and can be forked, tested and merged; /rewind rolls Claude back on both the code and the conversation; /fewer-permission-prompts reads past sessions and pre-approves the read-only commands you keep approving by hand. He closes with /team-onboarding, which turns the last 30 days into a project primer, /advisor, where Claude consults a stronger model, /goal, which refuses to stop before your conditions are met, and his favourite /insights, which analyses the last 30 days and tells you what to optimise.",
    "keywords": [
@@ -8134,6 +8361,25 @@
    "author": "kaizn_soze",
    "author_url": "https://www.instagram.com/kaizn_soze/",
    "date": "2026-12-01",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "AMD buys Taalas, which burns an LLM permanently into silicon",
+   "synopsis": "scaledthinking explains Taalas, a Toronto startup that etches a model's weights directly into a chip so they can never change, and AMD's completion of its purchase in November 2026 for up to about $2.9 billion including contingent consideration. The rationale: on a GPU, billions of weights sit in adjacent memory and must be hauled across for every single token, whereas Taalas builds Meta's Llama into the silicon itself and claims roughly 17,000 tokens per second per user against about 230 on an Nvidia H200. Y Combinator's Lamb Labs chases the same idea, squeezing a 27-billion-weight model to one bit per weight — from about 55 GB to a fraction of that.",
+   "keywords": [
+    "Taalas",
+    "AMD",
+    "AI chips",
+    "LLM inference",
+    "Llama",
+    "Lamb Labs"
+   ],
+   "url": "https://www.instagram.com/p/DgPeEBBuopE/",
+   "author": "scaledthinking",
+   "author_url": "https://www.instagram.com/scaledthinking/",
+   "date": "2026-11-27",
    "following": true,
    "confidence": "high"
   },
@@ -8373,8 +8619,8 @@
     "Codex"
    ],
    "url": "https://www.instagram.com/p/DfHKGq9JYkX/",
-   "author": "me.alex.verse",
-   "author_url": "https://www.instagram.com/me.alex.verse/",
+   "author": "mealexverse",
+   "author_url": "https://www.instagram.com/mealexverse/",
    "date": "2026-10-30",
    "following": false,
    "confidence": "high"
@@ -11358,6 +11604,25 @@
   },
   {
    "folder": "AI.Video",
+   "title": "CreatorOS runs 11 content departments inside Claude as your creative director",
+   "synopsis": "corbinsylk presents CreatorOS, a Claude plugin that behaves like a creative director by running eleven content departments: editing handles cuts, graphics, sound and colour grade; design builds carousels and stories; archives scans your photo library for B-roll; social writes captions, makes trial reel variations and posts them. The standout is the research department — give it any reference video and it breaks down every effect, font, transition and sound, then rebuilds that style on your own footage. The reel doubles as signup for a free live Zoom class on 11 December.",
+   "keywords": [
+    "CreatorOS",
+    "Claude plugin",
+    "video editing",
+    "content automation",
+    "creative director",
+    "B-roll"
+   ],
+   "url": "https://www.instagram.com/p/Dgjp6LLTM6y/",
+   "author": "corbinsylk",
+   "author_url": "https://www.instagram.com/corbinsylk/",
+   "date": "2026-12-05",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
    "title": "Eight ways to animate a still so it moves like its own material",
    "synopsis": "A carousel of eight animation prompts whose point is that each still should move according to the material it depicts, instead of receiving one generic motion pass. The examples run from a tin toy's wind-up waddle and ceramic that bends only at the joints, to flat fabric appliqué layers, 1950s-cartoon dead-still holds broken by sudden snaps, and woodblock prints cut to kabuki beats. All eight are built in Picsart Flow with Seedance 2.5, each resolving on a deliberate final frame with sound design already included.",
    "keywords": [
@@ -11372,6 +11637,25 @@
    "author_url": "https://www.instagram.com/ai.withphil/",
    "date": "2026-11-13",
    "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "Turn Claude or ChatGPT into a video editor on your phone with one prompt",
+   "synopsis": "chinye.ai shares a full prompt that configures Claude or ChatGPT as a phone-based video editor, saved as a reusable skill or pasted at the start of any new chat. The rules make the assistant ask three questions before editing — destination platform, desired end action, and whether the user wants captions and graphics or a clean cut — then do the work in its own workspace, checking for and installing tools such as FFmpeg without the user touching anything technical. The angle is editing with no desktop at all.",
+   "keywords": [
+    "Claude",
+    "ChatGPT",
+    "video editing",
+    "mobile workflow",
+    "FFmpeg",
+    "prompt engineering"
+   ],
+   "url": "https://www.instagram.com/p/Dfm3oEiseun/",
+   "author": "chinye.ai",
+   "author_url": "https://www.instagram.com/chinye.ai/",
+   "date": "2026-11-12",
+   "following": false,
    "confidence": "high"
   },
   {
@@ -11611,6 +11895,25 @@
    "author_url": "https://www.instagram.com/nateherkai/",
    "date": "2026-10-20",
    "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "Three mistakes that ruin an AI character sheet (day 45 of 100)",
+   "synopsis": "mindura.agency (in French) covers the three errors that waste credits and time when building a character reference sheet for AI video. The prescription: a 16:9 sheet split in three — a face close-up, then the body front and back — a separate object sheet if the character carries a prop, a plain grey background rather than white because white destroys your lighting, and the face erased on the full-length shot. It is day 45 of a 100-day challenge with Clément to sign €100,000, standing at €20,050.",
+   "keywords": [
+    "AI video",
+    "character sheet",
+    "generative AI",
+    "VFX",
+    "prompting",
+    "character consistency"
+   ],
+   "url": "https://www.instagram.com/p/DeoOYuzs2Ce/",
+   "author": "mindura.agency",
+   "author_url": "https://www.instagram.com/mindura.agency/",
+   "date": "2026-10-18",
+   "following": false,
    "confidence": "high"
   },
   {
@@ -12630,24 +12933,6 @@
   },
   {
    "folder": "AI.Video",
-   "title": "Wan2GP runs open-source AI video on a 6GB GPU",
-   "synopsis": "Wan2GP is an open-source AI video generator built for people without cloud subscriptions or high-end hardware. It targets consumer GPUs, needing only about 6GB of VRAM to run. That puts it in reach of most mid-range NVIDIA cards from the past eight years.",
-   "keywords": [
-    "Wan2GP",
-    "AI video",
-    "open source",
-    "local inference",
-    "consumer GPU"
-   ],
-   "url": "https://www.instagram.com/p/DblF0V4iBpV/",
-   "author": "karthikramaniai",
-   "author_url": "https://www.instagram.com/karthikramaniai/",
-   "date": "2026-08-03",
-   "following": false,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
    "title": "A Vox-style explainer built by one Claude Skill",
    "synopsis": "The creator produced an entire Vox-style explainer video from a single prompt using only Claude Code and Higgsfield. No script was written, no scene storyboarded and After Effects never opened. One Claude Skill handled research, voiceover and every on-screen visual, and the video walks the workflow step by step.",
    "keywords": [
@@ -12768,6 +13053,25 @@
    "author_url": "https://www.instagram.com/sebintel/",
    "date": "2026-03-11",
    "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Athens",
+   "title": "Eat at Avli in Athens",
+   "synopsis": "magician_mentalist gives a short, unreserved restaurant recommendation for Avli in Athens, calling the place pure magic and the food excellent. It is a personal endorsement with no booking detail or address beyond the name. A save for an Athens trip shortlist rather than a researched review.",
+   "keywords": [
+    "Athens",
+    "Avli",
+    "restaurant",
+    "Greek food",
+    "travel",
+    "dining"
+   ],
+   "url": "https://www.instagram.com/p/Dgjxf7DxNcx/",
+   "author": "magician_mentalist",
+   "author_url": "https://www.instagram.com/magician_mentalist/",
+   "date": "2026-12-05",
+   "following": false,
    "confidence": "high"
   },
   {
@@ -18301,6 +18605,63 @@
    "author": "madameb0nplan",
    "author_url": "https://www.instagram.com/madameb0nplan/",
    "date": "2026-07-04",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "LibrePods unlocks AirPods features Apple keeps off non-Apple devices",
+   "synopsis": "projects.hackclub profiles LibrePods, written by a teenager for Hack Club's High Seas, which enables AirPods features normally locked away: ear detection, head gestures, noise control, conversational awareness and battery levels. It was built by logging the messages AirPods exchange until the byte protocol made sense — straightforward reverse engineering. Most phones still need root, though some Android 16 devices (newer Pixels, OnePlus, Oppo) run most features without it; the code is GPL-3.0, runs on Linux too, and has passed 30,000 GitHub stars.",
+   "keywords": [
+    "LibrePods",
+    "AirPods",
+    "reverse engineering",
+    "Hack Club",
+    "Android",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DgnNFlqyb02/",
+   "author": "projects.hackclub",
+   "author_url": "https://www.instagram.com/projects.hackclub/",
+   "date": "2026-12-06",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "Garlic LLM runs a 9B model on a jailbroken PS4's GPU",
+   "synopsis": "repo_drop covers Garlic LLM, a free homebrew app that runs Qwen3.5-9B on a PS4's own graphics chip with no PC and no internet while running. It chats at 31 to 39 tokens per second, has a voice mode, and in Python mode executes the code it writes. The catch is GoldHEN, meaning a jailbroken PS4 on supported firmware — PS4, Slim and Pro, not PS5 — and the name comes from the PS4's label for GPU-readable memory, the CPU-side bus being called Onion.",
+   "keywords": [
+    "Garlic LLM",
+    "PS4",
+    "homebrew",
+    "Qwen3.5",
+    "local AI",
+    "GoldHEN"
+   ],
+   "url": "https://www.instagram.com/p/DgiiyxLzevm/",
+   "author": "repo_drop",
+   "author_url": "https://www.instagram.com/repo_drop/",
+   "date": "2026-12-04",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "esp32-iphone-agent lets an AI see and control an iPhone screen",
+   "synopsis": "opensource_plays shows esp32-iphone-agent, which gives an AI model vision of an iPhone's screen and the ability to tap, swipe and type on it. An ESP32 microcontroller acts as the physical input bridge, so automation works on a device that normally resists it. The project carries roughly 4,900 GitHub stars, with the link gated behind an \"IPHONE\" comment.",
+   "keywords": [
+    "esp32-iphone-agent",
+    "ESP32",
+    "iPhone automation",
+    "computer use",
+    "open source",
+    "AI agents"
+   ],
+   "url": "https://www.instagram.com/p/Df-yYLOkUjU/",
+   "author": "opensource_plays",
+   "author_url": "https://www.instagram.com/opensource_plays/",
+   "date": "2026-11-20",
    "following": true,
    "confidence": "high"
   },
