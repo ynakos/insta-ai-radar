@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T10:31:26+00:00",
+ "generated_at": "2026-12-09T04:40:28+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -11617,7 +11617,7 @@
    "url": "https://www.instagram.com/p/Dgjp6LLTM6y/",
    "author": "corbinsylk",
    "author_url": "https://www.instagram.com/corbinsylk/",
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "following": false,
    "confidence": "high"
   },
@@ -18606,6 +18606,25 @@
    "author_url": "https://www.instagram.com/madameb0nplan/",
    "date": "2026-07-04",
    "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "Five free security tools the caption hides behind a comment gate",
+   "synopsis": "A rapid-fire rundown of free offensive-security and OSINT tooling that the caption withholds behind a 'Comment TOOLS' gate, recovered here from the reel's audio. The set spans a username-to-dossier aggregator that sweeps over 6,000 websites, a search engine for internet-connected devices that surfaces unsecured security cameras, an email-to-registered-accounts lookup, and a natural-language layer wiring Claude or ChatGPT into more than 150 security tools. It closes on 'Shannon', pitched as an agent that reads an application's code, works out where to attack, then runs live attacks to prove the holes are real.",
+   "keywords": [
+    "OSINT",
+    "reconnaissance",
+    "Shannon",
+    "Claude",
+    "ChatGPT",
+    "pentest automation"
+   ],
+   "url": "https://www.instagram.com/p/DgoipUeBVed/",
+   "author": "vaultxsec",
+   "author_url": "https://www.instagram.com/vaultxsec/",
+   "date": "2026-12-07",
+   "following": false,
    "confidence": "high"
   },
   {
