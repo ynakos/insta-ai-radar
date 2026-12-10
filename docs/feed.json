@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:40:28+00:00",
+ "generated_at": "2026-12-10T04:40:09+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -4004,6 +4004,41 @@
   },
   {
    "folder": "AI.Camera",
+   "title": "Mobile selfie tips, withheld behind a comment gate",
+   "synopsis": "A short mobile-photography reel pitched as how to take better selfies at home, with the substance held back behind a Comment photo gate. The video carries no narration, only music over visuals, so transcription returned nothing that could recover the actual technique. What the post demonstrates visually cannot be read from the caption, which lists only generic mobile-photography hashtags.",
+   "keywords": [
+    "mobile photography",
+    "selfie",
+    "lighting",
+    "comment gate"
+   ],
+   "url": "https://www.instagram.com/p/DgKvKWAN2BV/",
+   "author": "photo_tvoritel",
+   "author_url": "https://www.instagram.com/photo_tvoritel/",
+   "date": "2026-11-25",
+   "following": true,
+   "confidence": "low"
+  },
+  {
+   "folder": "AI.Camera",
+   "title": "Three fixes for AI characters whose face changes every generation",
+   "synopsis": "A character-consistency troubleshooting reel for AI filmmaking, naming the three habits that make a generated character drift between shots. Instead of twenty random poses on white, it argues for one face rendered as three panels on grey; instead of describing a place in prose, hand the model a location sheet; and instead of asking for 'cinematic camera movement', specify the lens, the light and the film stock. The caption gates the full write-up behind a Comment SHEET prompt, but the three fixes themselves are stated outright.",
+   "keywords": [
+    "character consistency",
+    "AI filmmaking",
+    "Seedance",
+    "prompt engineering",
+    "location sheet"
+   ],
+   "url": "https://www.instagram.com/p/DfxQlbIo_mw/",
+   "author": "promptempire.film",
+   "author_url": "https://www.instagram.com/promptempire.film/",
+   "date": "2026-11-15",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Camera",
    "title": "Twenty cinematic lighting prompts for AI portraits",
    "synopsis": "A prompt pack that re-lights ordinary portrait photos in twenty named cinematic styles. The audio enumerates the full list: dappled light, high-key and low-key, red emergency lighting, golden hour, moonlight, direct flash, venetian blinds, fluorescent, candlelight, coloured gels, flashlight, clamshell, sodium vapour, underlighting, practical lights, rim lighting, firelight, backlit silhouettes and lightning flashes. Neither the caption nor the audio names the tool or model behind it, and the guide itself sits behind a comment-for-DM gate.",
    "keywords": [
@@ -6964,6 +6999,23 @@
   },
   {
    "folder": "AI.Grfx",
+   "title": "Five things Nano Banana 3 can do that last week's model could not",
+   "synopsis": "A feature rundown of Google's newly released Nano Banana 3 image model, framed around five capabilities absent from the previous week's version. The reel teases that one of the five sounds completely fake and saves it for last, positioning the release as a step change rather than an increment. The full walkthrough is gated behind a Comment BANANA prompt, so this card reflects the on-screen list rather than the deep dive.",
+   "keywords": [
+    "Nano Banana 3",
+    "Google",
+    "image generation",
+    "model release"
+   ],
+   "url": "https://www.instagram.com/p/DgtCWLOSFx7/",
+   "author": "mpaige13",
+   "author_url": "https://www.instagram.com/mpaige13/",
+   "date": "2026-12-08",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Grfx",
    "title": "Baidu open-sources Unlimited SVG, an image-to-editable-vector model",
    "synopsis": "Baidu has released Unlimited SVG, a model that converts any raster image into an editable SVG by first reading its objects, text, lines, colours and shapes, then rebuilding the picture as vector code background and large shapes first, small details last. The output is a clean layered file you can edit, and it can be compared pixel by pixel against the original; it works on illustrations, floor plans and CAD drawings. It is small, roughly 0.5B activated parameters per token, with code and weights free under the MIT licence on GitHub and Hugging Face, and Baidu's own run guide assumes an NVIDIA GPU.",
    "keywords": [
@@ -8272,6 +8324,61 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "A $400 Marketplace PC running big models on a 2017 GTX 1080 Ti",
+   "synopsis": "The story of a used gaming PC bought for $400 on Facebook Marketplace that now serves local models as fast as a pair of Tesla P40s. The obstacle was Nvidia's signed firmware, which pins memory on the open-source nvdriver at 405 MHz; the fix was recording what Nvidia's own driver tells the card and replaying it, with no hardware disassembly involved. After two days the memory reached its full 5,505 MHz, taking a 14B model from 2.7 to 30 tokens per second and matching Nvidia's proprietary driver on a 35B model, with the Strata engine pushing it further to 58.",
+   "keywords": [
+    "GTX 1080 Ti",
+    "nvdriver",
+    "local inference",
+    "Strata",
+    "GPU firmware",
+    "tokens per second"
+   ],
+   "url": "https://www.instagram.com/p/DgstgXThwp0/",
+   "author": "alexleveled",
+   "author_url": "https://www.instagram.com/alexleveled/",
+   "date": "2026-12-08",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Magnitude spreads a too-big model across GPU, RAM and SSD",
+   "synopsis": "Magnitude (magnitudedev/magnitude, Apache-2.0, written in Rust, around 12,959 stars) is an open-source inference engine that runs models larger than your GPU by tiering them: the GPU holds shared layers and the hottest experts, RAM the next tier, and the SSD the remainder, prefetched before the GPU needs them. Because only about 5% of experts activate per token, the arrangement stays usable on ordinary Macs and PCs, and it accepts any GGUF model from Hugging Face on Apple Silicon, NVIDIA, AMD, Intel or a bare CPU. It installs with a single curl line and plugs into coding tools including Claude Code, Codex and OpenCode, with nothing leaving the machine.",
+   "keywords": [
+    "Magnitude",
+    "local inference",
+    "GGUF",
+    "Rust",
+    "Claude Code",
+    "MoE offloading"
+   ],
+   "url": "https://www.instagram.com/p/DgtIng2uSHf/",
+   "author": "alstackdaily",
+   "author_url": "https://www.instagram.com/alstackdaily/",
+   "date": "2026-12-08",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Five things Nano Banana 3 can do that last week's model could not",
+   "synopsis": "A feature rundown of Google's newly released Nano Banana 3 image model, framed around five capabilities absent from the previous week's version. The reel teases that one of the five sounds completely fake and saves it for last, positioning the release as a step change rather than an increment. The full walkthrough is gated behind a Comment BANANA prompt, so this card reflects the on-screen list rather than the deep dive.",
+   "keywords": [
+    "Nano Banana 3",
+    "Google",
+    "image generation",
+    "model release"
+   ],
+   "url": "https://www.instagram.com/p/DgtCWLOSFx7/",
+   "author": "mpaige13",
+   "author_url": "https://www.instagram.com/mpaige13/",
+   "date": "2026-12-08",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "A free self-hosted WhatsApp CRM you can brand as your own",
    "synopsis": "kevinmarshall.ai shares an open-source WhatsApp CRM that you host yourself and white-label, replacing paid SaaS inboxes for businesses that sell over WhatsApp. Self-hosting is the selling point: customer conversation data stays on infrastructure you control. The GitHub repository and setup notes are gated behind a follow plus a \"CRM\" comment.",
    "keywords": [
@@ -8385,6 +8492,25 @@
   },
   {
    "folder": "AI.Models and apps",
+   "title": "ROCm compiled on a Mac to drive an external 32GB AMD GPU",
+   "synopsis": "A weekend compile getting AMD's ROCm stack, which officially does not exist on macOS, running against an external 32GB AMD GPU despite Apple having dropped eGPU support. The caption is three words, so the numbers come from the reel's own audio: unmodified llama.cpp serving a 27-billion-parameter model, reading prompts at roughly 1,000 tokens per second against about 100 on the author's M3 Max, and emitting 25 tokens per second. On matrix math the card measures 110 teraflops, which the author frames as respectable for hardware that is not supposed to work at all.",
+   "keywords": [
+    "ROCm",
+    "AMD eGPU",
+    "llama.cpp",
+    "macOS",
+    "Apple Silicon",
+    "teraflops"
+   ],
+   "url": "https://www.instagram.com/p/DgN7z03troc/",
+   "author": "leonardomiramondi",
+   "author_url": "https://www.instagram.com/leonardomiramondi/",
+   "date": "2026-11-26",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
    "title": "Cicada, an open-source live interpreter that runs on your own laptop",
    "synopsis": "alex_prompter presents Cicada, an open-source live interpreter that sits outside the meeting rather than joining it as a bot, so a Zoom client in Tokyo simply hears your English answers in Japanese while their Japanese arrives as English subtitles at the bottom of your screen. You hold one key to speak, and the first time interpreting is switched on it installs a virtual microphone in one click; it is free and fully local on Apple-silicon Macs, while Windows, Linux and Intel Macs need an AI service key. After the call the notes are already written - a summary, the counterpart's name and your to-dos, each to-do jumping back to the exact second it came up - though machine interpretation can miss nuance, so contracts and figures still want written confirmation.",
    "keywords": [
@@ -8399,6 +8525,24 @@
    "author": "alex_prompter",
    "author_url": "https://www.instagram.com/alex_prompter/",
    "date": "2026-11-24",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "Three fixes for AI characters whose face changes every generation",
+   "synopsis": "A character-consistency troubleshooting reel for AI filmmaking, naming the three habits that make a generated character drift between shots. Instead of twenty random poses on white, it argues for one face rendered as three panels on grey; instead of describing a place in prose, hand the model a location sheet; and instead of asking for 'cinematic camera movement', specify the lens, the light and the film stock. The caption gates the full write-up behind a Comment SHEET prompt, but the three fixes themselves are stated outright.",
+   "keywords": [
+    "character consistency",
+    "AI filmmaking",
+    "Seedance",
+    "prompt engineering",
+    "location sheet"
+   ],
+   "url": "https://www.instagram.com/p/DfxQlbIo_mw/",
+   "author": "promptempire.film",
+   "author_url": "https://www.instagram.com/promptempire.film/",
+   "date": "2026-11-15",
    "following": true,
    "confidence": "high"
   },
@@ -9220,25 +9364,6 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "Three files that turn Claude into a co-founder with memory and a voice",
-   "synopsis": "Alassafi.ai describes a three-file setup: a markdown playbook encoding how he runs the company, a memory file holding every deal that persists across sessions, and a voice layer. The voice is an original built in Fish Audio's Voice Design and wired into Claude Code through their MCP with a single command, with emotion tags stacked directly into the generation input — which is why it sounds patient when the schedule holds and annoyed when it slips. He gives a concrete payoff: that morning it told him two developers were blocked and a client had not been updated.",
-   "keywords": [
-    "Claude Code",
-    "Fish Audio",
-    "MCP",
-    "persistent memory",
-    "voice synthesis",
-    "agent playbook"
-   ],
-   "url": "https://www.instagram.com/p/DeKS-EEz5nS/",
-   "author": "alassafi.ai",
-   "author_url": "https://www.instagram.com/alassafi.ai/",
-   "date": "2026-10-06",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
    "title": "Impeccable, an open-source design skill that strips the AI tells out of generated sites",
    "synopsis": "Singularity.feed opens on the recognisable signature of an AI-built website — cream background, fancy serif headline, one photo on the right — and notes the same prompt on the same model produces that same page five runs in a row. The fix offered is Impeccable, a free open-source design skill for Claude Code, Codex, Cursor and other agents, installed with npx impeccable install then /impeccable init. For sites that already exist, /polish removes the tells and /distill strips a page back to the single number that matters; running its own detector over the gallery flagged 30 of 35 unpolished Claude pages.",
    "keywords": [
@@ -9370,24 +9495,6 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "Meta's Muse agent can read your Instagram saves — including what is inside the videos",
-   "synopsis": "Itstundeanthony tests Muse, Meta's first personal agent, whose differentiator is simply access: no other assistant is wired into your Instagram account. On camera he connects his account and asks whether it can see his saved posts; it confirms, correctly reports 442 saves, and pulls recent ones. The part that convinces him is topical retrieval across the collection — asking for five saved posts about AI, then five saved fashion videos, and verifying against his own account that the returned posts really were ones he had saved.",
-   "keywords": [
-    "Meta Muse",
-    "personal agent",
-    "Instagram",
-    "saved posts",
-    "semantic retrieval"
-   ],
-   "url": "https://www.instagram.com/p/Dd_4ACbivLK/",
-   "author": "itstundeanthony",
-   "author_url": "https://www.instagram.com/itstundeanthony/",
-   "date": "2026-10-02",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
    "title": "Voice Studio clones voices locally across 646 languages",
    "synopsis": "Voice Studio is an open-source voice-cloning and dubbing tool that has passed 35,000 GitHub stars and runs entirely on the user's own machine. From a short reference recording it clones a voice, then generates voice-overs, audiobooks or dubs any video into one of 646 languages, against roughly 70 for ElevenLabs. Because it runs locally there is no per-character billing and no audio leaves the machine, though the host warns to check each engine's commercial-use terms and to clone only your own voice.",
    "keywords": [
@@ -9445,25 +9552,6 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "The Generate skill turns Claude into its own Higgsfield-style media stack",
-   "synopsis": "Sebastian Hardy demos a Claude skill called Generate that wires a whole catalogue of third-party image and video models in behind a single conversational interface. The headline behaviour is budget-aware orchestration: ask for ten ads across three image models under three dollars and Claude selects the models, writes each prompt, and price-shops per generation. Every output file is saved alongside the prompt that produced it, so the run stays auditable and reproducible.",
-   "keywords": [
-    "Claude skills",
-    "Generate skill",
-    "Higgsfield",
-    "AI image generation",
-    "AI video",
-    "model routing"
-   ],
-   "url": "https://www.instagram.com/p/Dd4TNUUR0A5/",
-   "author": "sebastianhardy_",
-   "author_url": "https://www.instagram.com/sebastianhardy_/",
-   "date": "2026-09-29",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Models and apps",
    "title": "Google's TimesFM-3 forecasting model, paired with an ontology for business use",
    "synopsis": "Benoit Ferrere presents TimesFM-3, Google's time-series foundation model, and argues its value inside a company comes from pairing it with a semantic ontology rather than running it bare. He builds the vocabulary up first: a time series is any measure tracked over time (daily sales, stock levels, electricity draw), and forecasting projects that history forward. The pitch rests on two properties — the model is zero-shot, so you hand it your history and it predicts without retraining, and it is multivariate, so it can read several correlated series together.",
    "keywords": [
@@ -9477,6 +9565,25 @@
    "url": "https://www.instagram.com/p/Dd35cYrt-Fb/",
    "author": "benoit.ferrere",
    "author_url": "https://www.instagram.com/benoit.ferrere/",
+   "date": "2026-09-29",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Models and apps",
+   "title": "The Generate skill turns Claude into its own Higgsfield-style media stack",
+   "synopsis": "Sebastian Hardy demos a Claude skill called Generate that wires a whole catalogue of third-party image and video models in behind a single conversational interface. The headline behaviour is budget-aware orchestration: ask for ten ads across three image models under three dollars and Claude selects the models, writes each prompt, and price-shops per generation. Every output file is saved alongside the prompt that produced it, so the run stays auditable and reproducible.",
+   "keywords": [
+    "Claude skills",
+    "Generate skill",
+    "Higgsfield",
+    "AI image generation",
+    "AI video",
+    "model routing"
+   ],
+   "url": "https://www.instagram.com/p/Dd4TNUUR0A5/",
+   "author": "sebastianhardy_",
+   "author_url": "https://www.instagram.com/sebastianhardy_/",
    "date": "2026-09-29",
    "following": true,
    "confidence": "high"
@@ -11604,6 +11711,24 @@
   },
   {
    "folder": "AI.Video",
+   "title": "Forty-eight video prompts from one idea, gated behind a comment",
+   "synopsis": "A prompt-pack promotion offering forty-eight ready-made video prompts spun out of a single video idea, spanning scenic mountain travel, clean product ads, animated fantasy and VFX, and crisp vertical phone clips. The suggested workflow is to plan the scene with Claude and paste the result into whichever video generator you use. The prompts themselves are withheld behind a Comment PROMPT gate, and this is an image post with no audio track to recover them from.",
+   "keywords": [
+    "prompt pack",
+    "AI video",
+    "Claude",
+    "vertical video",
+    "comment gate"
+   ],
+   "url": "https://www.instagram.com/p/DgpHIhIDb8D/",
+   "author": "sferro.ai",
+   "author_url": "https://www.instagram.com/sferro.ai/",
+   "date": "2026-12-07",
+   "following": true,
+   "confidence": "low"
+  },
+  {
+   "folder": "AI.Video",
    "title": "CreatorOS runs 11 content departments inside Claude as your creative director",
    "synopsis": "corbinsylk presents CreatorOS, a Claude plugin that behaves like a creative director by running eleven content departments: editing handles cuts, graphics, sound and colour grade; design builds carousels and stories; archives scans your photo library for B-roll; social writes captions, makes trial reel variations and posts them. The standout is the research department — give it any reference video and it breaks down every effect, font, transition and sound, then rebuilds that style on your own footage. The reel doubles as signup for a free live Zoom class on 11 December.",
    "keywords": [
@@ -11619,6 +11744,43 @@
    "author_url": "https://www.instagram.com/corbinsylk/",
    "date": "2026-12-07",
    "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "Football possession stats pulled from broadcast video alone",
+   "synopsis": "A Python football-analytics project that derives possession statistics from nothing but the TV broadcast feed, replacing the analysts who normally tag matches by hand, and without extra cameras or sensors. Player detection proved the easy half; the hard parts were close-ups and replays that break tracking continuity, a ball only a few pixels wide on wide shots, and players occluding each other in crowded phases. It is assembled from YOLO object detection, OpenCV, player and ball tracking, and team classification by jersey colour, aimed at scouting, coaching tools and live broadcast graphics.",
+   "keywords": [
+    "YOLO",
+    "OpenCV",
+    "sports analytics",
+    "object tracking",
+    "computer vision",
+    "Python"
+   ],
+   "url": "https://www.instagram.com/p/DgaJEzzonni/",
+   "author": "whdan.vision",
+   "author_url": "https://www.instagram.com/whdan.vision/",
+   "date": "2026-12-01",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "A Black Friday Higgsfield discount dressed up as a hidden Claude command",
+   "synopsis": "A paid promotion (tagged #ad, #HiggsfieldPartner) claiming Claude just killed Higgsfield by letting you generate eight videos at once for free with Seedance 2.5, then pivoting to the actual pitch: a /secret-offer higgsfield command said to unlock an annual plan at 70% off with 20,000 credits. The offer is time-boxed to 28 November and the setup guide is gated behind a Comment SECRET prompt. Treat the framing as advertising copy rather than a capability report, since the hack being sold is a discount code and not a technical finding.",
+   "keywords": [
+    "Higgsfield",
+    "Seedance 2.5",
+    "Claude",
+    "sponsored",
+    "Black Friday"
+   ],
+   "url": "https://www.instagram.com/p/DgQcXThssQu/",
+   "author": "alassafi.ai",
+   "author_url": "https://www.instagram.com/alassafi.ai/",
+   "date": "2026-11-27",
+   "following": true,
    "confidence": "high"
   },
   {
@@ -12804,24 +12966,6 @@
    "url": "https://www.instagram.com/p/DcYFZYoN9cF/",
    "author": "antony_nonis",
    "author_url": "https://www.instagram.com/antony_nonis/",
-   "date": "2026-08-23",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
-   "title": "Generate a new camera angle from a single image",
-   "synopsis": "A French demo of an AI tool that converts any single image into a new camera angle in about thirty seconds. No editing software and no cost are involved. The creator uses it to fake convincing camera movement in video projects.",
-   "keywords": [
-    "camera angle",
-    "image-to-video",
-    "AI video",
-    "free tools",
-    "virtual camera"
-   ],
-   "url": "https://www.instagram.com/p/DcYVclYEX-5/",
-   "author": "jeremy_ia",
-   "author_url": "https://www.instagram.com/jeremy_ia/",
    "date": "2026-08-23",
    "following": true,
    "confidence": "high"
@@ -17756,6 +17900,25 @@
   },
   {
    "folder": "cybersec",
+   "title": "ROCm compiled on a Mac to drive an external 32GB AMD GPU",
+   "synopsis": "A weekend compile getting AMD's ROCm stack, which officially does not exist on macOS, running against an external 32GB AMD GPU despite Apple having dropped eGPU support. The caption is three words, so the numbers come from the reel's own audio: unmodified llama.cpp serving a 27-billion-parameter model, reading prompts at roughly 1,000 tokens per second against about 100 on the author's M3 Max, and emitting 25 tokens per second. On matrix math the card measures 110 teraflops, which the author frames as respectable for hardware that is not supposed to work at all.",
+   "keywords": [
+    "ROCm",
+    "AMD eGPU",
+    "llama.cpp",
+    "macOS",
+    "Apple Silicon",
+    "teraflops"
+   ],
+   "url": "https://www.instagram.com/p/DgN7z03troc/",
+   "author": "leonardomiramondi",
+   "author_url": "https://www.instagram.com/leonardomiramondi/",
+   "date": "2026-11-26",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "cybersec",
    "title": "Why one Google account for everything is a single point of failure",
    "synopsis": "The scenario is waking up locked out of Gmail, Google Photos, Drive and years of files tied to one account, which Google can suspend when its systems flag a policy violation, security risk or suspicious activity. Users report the process can feel abrupt and that regaining access is hard, which is the case against concentrating everything in one account. The practical checklist is to add recovery email and phone, turn on 2-step verification, download backups of important files and photos, keep critical documents outside Gmail and Drive, review account security regularly, and hold backups in more than one place.",
    "keywords": [
@@ -18610,6 +18773,43 @@
   },
   {
    "folder": "Hacking",
+   "title": "A $400 Marketplace PC running big models on a 2017 GTX 1080 Ti",
+   "synopsis": "The story of a used gaming PC bought for $400 on Facebook Marketplace that now serves local models as fast as a pair of Tesla P40s. The obstacle was Nvidia's signed firmware, which pins memory on the open-source nvdriver at 405 MHz; the fix was recording what Nvidia's own driver tells the card and replaying it, with no hardware disassembly involved. After two days the memory reached its full 5,505 MHz, taking a 14B model from 2.7 to 30 tokens per second and matching Nvidia's proprietary driver on a 35B model, with the Strata engine pushing it further to 58.",
+   "keywords": [
+    "GTX 1080 Ti",
+    "nvdriver",
+    "local inference",
+    "Strata",
+    "GPU firmware",
+    "tokens per second"
+   ],
+   "url": "https://www.instagram.com/p/DgstgXThwp0/",
+   "author": "alexleveled",
+   "author_url": "https://www.instagram.com/alexleveled/",
+   "date": "2026-12-08",
+   "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "An iMessage agent that turns a GitHub repo into an iPhone app by text",
+   "synopsis": "A demonstration of an iMessage-based agent that takes a GitHub repository URL sent as a text message and returns a working iPhone app. The author's worked example converts an open-source Bluetooth scanner repo into a functional app from that single message, and the reel opens with an explicit disclaimer that the author is not responsible for your actions. The caption names only the tooling tags, so the mechanism comes from the audio; no detail is given on signing, provisioning or how the build reaches the device.",
+   "keywords": [
+    "iMessage agent",
+    "GitHub",
+    "Claude",
+    "iOS app",
+    "code generation"
+   ],
+   "url": "https://www.instagram.com/p/DgqaUTeoebC/",
+   "author": "jaketheaioptimist",
+   "author_url": "https://www.instagram.com/jaketheaioptimist/",
+   "date": "2026-12-07",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
    "title": "Five free security tools the caption hides behind a comment gate",
    "synopsis": "A rapid-fire rundown of free offensive-security and OSINT tooling that the caption withholds behind a 'Comment TOOLS' gate, recovered here from the reel's audio. The set spans a username-to-dossier aggregator that sweeps over 6,000 websites, a search engine for internet-connected devices that surfaces unsecured security cameras, an email-to-registered-accounts lookup, and a natural-language layer wiring Claude or ChatGPT into more than 150 security tools. It closes on 'Shannon', pitched as an agent that reads an application's code, works out where to attack, then runs live attacks to prove the holes are real.",
    "keywords": [
@@ -18625,6 +18825,25 @@
    "author_url": "https://www.instagram.com/vaultxsec/",
    "date": "2026-12-07",
    "following": false,
+   "confidence": "high"
+  },
+  {
+   "folder": "Hacking",
+   "title": "The macOS kernel loaded into Linux as a driver, booting the full desktop",
+   "synopsis": "A report on a project that loads the macOS kernel into Linux as though it were a driver, booting the entire Mac desktop without a virtual machine. The two systems share memory, files and network like roommates, to the point that a terminal opened inside macOS can log straight back into the Linux hosting it, and it reaches the desktop faster than Apple's own VM on the same hardware. It needs an Apple Silicon Mac, and the author's suggested route in is to paste the repo into Claude and have it walk you through setup, with the repo itself gated behind a Comment REPO prompt.",
+   "keywords": [
+    "macOS kernel",
+    "Linux",
+    "Apple Silicon",
+    "virtualization",
+    "Claude",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/DgnaiyITsyZ/",
+   "author": "erictechpro",
+   "author_url": "https://www.instagram.com/erictechpro/",
+   "date": "2026-12-06",
+   "following": true,
    "confidence": "high"
   },
   {
