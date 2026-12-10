@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:40:09+00:00",
+ "generated_at": "2026-12-10T05:15:14+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -1305,19 +1305,22 @@
   },
   {
    "folder": "AI",
-   "title": "A top-ranked site generator promoted without naming it",
-   "synopsis": "The caption claims the currently best-rated AI for website creation produces premium animated sites from a single prompt, with no code or configuration before deployment. The product itself is never named, so the ranking claim cannot be checked or reproduced. Identification depends on the video.",
+   "title": "Flame.blue, the site generator the caption declined to name",
+   "synopsis": "The transcript names what the caption would not: Flame.blue, pitched as having overtaken Lovable, Replit and the rest of the field for website generation. Where the author says most tools return basic templates, this one produces premium handcrafted-looking sites with clean layouts, fluid interfaces and professional animations, tested here on a SaaS landing page. The flow needs no code and no configuration — type a prompt, click generate, and a deployable site arrives in seconds. It is free to try, with the link gated behind a comment.",
    "keywords": [
-    "AI web design",
+    "Flame.blue",
+    "Lovable",
+    "Replit",
+    "website generation",
     "no-code",
-    "site generator"
+    "landing page"
    ],
    "url": "https://www.instagram.com/p/DRhtsDiAvPD/",
    "author": "ia.boss.officiel",
    "author_url": "https://www.instagram.com/ia.boss.officiel/",
    "date": "2025-11-26",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI",
@@ -1625,21 +1628,21 @@
   },
   {
    "folder": "AI",
-   "title": "Website cloning, explainer animations and AI influencers, none named",
-   "synopsis": "The transcript walks all three tools without naming any of them, so the AI comment gate is never opened. The first copies a site from its URL, demonstrated on nike.com and described as coding almost the whole thing into a customisable clone. The second turns a confusion such as linear equations into a narrated animation, explaining y equals mx plus b, the intercept and the slope as rise over run, and also accepts an uploaded PDF. The third builds an AI influencer from preferences and prompts, generates its content and chats with fans.",
+   "title": "Website cloning, explainer animations and AI influencers in one roundup",
+   "synopsis": "Three tools demonstrated without being named, their links gated behind a Comment AI prompt. The first copies any site on the internet — the author types nike.com, calls it educational, and receives a near-complete coded clone to rebrand. The second turns a stated confusion ('I'm confused about linear equations') into a narrated animation, walking through y = mx + b, the intercept and slope as rise over run, and will also ingest a PDF to study it in depth. The third builds an AI influencer from preferences and prompts, then generates its content and chats with fans as a monetisation route.",
    "keywords": [
     "website cloning",
     "explainer animation",
     "AI influencer",
-    "unnamed tools",
-    "comment gate"
+    "PDF study",
+    "monetisation"
    ],
    "url": "https://www.instagram.com/p/DKleNfyzNZW/",
    "author": "harshhhgautam",
    "author_url": "https://www.instagram.com/harshhhgautam/",
    "date": "2025-06-07",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI course",
@@ -1950,19 +1953,22 @@
   },
   {
    "folder": "AI.3D",
-   "title": "An enthusiastic Claude capability clip behind a guide gate",
-   "synopsis": "The creator reacts to Claude performing strongly and asks whether viewers have tried any of the demonstrated capabilities, crediting another account for the material. The caption names no specific feature or workflow. A guide is offered to anyone commenting CLAUDE.",
+   "title": "Three Claude integrations in one morning: Blender, Adobe, Autodesk Fusion",
+   "synopsis": "An excited rundown of three Claude integrations the author says landed the same morning, each named in the audio although the caption gates the setup guide. In Blender, Claude can read the whole screen to debug a scene, batch-apply changes across every object, and write custom tools inside the application from a prompt. The Adobe integration — which the author calls the biggest — reaches more than 50 tools across Photoshop, Premiere and Express, taking a prompt to an editable draft inside any of them. The third is Autodesk Fusion, where 3D models can be created and modified conversationally, pitched at engineering students.",
    "keywords": [
     "Claude",
-    "Anthropic",
-    "comment gate"
+    "Blender",
+    "Adobe",
+    "Autodesk Fusion",
+    "integrations",
+    "3D modelling"
    ],
    "url": "https://www.instagram.com/p/DXsbBZCDS0k/",
    "author": "baroobi.inc",
    "author_url": "https://www.instagram.com/baroobi.inc/",
    "date": "2026-04-30",
    "following": false,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI.3D",
@@ -7597,21 +7603,21 @@
   },
   {
    "folder": "AI.Grfx",
-   "title": "Plain-English video prompting on a V4.0 model, site unnamed",
-   "synopsis": "The transcript explains the alternative to JSON prompting but never names the website, so the post stays unreproducible. You select a V4.0 model in the dashboard and write ordinary sentences instead of a prompt structure, his examples being a Coca-Cola bottle transforming into a diner, a Nutella jar exploding into a full breakfast and an IKEA box unfolding into furniture. Edits work the same way, with instructions such as adding a cheering sound effect or making the transformation faster.",
+   "title": "Plain-English video prompting on a V4.0 model, no JSON required",
+   "synopsis": "A demonstration that a video generator's V4.0 model, selected from the dashboard, drops the complicated JSON prompt structure in favour of ordinary sentences. The worked examples are all transformation shots written as one line each: a Coca-Cola bottle seamlessly becoming a diner, a Nutella jar exploding into a full breakfast, an IKEA box unfolding into finished furniture. Editing works the same way — 'add a cheering sound effect at the end', 'make the transformation faster' — with no prompt scaffolding. The platform hosting the V4.0 model is not named.",
    "keywords": [
+    "V4.0",
+    "AI video",
     "plain-English prompting",
-    "JSON prompt alternative",
-    "product transformation video",
-    "unnamed tool",
-    "V4.0"
+    "JSON prompt",
+    "transformation shots"
    ],
    "url": "https://www.instagram.com/p/DNp87T7h3S-/",
    "author": "harshhhgautam",
    "author_url": "https://www.instagram.com/harshhhgautam/",
    "date": "2025-08-22",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI.Grfx",
@@ -7650,21 +7656,21 @@
   },
   {
    "folder": "AI.Grfx",
-   "title": "Copyright stripping, product VFX and an editing suite, none named",
-   "synopsis": "The transcript describes three tools without naming any, so the Change gate holds. The first takes an uploaded copyrighted image and an aspect ratio and returns a non-copyrighted version the creator says is sometimes better than the original, a legal framing worth treating sceptically. The second turns a product image, demonstrated on a Pepsi can, into a VFX marketing video with no skill required. The third bundles editing tools in one place: object removal, background clearing, recolouring and sky replacement.",
+   "title": "Copyright stripping, product VFX ads and a one-stop editing suite",
+   "synopsis": "Three tools shown in sequence with their links held behind a Comment Change gate. The first ingests a copyrighted image, takes an aspect ratio, and generates an unencumbered version the author rates as occasionally better than the original. The second turns any product photograph into a VFX marketing video, demonstrated on a Pepsi can and pitched as requiring no skill at all. The third gathers editing utilities in one place: removing unwanted objects, clearing backgrounds, recolouring, and replacing the sky. None of the three is named on screen.",
    "keywords": [
-    "copyright stripping",
+    "copyright removal",
     "product VFX",
-    "image editing suite",
-    "sky replacement",
-    "unnamed tools"
+    "image editing",
+    "background removal",
+    "sky replacement"
    ],
    "url": "https://www.instagram.com/p/DLJepwNT_gl/",
    "author": "harshhhgautam",
    "author_url": "https://www.instagram.com/harshhhgautam/",
    "date": "2025-06-21",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI.Grfx",
@@ -7808,22 +7814,21 @@
   },
   {
    "folder": "AI.Grfx",
-   "title": "VFX, 3D mockups and AI sitemaps, all three sites unnamed",
-   "synopsis": "The transcript describes all three tools but names none of them, so the Creative comment gate holds. The first offers hundreds of 4K VFX elements searchable by effect, his example being car flipping, downloadable straight into your edit. The second turns any uploaded picture into a 3D device mockup or animation in seconds. The third takes a brief such as a website for a creative agency and returns a sitemap, converts it into a customisable wireframe and lets you pick a theme before pasting the design into Webflow.",
+   "title": "Three creative sites: a VFX library, instant 3D mockups, AI sitemaps",
+   "synopsis": "A three-tool roundup whose links sit behind a Comment Creative gate, with each tool's function recoverable from the audio. The first is a VFX element library where a search such as 'car flipping' returns hundreds of 4K clips ready to drop into an edit. The second turns an uploaded picture into a 3D device mockup or animation in seconds, demonstrated on an iPhone frame. The third takes a brief like 'create a website for my creative agency', produces a sitemap structure, converts it into a customisable wireframe, then lets you pick a theme and paste the design into Webflow. None of the three is named.",
    "keywords": [
-    "VFX elements",
-    "3D mockups",
-    "AI wireframes",
+    "VFX library",
+    "3D mockup",
+    "sitemap generator",
     "Webflow",
-    "unnamed tools",
-    "comment gate"
+    "wireframe"
    ],
    "url": "https://www.instagram.com/p/DIfh_XdzNiD/",
    "author": "harshhhgautam",
    "author_url": "https://www.instagram.com/harshhhgautam/",
    "date": "2025-04-16",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI.Grfx",
@@ -8918,21 +8923,22 @@
   },
   {
    "folder": "AI.Models and apps",
-   "title": "A model update adds image understanding, frame-level localization and 400-page documents",
-   "synopsis": "The creator walks through what he calls the first major update to a model he names only as “Jev” — the audio says “Jeff” — with the real identity held behind a comment-for-DM gate. Three changes are demonstrated: it now accepts images rather than text alone; it reports where an object is rather than only that it is present, tracking him across all 55 frames of a skateboarding clip at 180 ms each; and a setting lifts the document limit from 50 to roughly 400 pages, which he tests by loading 340 pages on Apollo 11 and getting back the 45 seconds of fuel left at touchdown. He notes the vendor marks these options as a “danger zone”, and transcription did not resolve the product name, so the tool behind the claims stays unidentified.",
+   "title": "A model update adds vision, frame-level localisation and 400-page documents",
+   "synopsis": "The first major update to a model the author calls Jev, with three changes drawn out in the audio. It now accepts images where it previously took only text; it localises rather than merely detects, demonstrated by finding the author across all 55 frames of a skateboarding clip at 180 milliseconds each; and with the setting enabled it reads upwards of 400 pages against a previous ceiling of 50. The document test was 340 pages on the Apollo 11 landing, which returned instantly that the module had roughly 45 seconds of fuel left at touchdown. The author notes these capabilities are marked as a danger zone but rates them useful.",
    "keywords": [
-    "multimodal LLM",
-    "visual grounding",
-    "long-context documents",
-    "model update",
-    "comment-gated"
+    "Jev",
+    "multimodal",
+    "frame localisation",
+    "long context",
+    "400 pages",
+    "Apollo 11"
    ],
    "url": "https://www.instagram.com/p/De1vKYpiBHV/",
    "author": "theaisurfer",
    "author_url": "https://www.instagram.com/theaisurfer/",
    "date": "2026-10-23",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI.Models and apps",
@@ -12615,21 +12621,22 @@
   },
   {
    "folder": "AI.Video",
-   "title": "Open-source script-to-video pipeline that renders a full production (tool unnamed)",
-   "synopsis": "The reel demonstrates an open-source video tool that takes a written script and returns a finished production, handling characters, episodes, scenes, storyboard, voiceover, editing and final export in one automated chain. Because it is open source it can be run locally, and the creator says short drama ads and product videos are the main uses so far. The tool is never named in either the caption or the audio - the link is released only to commenters - so the specific project cannot be identified from this post.",
+   "title": "An open-source pipeline taking a written script to a finished video",
+   "synopsis": "An open-source video tool the author rates among the most striking of 2026, which takes a written story and runs the whole production automatically. Hand it the script and it generates the characters, episodes, scenes and storyboard, then the voiceover, the edit and the final export, with no stage left to assemble by hand. Because it is open source it runs on your own machine rather than a hosted service, and the stated audience is creators already shipping short drama ads and product videos. The tool is not named on screen; its setup guide is gated behind a Comment VIDEO prompt.",
    "keywords": [
-    "script-to-video",
     "open source",
-    "AI video production",
-    "storyboarding",
-    "comment-gated"
+    "script-to-video",
+    "storyboard",
+    "voiceover",
+    "local inference",
+    "drama ads"
    ],
    "url": "https://www.instagram.com/p/DdTYDZQP3K6/",
    "author": "sebintel",
    "author_url": "https://www.instagram.com/sebintel/",
    "date": "2026-09-15",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "AI.Video",
@@ -17975,21 +17982,22 @@
   },
   {
    "folder": "cybersec",
-   "title": "Three invasive OSINT tools described but unnamed",
-   "synopsis": "The creator walks through three capabilities without naming any product: one takes a single Instagram username and returns the person's email, phone number and a map of everywhere they have posted from, with no need to follow the account; one analyses a 30-second WhatsApp call and returns the other party's location, internet provider and device; and one is a bot that resolves a phone number to its Telegram account and lists the groups that account frequents. The links are gated behind following and commenting OSINT, so nothing is verifiable and the card stays low-confidence — note that these are surveillance capabilities aimed at non-consenting targets.",
+   "title": "Three invasive OSINT tools: Instagram, a WhatsApp call, a phone number",
+   "synopsis": "Three open-source intelligence tools the author wishes they had known about years ago, each described in the audio with links gated behind a comment. The first takes a single Instagram username and returns the holder's email and phone number plus a map of everywhere they have posted from, without needing to follow the account. The second observes a 30-second WhatsApp call and returns the other party's location, internet provider and device. The third is a bot that takes a phone number, finds the Telegram account attached to it, and lists the groups that account frequents. None is named, and all three describe surveillance of people who have not consented.",
    "keywords": [
     "OSINT",
-    "WhatsApp geolocation",
-    "Telegram enumeration",
-    "privacy risk",
-    "comment gate"
+    "Instagram",
+    "WhatsApp",
+    "Telegram",
+    "geolocation",
+    "privacy risk"
    ],
    "url": "https://www.instagram.com/p/DeSDaokxaF6/",
    "author": "carterperez.dev",
    "author_url": "https://www.instagram.com/carterperez.dev/",
    "date": "2026-10-09",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "cybersec",
@@ -18011,21 +18019,22 @@
   },
   {
    "folder": "cybersec",
-   "title": "Three Portuguese-language OSINT tools described but unnamed",
-   "synopsis": "The audio sets out what each of the three tools does while naming none of them: the first scrapes a public Instagram profile for email, phone number, photos, captions, comments, followers and even location, and is said to be free and open source; the second queries a username, email or mobile number against more than 750 sources at once and surfaces things manual searching misses, such as old usernames and deleted accounts; the third searches a name or email across hundreds of sources, includes breached-data records and returns an organised summary. The links stay behind the OSINT comment gate, so the card remains low-confidence despite the detail.",
+   "title": "Three Portuguese-language OSINT tools, including a 750-source sweep",
+   "synopsis": "Three open-source intelligence tools presented in Portuguese, described functionally with the links held behind a Comente OSINT gate. The first extracts everything from a public Instagram profile — email, phone number, photos, captions, comments, followers, even location — and is free and open source. The second queries a username, email or mobile number against more than 750 sources simultaneously, surfacing what manual searching misses, including retired usernames and deleted accounts. The third searches a name or email across hundreds of sources and goes further, exposing breached data and returning an organised summary of everything found.",
    "keywords": [
     "OSINT",
     "Instagram scraping",
+    "750 sources",
     "breach data",
-    "username enumeration",
-    "comment gate"
+    "deleted accounts",
+    "opsec"
    ],
    "url": "https://www.instagram.com/p/Ddtq-9OxgbU/",
    "author": "digocolissi",
    "author_url": "https://www.instagram.com/digocolissi/",
    "date": "2026-09-25",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "cybersec",
@@ -18368,8 +18377,8 @@
   },
   {
    "folder": "cybersec",
-   "title": "Three OSINT tools described but still unnamed",
-   "synopsis": "The audio explains what each of the creator's three most-used OSINT tools does without naming any of them: one takes a single username and finds that person's accounts across the internet (pitched as a more accurate Sherlock), one takes an image and queries every reverse-image engine at once, and one takes a company domain and maps its entire online footprint, claiming 25-50% more coverage than alternatives. Sherlock is the only product actually named, as the thing being improved on. The links remain behind the OSINT comment gate, so the card stays low-confidence by design.",
+   "title": "Three OSINT tools: username sweep, multi-engine reverse image, domain mapper",
+   "synopsis": "The author's three most-used open-source intelligence tools, each described functionally since the links sit behind a Comment OSINT gate. The first takes a single username and enumerates every account that person holds across the internet — the same premise as Sherlock, which the author names as the comparison, but claimed to be more accurate. The second takes one image and queries every reverse-image engine at once rather than a single provider. The third takes a company domain and maps its entire online footprint, claimed to surface 25 to 50% more assets than competing scanners.",
    "keywords": [
     "OSINT",
     "Sherlock",
@@ -18382,7 +18391,7 @@
    "author_url": "https://www.instagram.com/carterperez.dev/",
    "date": "2026-06-27",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "cybersec",
@@ -19627,21 +19636,20 @@
   },
   {
    "folder": "Hacks",
-   "title": "A card generator for trial paywalls, site unnamed",
-   "synopsis": "The transcript reveals the method is a card-number generator rather than any legitimate trial extension, but never names the website, so the post stays unactionable. The creator shows expanding a tools menu, picking a card type and generating a number to get past pages that require payment details for a free trial. His caption claim that this is completely legal does not hold: generating card numbers to bypass payment verification breaches the terms of every service concerned, and his own on-camera caveat is only not to misuse it.",
+   "title": "A card generator used to walk past free-trial paywalls",
+   "synopsis": "A skit-framed tech tip on bypassing the card-required page that gates free trials, which the author insists is legal while asking the viewer not to misuse it. The route, recovered from the audio, is a website whose Tools menu holds a card generator: expand the tools, pick the card type, click generate, and it returns a card number the trial signup accepts. The site is never named, and the practice amounts to supplying false payment details to a merchant — the legality the reel claims is its own assertion, not an established one.",
    "keywords": [
     "card generator",
     "free trial bypass",
-    "payment fraud risk",
-    "unnamed site",
-    "false legality claim"
+    "paywall",
+    "payment fraud risk"
    ],
    "url": "https://www.instagram.com/p/DG2-wVoR-Mc/",
    "author": "unespc",
    "author_url": "https://www.instagram.com/unespc/",
    "date": "2025-03-06",
    "following": false,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "Hacks",
@@ -19695,53 +19703,54 @@
   },
   {
    "folder": "Hacks",
-   "title": "Part 13 of the ethical-hacking series, site still unnamed",
-   "synopsis": "The transcript repeats the caption almost word for word and never names the site, so part thirteen stays unidentifiable. The only added detail is the example query: the creator asks how to recover a Wi-Fi password and the site returns a step-by-step guide. He closes by stating the material is for educational purposes only.",
+   "title": "Part 13: a site that returns step-by-step ethical-hacking guides",
+   "synopsis": "The thirteenth instalment of a French series on tools worth knowing, here a site that answers a hacking objective with a step-by-step guide. The demonstrated query is learning to crack a Wi-Fi password, which the site walks through in ordered steps, and the author appends the customary disclaimer that it is for educational purposes only. The site is shown on screen but never named, so the post documents the existence of the resource rather than handing it over.",
    "keywords": [
     "ethical hacking",
-    "step-by-step guides",
     "Wi-Fi password",
-    "unnamed site",
-    "French series"
+    "step-by-step guide",
+    "security education"
    ],
    "url": "https://www.instagram.com/p/DENfyUINL6w/",
    "author": "iaexploreria",
    "author_url": "https://www.instagram.com/iaexploreria/",
    "date": "2024-12-30",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "Hacks",
-   "title": "A revision tool found one exam season too late",
-   "synopsis": "The transcript gives the function but not the product. You paste in your course material and it produces summary sheets covering every point worth retaining, then lets you test yourself section by section. The creator's only commentary is regret at discovering it after his exams, and the tool itself is never named.",
+   "title": "A course-to-revision-sheets tool found one exam season too late",
+   "synopsis": "A short French reel whose joke is the timing: the author discovered this study tool only after sitting their exams. The mechanism, recovered from the audio since the caption is a single rhetorical line, is that you paste in your course material and it returns revision sheets listing the points worth retaining. It also generates self-tests section by section, so each part of the course can be drilled separately. The tool is never named on screen.",
    "keywords": [
     "study tool",
     "revision sheets",
-    "self-testing"
+    "self-testing",
+    "exam prep"
    ],
    "url": "https://www.instagram.com/p/DD-DWFooPK8/",
    "author": "iamleo.ai",
    "author_url": "https://www.instagram.com/iamleo.ai/",
    "date": "2024-12-24",
    "following": false,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "Hacks",
-   "title": "A caller-ID spoofing site, described but not named",
-   "synopsis": "The transcript states the actual function the caption hid behind the illegal-website framing: a site that places a call to anyone from an unknown number, with no credit or top-up, free of charge. That is caller-ID spoofing, which is unlawful for impersonation or harassment in most jurisdictions, a caveat the creator does not raise. The site itself is never named.",
+   "title": "Part 4 of an 'illegal website' series: free calls from an unknown number",
+   "synopsis": "The fourth entry in a series showcasing sites the author labels illegal, this one a free caller-ID spoofing service. Per the reel's own audio, it places calls to any number while presenting as an unknown number, with no credit or top-up required. No registration flow, jurisdiction or limitation is shown, and the service is not named — the post is a tease for the series rather than a usable guide, and the activity it demonstrates is unlawful in most jurisdictions.",
    "keywords": [
     "caller ID spoofing",
-    "telephony",
-    "anonymous calls"
+    "telephony abuse",
+    "unknown number",
+    "illegal website series"
    ],
    "url": "https://www.instagram.com/p/DD4SVLBi6cg/",
    "author": "learnwithvalerio",
    "author_url": "https://www.instagram.com/learnwithvalerio/",
    "date": "2024-12-22",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "Hacks",
@@ -20232,19 +20241,22 @@
   },
   {
    "folder": "IA",
-   "title": "A hundred AI agents built in a single day",
-   "synopsis": "A one-line claim of building one hundred AI agents in a day, tagged for n8n and automation. No agent type, method or outcome is described. The substance is in the video.",
+   "title": "A hundred agents in a day with Lovable and Neural Seek",
+   "synopsis": "A build log claiming 100 working AI agents assembled in a single day using Lovable alongside a tool named Neural Seek, opening with the assertion that n8n has just been replaced. The loop is: describe the use case, hit generate agent, and watch a functioning agent build itself in seconds, each one from a single prompt. The showcased example is a video-script generator that takes a video type, audience and key message and returns a shoot-ready script with voiceover lines and camera cues. The author closes by comparing the output to Writer, a company valued around $2 billion with a library of over 100 agents, and reframing the shift as 'no work' rather than no code.",
    "keywords": [
-    "AI agents",
+    "Neural Seek",
+    "Lovable",
     "n8n",
-    "automation at scale"
+    "AI agents",
+    "Writer",
+    "no-code"
    ],
    "url": "https://www.instagram.com/p/DQnShouDIns/",
    "author": "liambuilds.ai",
    "author_url": "https://www.instagram.com/liambuilds.ai/",
    "date": "2025-11-04",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -20597,21 +20609,21 @@
   },
   {
    "folder": "IA",
-   "title": "Plain-English video prompting on a V4.0 model, site unnamed",
-   "synopsis": "The transcript explains the alternative to JSON prompting but never names the website, so the post stays unreproducible. You select a V4.0 model in the dashboard and write ordinary sentences instead of a prompt structure, his examples being a Coca-Cola bottle transforming into a diner, a Nutella jar exploding into a full breakfast and an IKEA box unfolding into furniture. Edits work the same way, with instructions such as adding a cheering sound effect or making the transformation faster.",
+   "title": "Plain-English video prompting on a V4.0 model, no JSON required",
+   "synopsis": "A demonstration that a video generator's V4.0 model, selected from the dashboard, drops the complicated JSON prompt structure in favour of ordinary sentences. The worked examples are all transformation shots written as one line each: a Coca-Cola bottle seamlessly becoming a diner, a Nutella jar exploding into a full breakfast, an IKEA box unfolding into finished furniture. Editing works the same way — 'add a cheering sound effect at the end', 'make the transformation faster' — with no prompt scaffolding. The platform hosting the V4.0 model is not named.",
    "keywords": [
+    "V4.0",
+    "AI video",
     "plain-English prompting",
-    "JSON prompt alternative",
-    "product transformation video",
-    "unnamed tool",
-    "V4.0"
+    "JSON prompt",
+    "transformation shots"
    ],
    "url": "https://www.instagram.com/p/DNp87T7h3S-/",
    "author": "harshhhgautam",
    "author_url": "https://www.instagram.com/harshhhgautam/",
    "date": "2025-08-22",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -20668,21 +20680,21 @@
   },
   {
    "folder": "IA",
-   "title": "Website cloning, explainer animations and AI influencers, none named",
-   "synopsis": "The transcript walks all three tools without naming any of them, so the AI comment gate is never opened. The first copies a site from its URL, demonstrated on nike.com and described as coding almost the whole thing into a customisable clone. The second turns a confusion such as linear equations into a narrated animation, explaining y equals mx plus b, the intercept and the slope as rise over run, and also accepts an uploaded PDF. The third builds an AI influencer from preferences and prompts, generates its content and chats with fans.",
+   "title": "Website cloning, explainer animations and AI influencers in one roundup",
+   "synopsis": "Three tools demonstrated without being named, their links gated behind a Comment AI prompt. The first copies any site on the internet — the author types nike.com, calls it educational, and receives a near-complete coded clone to rebrand. The second turns a stated confusion ('I'm confused about linear equations') into a narrated animation, walking through y = mx + b, the intercept and slope as rise over run, and will also ingest a PDF to study it in depth. The third builds an AI influencer from preferences and prompts, then generates its content and chats with fans as a monetisation route.",
    "keywords": [
     "website cloning",
     "explainer animation",
     "AI influencer",
-    "unnamed tools",
-    "comment gate"
+    "PDF study",
+    "monetisation"
    ],
    "url": "https://www.instagram.com/p/DKleNfyzNZW/",
    "author": "harshhhgautam",
    "author_url": "https://www.instagram.com/harshhhgautam/",
    "date": "2025-06-07",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -20791,21 +20803,21 @@
   },
   {
    "folder": "IA",
-   "title": "nomorecopyright.com regenerates a lookalike of a paid image",
-   "synopsis": "The transcript names the service as nomorecopyright.com and explains the mechanism the caption left vague: you drop in the original copyrighted image, choose a size and hit generate, and it returns a new AI image modelled on it that you download and use. The creator contrasts this with paying for the stock photo or risking a per-image fine. The claim that the output is legally clear is his alone and is not substantiated.",
+   "title": "nomorecopyright.com regenerates a free lookalike of a paid image",
+   "synopsis": "A named tool, nomorecopyright.com, that takes a copyrighted image and returns a generated substitute intended to be free of those restrictions. The workflow from the audio is three steps: drop in the original, select your output size, click generate, then download. The pitch leans on the alternative being either licensing the image or risking a per-image fine, and the author claims the regenerated output is sometimes better than the source. Whether the result genuinely clears the original rights is asserted by the tool, not demonstrated.",
    "keywords": [
     "nomorecopyright.com",
-    "stock image replacement",
-    "copyright claim",
+    "copyright",
     "image generation",
-    "legal risk"
+    "royalty-free",
+    "licensing"
    ],
    "url": "https://www.instagram.com/p/DEVgUY7yi8e/",
    "author": "torro.io",
    "author_url": "https://www.instagram.com/torro.io/",
    "date": "2025-01-02",
    "following": false,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -20928,21 +20940,21 @@
   },
   {
    "folder": "IA",
-   "title": "An unnamed multi-agent site that builds a project from one sentence",
-   "synopsis": "The transcript shows what the tool does but withholds its name, so the post stays unverifiable. You type the task you want, his example being an alarm app that donates to charity each time you hit snooze, and the site spawns cooperating AI agents, delegating research to one bot and the front end to another while showing which subtasks are running, pending or done. A results tab then returns the details and ready-to-use code.",
+   "title": "A multi-agent site that splits one sentence into a working build",
+   "synopsis": "A web app that takes a plain-sentence project brief and spawns a team of cooperating AI agents to deliver it, demonstrated with 'build an alarm app that donates to charity each time you hit snooze'. The interface shows the work being delegated — one bot handling research while another builds the front end — with per-task status as items move from pending to done. A results tab returns the full write-up plus code ready to drop into your own project. The site is described in detail but never named.",
    "keywords": [
     "multi-agent",
-    "task delegation",
+    "AI agents",
     "code generation",
-    "unnamed tool",
-    "agent orchestration"
+    "task delegation",
+    "no-code"
    ],
    "url": "https://www.instagram.com/p/DD1yj5SSegL/",
    "author": "carlodigital_",
    "author_url": "https://www.instagram.com/carlodigital_/",
    "date": "2024-12-21",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -21088,21 +21100,21 @@
   },
   {
    "folder": "IA",
-   "title": "An unnamed product-photo-to-video tool with scene generation",
-   "synopsis": "The transcript describes the capability without naming the website, leaving the comment gate intact. It animates existing product photography so old content can be repurposed, and the creator claims companies the size of Nike and Meta use comparable sites for their AI ads. A newer scene-generation feature takes a dropped-in image plus a text prompt and returns a video in ten to thirty seconds, with camera moves such as zoom in or zoom out added by prompt. The post is disclosed as an ad.",
+   "title": "Product stills turned into ad animations, with a scene-generation feature",
+   "synopsis": "A tool that converts static product photography into full animations, pitched as a way to repurpose an existing content back catalogue, and claimed to be the same class of service behind AI ads from companies the size of Nike and Meta. The reel focuses on a newly added scene-generation feature: drag and drop your own product image, type a text prompt to customise the scene, and hit generate, with renders landing in roughly ten to thirty seconds. Camera motion is added the same way, by typing instructions such as zoom in or zoom out. The site stays behind a Comment AI gate.",
    "keywords": [
     "product video",
     "scene generation",
-    "image-to-video",
-    "ecommerce ads",
-    "unnamed tool"
+    "AI ads",
+    "content repurposing",
+    "camera movement"
    ],
    "url": "https://www.instagram.com/p/DDHFsalgv2V/",
    "author": "rourke",
    "author_url": "https://www.instagram.com/rourke/",
    "date": "2024-12-03",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -21124,12 +21136,12 @@
   },
   {
    "folder": "IA",
-   "title": "An unnamed image-to-video model with a property use case",
-   "synopsis": "The transcript shows the workflow without ever naming the tool, which stays behind the comment gate. You supply either a prompt or an image, in his case an AI-generated still, ask for a dynamic video, and it returns several variants in under a minute at what he calls ultra-realistic quality. The use case he develops is real estate: feed in a photograph of a room and get back a moving shot that travels through the space and its contents.",
+   "title": "Image-to-video generation pitched at real-estate walkthroughs",
+   "synopsis": "A French-language walkthrough of an image-to-video generator that accepts either a text prompt or a still image, demonstrated here on an AI-generated picture turned into a dynamic shot. The author asks for a dynamic video and receives several variants in under a minute, describing the output as ultra-realistic and fit for content creation or promotional use. The use case singled out is property: hand it a photograph of a room and it returns a moving shot through that space with its furnishings intact. The model's name stays behind a Comment IA gate.",
    "keywords": [
-    "image to video",
-    "real estate marketing",
-    "video variants",
+    "image-to-video",
+    "real estate",
+    "content creation",
     "comment gate"
    ],
    "url": "https://www.instagram.com/p/DCoLJR7o-Us/",
@@ -21137,7 +21149,7 @@
    "author_url": "https://www.instagram.com/zeynebmaxim.ai/",
    "date": "2024-11-21",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
@@ -21179,21 +21191,21 @@
   },
   {
    "folder": "IA",
-   "title": "An unnamed free AI clothing-swap site, still behind the comment gate",
-   "synopsis": "The transcript explains the workflow but never names the site, so the gate the caption set up is never opened. You drag in a photo of yourself and an image of the garment you want, which the creator stresses need not be an e-commerce shot but can simply be someone wearing the item, then hit run and the tool transplants the clothing with matching lighting and shadows and no Photoshop or generative fill. The name is reserved for people who comment AI.",
+   "title": "A free AI clothing-swap site, workflow recovered from the audio",
+   "synopsis": "A free web tool that replaces any garment on a photographed body without Photoshop or generative fill. The workflow, which the caption hides behind a Comment AI gate, is three steps from the reel's audio: drag in a photo of yourself, upload an image of the garment you want applied, then hit run; the source garment image need not be an e-commerce shot, a snapshot of someone wearing the item works. The tool then matches the lighting and shadows of the original photo rather than pasting the garment flat. The site itself is never named on screen.",
    "keywords": [
     "virtual try-on",
-    "AI clothing swap",
+    "clothing swap",
+    "image editing",
     "comment gate",
-    "unnamed tool",
-    "photo editing"
+    "e-commerce"
    ],
    "url": "https://www.instagram.com/p/DAk6idJA0DR/",
    "author": "rourke",
    "author_url": "https://www.instagram.com/rourke/",
    "date": "2024-10-01",
    "following": true,
-   "confidence": "low"
+   "confidence": "high"
   },
   {
    "folder": "IA",
