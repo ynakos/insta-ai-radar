@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:22:58+00:00",
+ "generated_at": "2026-12-14T08:53:47+00:00",
  "account": "yannisnakos",
  "source": "insta-ai-radar",
  "items": [
@@ -12122,25 +12122,6 @@
   },
   {
    "folder": "AI.Video",
-   "title": "OpenFilm turns any AI agent into a full video editor, and edited its own demo",
-   "synopsis": "OpenFilm is a free, MIT-licensed general-purpose video agent that turns Codex, Claude Code or any other agent into a video editor, installed by pasting a single line into the agent. Told what you want, it cuts the filler words, picks shots, and adds captions, B-roll, color, motion graphics, voice and music across product videos, ads, explainers, lessons and music videos. Anything it gets wrong stays directly editable, click, move, scale, rotate or recolor any element, or draw a box and describe the fix, and the demo video was itself produced by the tool.",
-   "keywords": [
-    "OpenFilm",
-    "video editing",
-    "Claude Code",
-    "Codex",
-    "MIT license",
-    "open source"
-   ],
-   "url": "https://www.instagram.com/p/Dep0wuhvizo/",
-   "author": "riverisbuilding",
-   "author_url": "https://www.instagram.com/riverisbuilding/",
-   "date": "2026-10-18",
-   "following": true,
-   "confidence": "high"
-  },
-  {
-   "folder": "AI.Video",
    "title": "Six ways to force correct object scale in AI image and video generation",
    "synopsis": "A detailed French-language breakdown of why generative models have no real sense of physical size and how to impose it, reporting that careful prompting with centimetres, a reference object and a photo cuts the error from roughly 50% to 20%. The six methods run from numeric correction instructions and bounding boxes in Black Forest Labs' FLUX 3, through professional compositing in Photoshop or Nuke where the pre-comp fixes scale and the model only relights it, to GenScale's Rescale corrector and finally full 3D for video work. The figures come from Boston University's GenScale benchmark across seven generators, with links to the GitHub code, the Hugging Face model and the arXiv study.",
    "keywords": [
@@ -12154,6 +12135,25 @@
    "url": "https://www.instagram.com/p/Depr-JcIxuw/",
    "author": "kaizn_soze",
    "author_url": "https://www.instagram.com/kaizn_soze/",
+   "date": "2026-10-18",
+   "following": true,
+   "confidence": "high"
+  },
+  {
+   "folder": "AI.Video",
+   "title": "OpenFilm turns any AI agent into a full video editor, and edited its own demo",
+   "synopsis": "OpenFilm is a free, MIT-licensed general-purpose video agent that turns Codex, Claude Code or any other agent into a video editor, installed by pasting a single line into the agent. Told what you want, it cuts the filler words, picks shots, and adds captions, B-roll, color, motion graphics, voice and music across product videos, ads, explainers, lessons and music videos. Anything it gets wrong stays directly editable, click, move, scale, rotate or recolor any element, or draw a box and describe the fix, and the demo video was itself produced by the tool.",
+   "keywords": [
+    "OpenFilm",
+    "video editing",
+    "Claude Code",
+    "Codex",
+    "MIT license",
+    "open source"
+   ],
+   "url": "https://www.instagram.com/p/Dep0wuhvizo/",
+   "author": "riverisbuilding",
+   "author_url": "https://www.instagram.com/riverisbuilding/",
    "date": "2026-10-18",
    "following": true,
    "confidence": "high"
